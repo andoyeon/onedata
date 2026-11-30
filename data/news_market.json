@@ -1,24 +1,60 @@
 {
-  "generated_at": "2026-11-29T01:55:49+00:00",
+  "generated_at": "2026-11-30T02:33:04+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
+      "title": "연이틀 증시안정펀드 회의...\"추가 출자 여력 확인\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tR1RCY0lHM2dicVhSd0ZtajZRaGxWTGF4Q21FZFpoTlppWWRYV3lpazk4MFpKcXdBN3J6NzhXbl9MTERUTW5zVU1EZldBWHdxa0phbUVZNDF4cEJlZVE?oc=5",
       "source": "YTN",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     {
-      "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UFFicGdoSzRZZVQ3ZVBGazZrc1A4M1c3NFlkdkpUbFB1WEdEZm1WVnBzeklZbFd4empHT1FldjdTZ3pUbDAwM3M3eXRPUmNqVldKdkJQQlMzdU3SAWBBVV95cUxQa0pVUm42UWJUc3B3U0hpV3dQS1FRRjdvSWY1eURHOVF1dVEtUGh3RDY2UHp1LVg2cEswYVpoRm1qY19sMVpYMDFabzcxWjIzWjNNcF9tcGZfTmVnYTBidTI?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-11-28"
+      "title": "\"2008년 금융위기 때보다 나빠\"…외국인 205조 내던졌다 [분석+]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ucGh0RTlKQWVncjEwVzF5bUE3SU9oS2tDUS1PbWNsNWEwYzN1UFZ3ZTlETFdGTExqRl9FN3dyLWN0RUZ1TDdMVkxITHA0VGF4Z2d4X0tqUjBmZw?oc=5",
+      "source": "한국경제",
+      "date": "2026-11-30"
     },
     {
-      "title": "코스피 반등에도 '공포지수' 60선 안팎…증시 불안 여전",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wbWl3aWtrdEh2dFhKVGoxNUhGOWU3VEpmb3RsNjVQSzg3c0hkSF8ydUdyd3ZEQ0g3NlF6SUE4cF9CWk02NGVSYzQzT2JPWDQ4a2tFaTBNU1dzdUdwLVloc1FHX24?oc=5",
+      "title": "[이슈체크] 증시 방어에 얼마 쏟아붓나…증안펀드 증액론에 금융권 긴장",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sbW5tVjVrM3pHbXFvOHc1M1ZOYjVrTEZRdzhfYkY4NVFQVy1laXNlWDZxV2pNRzhETUZfTDRTWEZGODJJcHJiLWFzTGF4NGhablJZVk5UNEpHbzdjV1o4bEJ1MA?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "금융위, 오늘 금융권 긴급회의 개최…증시 안정화 방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4MDNrazVKN1lmOUkxR2pTV215QkNNMHRfQXdCTU5CWkp0TjVFQm90Qm5zdmhPWDU1MUhLeTZTbnI2S3haODJuemRRSjI3eVRnR1VfQnZaUmVyekdYYk15djd6d0s?oc=5",
+      "source": "서울경제TV",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04ZWFHdy1rbmtUdXo5ZmRYeUlteUdQNkFZQldYZDV1WEJ4WkpYT19WYzVscS11RHJXRlJKME9OUHNTMGVWM0t5LUNBSjFzaGJvX2ZkUEo4WEZFRnMwenhmN2Vra3M?oc=5",
       "source": "매일일보",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "금융당국, 증시 불안에 금융지주 수장 소집…증안펀드 투입 논의",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mcWh0RTUwZV9OazFob1RGdDRCZWZDWGFCTHgyV1RpcDN1cG85aUlKRzNfY0tUQXhobzU2N3pkd0ZBVjFlekdHWGRCYVE1OTFTc0hyUGFPb05PMTZvWE1fT0pIZDJaZw?oc=5",
+      "source": "제민일보",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "금융당국, 10조원대 증안펀드 가동 준비...증시 안정·규모 확대 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydnFoVmFKbXQ2cUVTbWFTeUctMVBEVnVuc1FteWNRUnBRSFRmQlBvVE96a2hmZHowQkEtUVlMaU5zUDNiSWFYR2oxamw3cjVVNkh6ZE14VDhVZHZHdGF5bEdsV2hXaGs?oc=5",
+      "source": "M이코노미뉴스",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 인센티브 검토",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2MEM3SzVqZVBPVGg0WWVnZ2V3blhGem1CS0NHYlZDa1lhRVdqMlc0QXpaOGtHZWo4TEtDMUl1XzVWZEU2RTF0MEdmTTdncF8xQ2VqTk82VmJVTFc5QWljV1dmcXc5bnhVRVE?oc=5",
+      "source": "nbn 시사경제",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "‘10년 고정금리’ 주담대 확산되나…금융당국, 총량규제 제외 검토",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUTNpRG96dUh5Ul9TaHJVTWxfWmtOWlYweWU1NjJ3MExob25PRTNaY2FrUjZGTHdXWFpBTC1mdDhQSVVnN0owcFJKTXE5OF9qTXVBZS00WmFkSWtudW1yZ3pBZE1fcmZCYjBYVmF0T29UNzhNRWfSAWZBVV95cUxNa2dYdm9oTXZLajdETnRWMzZrejZ6S3UxcTFnaE5UbmpMMG5qUDRmRWRkRHl0Tk5TRXJKdnJ0Ym13RmYxRGE1MjRoUE53eVVWTExiQmVtZXJDLWU4T05QdWMyNjFKLXc?oc=5",
+      "source": "동아일보",
       "date": "2026-11-29"
     },
     {
@@ -28,52 +64,16 @@
       "date": "2026-11-29"
     },
     {
-      "title": "금융당국, 10년 고정금리 주담대 촉진…목표비율 개편·총량규제 예외 검토",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15d1NNYUI0RHBPOWFrZkp5V2gwa1paUmYtY2NtZ1NJbTZYT3Q0QkVEeS1DajB6V0FYd0JPSldBTVltV2s5YTd5bGtxdkx6QQ?oc=5",
-      "source": "전자신문",
-      "date": "2026-11-28"
+      "title": "5% 육박한 주담대 금리, 중기대출보다 비싸졌다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzM2NhSXZUYm5VTXJMWS0tZnRYenV5VHkxSU95NlM1ZXFKTi15LURiYkNwcW5yUHNfdnFURGl3bGEtbC1wWkJuN3M5ckpDVkNEVnphcm5Ob3kwSVJVM1Nnc01qYUQ2eUszUFE?oc=5",
+      "source": "천지일보",
+      "date": "2026-11-30"
     },
     {
-      "title": "'10년 고정금리' 주담대 나오나 … 금융당국, 가계부채 총량규제 제외도 검토",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wdVl5dUVwZC1wakQ2b3l6REQxUWp4TWt2dkRNcVY1Rk5CR044UFcxaUljalhDbEtjOUtIaWJYNEZPaUU2TTBFUTFJQ0ZQdi1ySlNVdklfVzVQZHpsMWZsYmhObmdXSzItQW9mVVhjU1NfM2NiaEg1MG5nNNIBgAFBVV95cUxPWm1Tb2QxcW1mT21ld1JfNkpzTWlQcVVVWl9hVU8zODZBVXBGOUtkZmUwdUNRRWtLVWppdjVtczBieDdNSjVjLWVWcTdHaDdScVYyMnh5a1pmWmFEYV9uWmRhazVXa1Q5cURBRGZ1bjR2SVY4NnVrYWxaZ21oZjJxSw?oc=5",
-      "source": "뉴데일리 경제",
+      "title": "10년 고정금리 주담대 출시…금융당국, 은행 촉진책 추진",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2NQZ3hnMjFUVFlUc29CTk5EbWtnVWRmZWVfZjh1cjFyMW1sRDYwTDA2NkROVUlGUGNta2lVYnRDaWVSNjZOclJmNUtsaVFtMWltOTFiaWxWYkdJQXBnNTdjVGc5UjR5azhLNXAtWFY3emVFQllpZDM2cDVzb21hWXBSWmktaU1ndURjbUpB?oc=5",
+      "source": "국제신문",
       "date": "2026-11-29"
-    },
-    {
-      "title": "금융당국, 10년 고정금리 주담대 확대 추진···실적 인정 방식 개편·총량규제 예외 검토",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVA3V0pXODJhb1FDVkU1bTJEaGNqY1pKTDQyMDd4bS1sZ01xalBnaGdMVlV5WlpHYWpuY2ZxdUxiaE5xSU5tVzdhYzhrRUdna0xicUV0bE85TUhpTk1CMkZHaFpNdzF3RXc?oc=5",
-      "source": "서울파이낸스",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "금융당국, 10년 고정금리 주담대 확대 추진⋯총량규제 예외 검토",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nOTZ0ODROeF81cFNaaWtobTlpTkhZLUsxb0tNUDB4YmNGVXFPb2lpcVNmblFNYlpLbjVVcGtRWmhpMElJZ3M1elR0elByUTdydDMyTWE1ejR4Zw?oc=5",
-      "source": "브릿지경제",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "은행권 '포용 온렌딩 대출' 추진…중저신용자 금리 3~5%p 인하",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03YWdDNGx3aUVmaEZlTmx2RzQwUWZOc2JfVklodWpmSWpOUzl4RFR5WG9Bb0xBWUpfNVZmZTZJOUZwME1BMXRjWUU5aFRVQndlblpwMDRRS3g5S1JlMWhqTEo2UzNKd0hmcnd2Ug?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "10년 고정금리 주담대 확대 나선 금융당국⋯총량규제 제외 등 검토",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmbnozX1QwNC1mRWNPam9OUDlRZkg4NlpncnpHOF9WaGlBemhWRDhRaVp3X1VoWjFmaVFQTk5mRFRWdUg2VFc0US1uaHdUVkR0QldUSA?oc=5",
-      "source": "이투데이",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "증시 안전판 10조원대…증안펀드 실행력 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcjZpOVNzMlBvMXh4QmlqQ3AtUlBLaENoVVQ0MGlHSHlrMmZNclZZdU9nRW1EazVRZzVVSGRKUmgwRHROVzlqZlpPUkJ0VGUyRjF5dDkyWlVJbEZGYzNfUnNMeVBYWHM0?oc=5",
-      "source": "www.ebn.co.kr",
-      "date": "2026-11-28"
     }
   ]
 }
