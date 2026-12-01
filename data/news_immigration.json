@@ -1,25 +1,31 @@
 {
-  "generated_at": "2026-11-30T02:27:55+00:00",
+  "generated_at": "2026-12-01T09:44:00+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
     {
-      "title": "코스닥 상장사 영문공시 7.1% 불과...외국인 거래 늘어도 정보 접근성 제자리",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQi1pdUp5SmNCbEVGTkg4QmlYR0Myb0YwczFOUHJXcHhqbkloRmU0WkNxb05qMEFMdkswVk91UzZQQzJsSXU1MGZCa1VZOF9fOGFZNU9MZlpfU09VaWlUU0xoZnExY0tfTU8yb2tqMkNsX1VldEE?oc=5",
-      "source": "파이낸셜리뷰",
-      "date": "2026-11-30"
+      "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRzFHNVRFSDdrdGJ3WW4wWGRFTEZiRnZldFFlcUpVd0VLUXMyYmdhWkpsY2RUUUM4cjJrUDdMMjZDRm44aGJVeXA2UWNhd0szNTU2NG9aNkk0NVhy?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-12-01"
     },
     {
-      "title": "증안펀드 기대에 삼전닉스 반등…외국인 매수 이어질까",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BRlJWdjY3Mm1jSFF5WDJfako5ckM0ZzNJVjRaejdRdGZkQVZKMHhJaG5vYTc5Y2lRMkxWWFZrWW53TEFTT1hjemE3UzJoZnVralRtZ2VfLTQyeEo3R0w2RDl3ajhxNWRvNmc?oc=5",
-      "source": "컨슈머타임스",
-      "date": "2026-11-29"
+      "title": "코스피, 외국인 매수에 5,284선 안착…반도체 앞세워 나흘째 상승",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MX2hTTlB0NFY3NDYxTE15akNaWkpXeWd3TmdUYlRHUW9JVGNkUTR6MXp3bEVZS3hhUmlEbDRtckJnNU0xNEFzOWd1TERiM3pmVTlSQ3lXM1pKLS1qWkw5b0Zma3UyUQ?oc=5",
+      "source": "제민일보",
+      "date": "2026-12-01"
     },
     {
-      "title": "[주간투자전략] “오천선 재도전, 정책 반등 속 차기 주도주 선별 전략 “ , 11/30(월)~12/4(금)",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pd2pvSkVRNkdCblQ2cnZsZ2RDYUM2TERFSWRSUks4WFJkRmswY3BTYW5SdzJMbUVnWVVYMjBxNXI5Z0JSV1REbTQxU2dEWjA0aUVyRkI2VFFqMVphTHFfNUEwWWhxblJzZVh0SkVKWkFLOXZNWWV6eGYzQ0N2Zw?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "date": "2026-11-29"
+      "title": "'팔자' 외치던 외국인, 하루 3.3조 샀다…증안펀드 효과?",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yZWg4cUhXQk5iYk1vbGJMVHJJUk41T29Mb2g5eldVekphazRyUjUxc2tXX1BfWW5JX1kzZ0Ywc29Qd1JtSk4yUlZRTldsaFItRnZjTWE5a3FPcEdYVWt1bQ?oc=5",
+      "source": "뉴시스",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "작년 외국인투자 ‘역대 최대!’",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUJ3RF9aYUh4cmpiZTFEN1B4c2FiVUdMemhfUlFIcml6dXV2Nk9tR1laN2o1SE8yV21WWl9FdVJacVhMS09LN1lMdmRXYmVQNzFCOG9zdEFGRzJEVHluaDVhX2RMbHpEV2NhMk1OU1JSZTVaX1ZZVVpxbWsxakVMcjRDaVRXNUxnUGc?oc=5",
+      "source": "산업통상부",
+      "date": "2026-11-04"
     },
     {
       "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
@@ -28,52 +34,46 @@
       "date": "2026-11-15"
     },
     {
-      "title": "외국인 투자자들이 사상 최대 순매도를 기록했지만, 전문가들은 개혁과 외국인 직접투자(FDI) 유입으로 추세가 반전될 것으로 예상하고 있다.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0t0R0Ywak9YOGVYX2ZvdFBLSlBqZFdxWEhDMUoxc05Ed2hNUV9vTDN5REtfQnN5NWJjeU05YldHaXBEQ1htZHk4Q1lUY1FsTWVOYWd3TDNQSG5Va2Z5MUNId3AwRmR1T0lLbi1peF84dzBRTmFGOXI0ZE9qYWQtaVNRRVBKQ0htVE93UlNOQ1kyMjdRTW9YSGlueHpZSVAyN0hN?oc=5",
-      "source": "Vietnam.vn",
+      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
+      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
+      "source": "Thông tấn xã Việt Nam",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "코스닥 상장사 영문공시 7.1% 불과...외국인 거래 늘어도 정보 접근성 제자리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQi1pdUp5SmNCbEVGTkg4QmlYR0Myb0YwczFOUHJXcHhqbkloRmU0WkNxb05qMEFMdkswVk91UzZQQzJsSXU1MGZCa1VZOF9fOGFZNU9MZlpfU09VaWlUU0xoZnExY0tfTU8yb2tqMkNsX1VldEE?oc=5",
+      "source": "파이낸셜리뷰",
       "date": "2026-11-30"
     },
     {
-      "title": "주요국의 외국인투자심사 제도 강화 동향: 특징, 리스크 및 대응방향",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TaDRTTDBJSF9zV00tRzNIaVJ6SGRSS2tPNWI2Z1Z5b3BGMWFZR3dWMVFBZHFWOUN6dVhiUjZMSWVlNXpOUFBLWFVoWGxmVnZIVGhLa2dnVXF3SEtwamRlb0dCeU1EZm1OVmpkY2V30gFyQVVfeXFMTndUZWtsM0ItRGI3SFBmSmhhd1NFbWZNZmR2MTV5ZHYxNm50U2VHc09QVWNzd3MzYjhtMGhIMnpfenBFV2JyQVNuUzhhdXBLT0xiMTg5ZkFIM1FVbWQ1UzM5dFpnSEcwMWtxbDVYb2trNEZR?oc=5",
-      "source": "법률신문",
-      "date": "2026-07-30"
-    },
-    {
-      "title": "금융위 \"외국인 개인투자자도 국내 주식 손쉽게 거래할 수 있어\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vU0tySkdwTGJIVEs2d0lZUTQ0ZTRyMnRxazVqa290cUZ6c0M3aTdHQzBGZ0JrVFZFcFozZFpCTTh0Nk1YeW9lSElKUDFkM0d4NEFMT0VVQmVHTEkyVjRFNUc1VUJ1MUxRUlFOV3o5WQ?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "2026-02-26"
-    },
-    {
-      "title": "대미 투자 관련 투자자-국가 분쟁사례 연구: 미국의 외국인투자 정책 변화 검토와 주요 판정례 분석에 따른 한국 기업과 정부의 대응 방향",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PNzdJa3dQOXJUNlVNc29yOUk4WkxMYkpXVUJDY0p4c3QzcE1DU3BIX0czX3BJV2taaEdfT0p0Z0xRaXJ0cS1CYzhaV3VuOXpHcmp5OXRzY2ZEN0p4WnJHUGkxN0hRaFZ5Qkhn?oc=5",
-      "source": "KDI 경제교육·정보센터",
-      "date": "2026-08-12"
-    },
-    {
-      "title": "2025년 연간 및 4분기 외국인직접투자 동향",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SQnRGcThxelM4dl91LU9HVktaV081dHpPcmhYZEFxZXZqNmdPak5YRVlpTGNfSVkzYmpmTW1wb2luc24weWIyNkpwQ1AwamhBbTl6bElJNlJCQkp1Y2RXNDN4WVlZYV83RkJzUQ?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "2026-01-07"
-    },
-    {
-      "title": "외국인 투자자, 2월 국내 주식 역대 최대 규모 순매도",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hLThWVnV5bTdfV1JmckUtTXNtR05DcDBHUXR2MVBJakNWUHBhcEtXZzZacmV0S2Mwc0htMnZoZThMc1dKUDFVejhOYk5NVVNtek8zTFJJRUFsa09sTlEwaEt3OU1ncWt1UEww?oc=5",
-      "source": "KDI 경제교육정보센터",
-      "date": "2026-03-04"
-    },
-    {
-      "title": "연구보고서",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fS2E2SWFtbFAtek1taG5CNGxYNnVYSF9VU05OVHc4a1ljSXdZV1RhY3NhX2FTUWFiQVZqUXVoWDVNanh2OHBJRzROaGdvNi1nV1hwb0l2QlBZM2plU2o5OGVxXzRpMVFmVWg3emlDc2NhUQ?oc=5",
-      "source": "서울연구원",
-      "date": "2025-05-20"
-    },
-    {
-      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
+      "title": "급등장서 개미 삼전닉스 9300억 팔 때 외국인은 ‘이것’ 샀다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BT1lXWmQ1VElPRGYtZXVsQlVKYzAtc1puTmZEczJwN1ZJOE5wMmdVUVhNcUVJNl9GQ3NZc0lVWTF3WHplQ3BXcklHOUxQcWRpU0E?oc=5",
       "source": "매일경제 마켓",
-      "date": "2026-11-28"
+      "date": "2026-11-25"
+    },
+    {
+      "title": "'증안펀드 증액' 코스피 3.4% 급등…외국인 8800억 '사자'[장중시황]",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1reGwtWVIyeVNUNjY2SkF6VDRDT1JocVZ4VkNyVUZoOU9EVHpTb3ZDajBUNmRkdGZwSVozdXJpemsxZXhndVJneTNtTEtlVkM5clktMDlHblpoSXlabXk0?oc=5",
+      "source": "뉴스1",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "정책영상",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGRDRGxTcmNOYUh1TUxPQjg2MXRVb2dwOFVwMlFFZTZpdDdYNW9DSTh1TlF3MXZmRndLR0hqQmI3RFNvaUlMbVZIZU85VlpnWGVhU1ZxYkVub0N0VTQ5VmhLM19ZcXE4d1pnRkhXWlJIZTBhQTRHMFEzZEIzVWtLM1kzbWJfUDJyd2c1NUNBaEVlTF9VLWpLMjl2VkJGRjhDOTdZ?oc=5",
+      "source": "금융위원회",
+      "date": "2026-11-14"
+    },
+    {
+      "title": "\"외국인 놀이터 됐다\"…한국 주식 산 개미들 분통 터진 이유 [분석+]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OM2tVX1B1QlBGZnI3NUpXZEtVb3VCX3VFb2ZUZVJ3dnJNOWhfU2R0aXBHcGVXTnpyRzZBUFhOcThVWi1UODA3LWFtaEhyaEZaOE5kODlxMzVPdw?oc=5",
+      "source": "한국경제",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "비수도권 외국인투자유치 강화…지역성장 지원",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yOXh3S1k1dm9SRXE3bDRNSHNMYXMtWlAzMmJkX2FkSkM4ZTI4RGVvc3dCNmFaV3gzeXZFY1lMbUdNa1d0dnRNZmI4TFNxSHNQN2VDa0EwZjQtT1ZDUmFHYkhKUlZ2MHpMaUw4UVFtZ9IBc0FVX3lxTE1STHJmaklhaFUwd25nOTVZTWVDX0YwUklHODdPUVJLUWpscjU4MEF6T2R2U0hESWhobGJzdFI2Q3hqUjhOZzhpWTBaQU02QWQ3djBfV29ZNkFGLXpTd25qUlFmeHJDMjFlbWtzTDFqd1ZUTFE?oc=5",
+      "source": "뉴스웍스",
+      "date": "2026-11-20"
     }
   ]
 }
