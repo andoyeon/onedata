@@ -1,79 +1,79 @@
 {
-  "generated_at": "2026-11-30T02:33:04+00:00",
+  "generated_at": "2026-12-01T09:47:02+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "연이틀 증시안정펀드 회의...\"추가 출자 여력 확인\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tR1RCY0lHM2dicVhSd0ZtajZRaGxWTGF4Q21FZFpoTlppWWRYV3lpazk4MFpKcXdBN3J6NzhXbl9MTERUTW5zVU1EZldBWHdxa0phbUVZNDF4cEJlZVE?oc=5",
-      "source": "YTN",
-      "date": "2026-11-29"
+      "title": "금융위기 수준 조정 거친 코스피…12월, 금리 부담 덜고 반등 모색",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfY0l6NW9CVWtyOFJCeS1NZUxVMnl0N0pqa1Zfb2c2b3o3TFMwczN0aGN3V25wRlIwS3JINTh4NmlETmRRalpGUVRoTWdGRzkyeW02bThKcERWdXR1V3huMVVQVQ?oc=5",
+      "source": "에너지경제신문",
+      "date": "2026-12-01"
     },
     {
-      "title": "\"2008년 금융위기 때보다 나빠\"…외국인 205조 내던졌다 [분석+]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ucGh0RTlKQWVncjEwVzF5bUE3SU9oS2tDUS1PbWNsNWEwYzN1UFZ3ZTlETFdGTExqRl9FN3dyLWN0RUZ1TDdMVkxITHA0VGF4Z2d4X0tqUjBmZw?oc=5",
+      "title": "[기획] 5000선 넘은 코스피 연말 6000돌파, 금리·반도체 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVNWx1c2d2Y0VyOGJJdFpEZm55Y1locFQ1UXQ4TWF6ekk4ZE1KRmdNZ1NmZ3MwdnJzNldFOW1WUzJ4MmtoR1RFVlV2bWpiUEprTURaUngwVDVQVjVNbFBfUEhJZnc?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "경남 중소기업 금융비용 부담 가중…영세기업 대출금리 8%대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0WERzSW45bmJURnAwemJmenlSTks5dkF6V0ltY3JJRUVYakJkeEM4RUJ1NGo1dTBWQ2tmVzdwN0xIdzZlTTJSSXFhUkd1c0cwRVdQMGw4Q2lBZEt0UnpZajM5SkhrUnZVamc?oc=5",
+      "source": "경남도민일보",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "KB금융, 금리 상승기 채권 운용 무게추 이동...'매각'보다 '보유'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icl9YbG94dHZRR0dISDV4eTVEUjdaMjdEeGhvTnVENmozdTJxMThnWWpmakdtQlZNNzVsd0wwQTRVamNYYl90Tk5ZaTlFWXJ3VHVKOWh2SHZLWXBhZWNNSE94NjFKa1M4?oc=5",
+      "source": "녹색경제신문",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "우리은행, 주요 예·적금 기본금리 최대 0.25%포인트 인상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ieERYcnVlemM4X1dmUlF4ck9xXzhMNG9iR3UwMHpmbUpTaXozTDJmNXJQOEdzM1lHMkZlS0ZjazFiYUgyU2FmcXVKMzExYl9zVmptUnZBTHdwOXYwZHNhNURDWEJQRFdneG5B?oc=5",
+      "source": "BBS불교방송",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "토스뱅크, 퇴직연금 정기예금 출시…최고 연 3.75% 금리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2dXFkVWEtcWU3MGtSMlViWTdKRWJfTV9BTERweTQyVFFPeU5JOEdGc1VXcER4dVJJSld2ME9mRGFYTVFQdUVXUkhKT1BCaDdUVzRPMi1WR1JKc2NTcXF5TThmYnh2cmxnSUp1ZQ?oc=5",
+      "source": "뉴시안",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "제네시스, G80 12월 특별 금융 프로모션… 할부 금리 3.7% 적용",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oeEVwTGNTVmc2SGxHWTY1Vmh3bzRQdGQzaGYwTnViZWVEbWJUdjNVanpmVjIzMnBnemhIcm9FUGtMQkJPcHdOcEhrZE03cWtlc04zcXprQWo0OE1s?oc=5",
+      "source": "오토뷰",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "[금융 게시판] 우리은행, 예·적금 금리 최대 0.25%p 인상…기업은행·경남은행은",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrOE1TYjRMU2xtbFg2X0ZPcmRMRFFiNXFmY0Z2a05kMnN5aVJqY1NZS25nRllTbXRHUXVza2RIdVYzMlRHei1LYlZIZWF4bXd1SThDbFdNOGp5eG5sNU02RF90UnJQUkYxa2E0?oc=5",
+      "source": "라이센스뉴스",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "덩치 커진 증시에 증안펀드 확대…금융권 부담 불가피",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SNUluZUIyZXRTMkdsQWxTV3hmTENfSXVYWVZKakxvVGlnekxNTWhtSnJHelRPMVdyT3ZqRnlhYzl3Q1dMVjlTbUxxUjB6bENOQzYzRGJtVzdMWWh4Rm8yLWhpSV9BTWlJcV9B?oc=5",
+      "source": "대한데일리",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "우리은행, ‘예·적금 금리’ 인상… 최대 0.25%p",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvQzRIcVJ3c0hCV3k4UUI0akNCV3lIOHNDM0NmUGJRUnI2ZU5GNGxHYWYyMDB1eWZQekg3SGt1ZXJrNFBQNUVwQTBHVG1FMTZ1NnJzTXZadFhQSGc0NkNpN3FUQm15YUNZcjNr?oc=5",
+      "source": "비즈월드",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "제네시스, G80 12월 금융 혜택…할부 금리 3.7%로 인하",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1MzVxMDhIY083VWotSlY3cFZUdWUwcEZkTXFBRXBIaGdmVGRHR212V0FabUU1TUczVnk3OVRWNlFtUDd4VDE3VkI5UDZFdWtuTDdqOXJjN0dMdllh?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "美가계 금융자산 40% 이상이 주식…증시 충격에 취약",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00cmV3RmQ3THpsclA3RGo3QVdsZnRMVW1fZWdxSE5YVXBHUEpCcWc4OV9ST242T3c0QjIzQ0VEVmFUZTRrMmdmSlFxQk13bHdCeGd1RDY0RHQtdw?oc=5",
       "source": "한국경제",
       "date": "2026-11-30"
-    },
-    {
-      "title": "[이슈체크] 증시 방어에 얼마 쏟아붓나…증안펀드 증액론에 금융권 긴장",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sbW5tVjVrM3pHbXFvOHc1M1ZOYjVrTEZRdzhfYkY4NVFQVy1laXNlWDZxV2pNRzhETUZfTDRTWEZGODJJcHJiLWFzTGF4NGhablJZVk5UNEpHbzdjV1o4bEJ1MA?oc=5",
-      "source": "조세금융신문",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "금융위, 오늘 금융권 긴급회의 개최…증시 안정화 방안 논의",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4MDNrazVKN1lmOUkxR2pTV215QkNNMHRfQXdCTU5CWkp0TjVFQm90Qm5zdmhPWDU1MUhLeTZTbnI2S3haODJuemRRSjI3eVRnR1VfQnZaUmVyekdYYk15djd6d0s?oc=5",
-      "source": "서울경제TV",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04ZWFHdy1rbmtUdXo5ZmRYeUlteUdQNkFZQldYZDV1WEJ4WkpYT19WYzVscS11RHJXRlJKME9OUHNTMGVWM0t5LUNBSjFzaGJvX2ZkUEo4WEZFRnMwenhmN2Vra3M?oc=5",
-      "source": "매일일보",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "금융당국, 증시 불안에 금융지주 수장 소집…증안펀드 투입 논의",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mcWh0RTUwZV9OazFob1RGdDRCZWZDWGFCTHgyV1RpcDN1cG85aUlKRzNfY0tUQXhobzU2N3pkd0ZBVjFlekdHWGRCYVE1OTFTc0hyUGFPb05PMTZvWE1fT0pIZDJaZw?oc=5",
-      "source": "제민일보",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "금융당국, 10조원대 증안펀드 가동 준비...증시 안정·규모 확대 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydnFoVmFKbXQ2cUVTbWFTeUctMVBEVnVuc1FteWNRUnBRSFRmQlBvVE96a2hmZHowQkEtUVlMaU5zUDNiSWFYR2oxamw3cjVVNkh6ZE14VDhVZHZHdGF5bEdsV2hXaGs?oc=5",
-      "source": "M이코노미뉴스",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 인센티브 검토",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2MEM3SzVqZVBPVGg0WWVnZ2V3blhGem1CS0NHYlZDa1lhRVdqMlc0QXpaOGtHZWo4TEtDMUl1XzVWZEU2RTF0MEdmTTdncF8xQ2VqTk82VmJVTFc5QWljV1dmcXc5bnhVRVE?oc=5",
-      "source": "nbn 시사경제",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "‘10년 고정금리’ 주담대 확산되나…금융당국, 총량규제 제외 검토",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUTNpRG96dUh5Ul9TaHJVTWxfWmtOWlYweWU1NjJ3MExob25PRTNaY2FrUjZGTHdXWFpBTC1mdDhQSVVnN0owcFJKTXE5OF9qTXVBZS00WmFkSWtudW1yZ3pBZE1fcmZCYjBYVmF0T29UNzhNRWfSAWZBVV95cUxNa2dYdm9oTXZLajdETnRWMzZrejZ6S3UxcTFnaE5UbmpMMG5qUDRmRWRkRHl0Tk5TRXJKdnJ0Ym13RmYxRGE1MjRoUE53eVVWTExiQmVtZXJDLWU4T05QdWMyNjFKLXc?oc=5",
-      "source": "동아일보",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "증안펀드 20조원대로 커지나… 5대 금융, 그룹별 약정액 최대 2조원 검토",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzRVNnNNMEFYellPdlBjbUl5SUtPNTd1WEVYczJiOVgtLTExRGhRa1RadUU3YmdZbmRyWHF1TmV1RnY0dF9pbWQ1Z3Z0eFVEeG4wM0ZySmR3SDdOMmJ5YkdrU3pualkySXJjeXhXN2d1SXhxM3Y1emVJQ3U1QWM2b2F6N3JrUmdFWG44?oc=5",
-      "source": "조선일보",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "5% 육박한 주담대 금리, 중기대출보다 비싸졌다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzM2NhSXZUYm5VTXJMWS0tZnRYenV5VHkxSU95NlM1ZXFKTi15LURiYkNwcW5yUHNfdnFURGl3bGEtbC1wWkJuN3M5ckpDVkNEVnphcm5Ob3kwSVJVM1Nnc01qYUQ2eUszUFE?oc=5",
-      "source": "천지일보",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "10년 고정금리 주담대 출시…금융당국, 은행 촉진책 추진",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2NQZ3hnMjFUVFlUc29CTk5EbWtnVWRmZWVfZjh1cjFyMW1sRDYwTDA2NkROVUlGUGNta2lVYnRDaWVSNjZOclJmNUtsaVFtMWltOTFiaWxWYkdJQXBnNTdjVGc5UjR5azhLNXAtWFY3emVFQllpZDM2cDVzb21hWXBSWmktaU1ndURjbUpB?oc=5",
-      "source": "국제신문",
-      "date": "2026-11-29"
     }
   ]
 }
