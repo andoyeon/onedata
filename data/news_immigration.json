@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:35:44+00:00",
+  "generated_at": "2026-12-03T20:52:22+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
@@ -10,22 +10,16 @@
       "date": "2026-12-01"
     },
     {
+      "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRmU5Q0Q5d2lsMTNlU3U3NEVVVFZVV1Q3QnZzLVBaY01qRVB3Ylc3aTVZZDJCcjRHS19qc3NkenQzVllrTkhDWVJZZ0Q4dVByMEE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "2026-12-02"
+    },
+    {
       "title": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6ckZLRVE0OUphTVphUF9XUFV0LWRyejF4T0tydEdCd1FiQ1JZT3FaQWZMaVNKZlMwLUI1THdRel8zcGRhZnp5ZUI0LW9ld0RnZmwwMDVPVk55ZHha?oc=5",
       "source": "뉴스핌",
       "date": "2026-12-02"
-    },
-    {
-      "title": "외국인 투자자, 인도네시아 채권 매수…18개월 만에 최대",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQR0hjdlpvMy1oRzRBS0NCdFlxR0tPTksyYkNZQWZKR3p2ZDZxZjVPWFR5X0VoN1cwRjFWUW05TmVua0VkakVGUUp5ZjZpVjlwVzVzNkp4cl9XTWxyOFZjRFRuVVhpZEpBcjVkN041NXpXbS1IaVExQjQzRU9sWURKTXo4b1pacWphMmFPZk93bk9vcG5LYTF5MTI1bHM5dHR2VV83M3BtaGZvNlBsSGpRWUt3M25NQTl6R1JMcER4bkxLVDlWVlUtSXR4OERCVjd0ZTd1OTZBYTc4VmFIYzREaVFNejRKZGZlZFR1eXlHc1hvZlRJMFB2Z2w1QmV3WWdlWDBHNHhMa0hlQWhWcllMZ212dF9CNy1KSUZRTFdwdHA0ek1OVmtqRE1saXhNSm9HRzFDTFBpNXVabDFDNGhxSjExY1RHcTNWcjhiVGRLYkQtS2duUUR4NkJhdnVNUQ?oc=5",
-      "source": "IDNFinancials",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "“산타랠리냐, 또다시 급락이냐”…12월 증시 좌우할 3대 변수",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wbGZiSEZTMHlRRUQ4c3hKYmtoOTZ0Z2JWTTdCQWRhb3VuVzZLUElKemdfemMzQkpTbEFIdW9qTXhGTTBTSld5Z0VZa1F3d0w3aEE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-01"
     },
     {
       "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
@@ -40,28 +34,16 @@
       "date": "2026-11-15"
     },
     {
-      "title": "쿠바, 외국인 투자법 개정: 주요 신규 사항",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnh1MDVMTUhHaEhOTU9lWmlQMnNxSHl3WU5INnhIRWZKcEc4c2lWYUtwMUZsSEsyT0FfcHNmTTBRd2NZRU5TMU1RVDBUUHVoRzEzMzFxeUtwS09mQUxnVi14R0tPb3k4MjhaeHhMVzZGTEJQa3B0NWJqZllySTN1TjMyakdJb2E2U29r?oc=5",
-      "source": "Vietnam.vn",
+      "title": "외국인 투자자, 인도네시아 채권 매수…18개월 만에 최대",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQR0hjdlpvMy1oRzRBS0NCdFlxR0tPTksyYkNZQWZKR3p2ZDZxZjVPWFR5X0VoN1cwRjFWUW05TmVua0VkakVGUUp5ZjZpVjlwVzVzNkp4cl9XTWxyOFZjRFRuVVhpZEpBcjVkN041NXpXbS1IaVExQjQzRU9sWURKTXo4b1pacWphMmFPZk93bk9vcG5LYTF5MTI1bHM5dHR2VV83M3BtaGZvNlBsSGpRWUt3M25NQTl6R1JMcER4bkxLVDlWVlUtSXR4OERCVjd0ZTd1OTZBYTc4VmFIYzREaVFNejRKZGZlZFR1eXlHc1hvZlRJMFB2Z2w1QmV3WWdlWDBHNHhMa0hlQWhWcllMZ212dF9CNy1KSUZRTFdwdHA0ek1OVmtqRE1saXhNSm9HRzFDTFBpNXVabDFDNGhxSjExY1RHcTNWcjhiVGRLYkQtS2duUUR4NkJhdnVNUQ?oc=5",
+      "source": "IDNFinancials",
       "date": "2026-12-02"
     },
     {
-      "title": "12월 코스피 변수 3가지…연준·AI 반도체·외국인 수급 주목",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fQzlTTWlQeFNLV1ZtQThwRFpsVUtOOFRLY24zWFBQWjF6RHZ1S0lJT21xMlpqRUNtdnJhWlBzZUV4TmdBREpxcEcweGxpV3hY?oc=5",
-      "source": "블루밍비트",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "중국, 한국 등 49개국 무비자 2028년 말까지 연장…상하이 외국인 관광객 626만명",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2b1RtSVVmdVBrQVN4Q3RhbjZXRHYyVElnM2RmaVZpcnJLTEx5YndEMW5xdVJKZUhjR2llWkFmUV9BY1BOZHIzTHQ0UFVxZGgtTDcxdmRrZ3RiT1E?oc=5",
-      "source": "일간스포츠",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "[투자전략] \"반도체 낙폭 다 메웠다\"…외국인 사흘간 5조 순매수",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ra1pQWlRGMDJLWHFFR0FUOTBVUU1PMTdKTjRDbzhZdTRhUW9SSVMzSzUySXpyMVBvcWxUWlY0aVdlWVYyamZLN00tS29wQmhjWjlGd0F3dEdPenUzWVJ6T3kxQ24wNWd6dUh4RXY3Q3cxNkhI?oc=5",
-      "source": "파이낸셜포스트",
-      "date": "2026-12-01"
+      "title": "정책영상",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGRDRGxTcmNOYUh1TUxPQjg2MXRVb2dwOFVwMlFFZTZpdDdYNW9DSTh1TlF3MXZmRndLR0hqQmI3RFNvaUlMbVZIZU85VlpnWGVhU1ZxYkVub0N0VTQ5VmhLM19ZcXE4d1pnRkhXWlJIZTBhQTRHMFEzZEIzVWtLM1kzbWJfUDJyd2c1NUNBaEVlTF9VLWpLMjl2VkJGRjhDOTdZ?oc=5",
+      "source": "금융위원회",
+      "date": "2026-11-14"
     },
     {
       "title": "비수도권 외국인투자유치 강화…지역성장 지원",
@@ -74,6 +56,24 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0ZXVndROTJKT0FNc2xtRGJCcmxUY3NhLXMtWHVSYTJEd1N0M0FSSk03MzZmakQ5Q2pjQUQ3TDYtQ3h2X2hkcEdNV2JrR040MF90V09saURpMk01MkZLSmNDSldXZmVBeFI0NGd2bWR4VGM0R3VnTjVBMEFfNHJmcHpxMGJUV2RvZjlqNE80aVVjZFUtWUNlZtIBmwFBVV95cUxPbFJXVmtCWXpSa0xiOVBNOE56VjZneDF0NG1LS0JPZ0JUc2dJQXA4WHV4b2xqWTZzSUpCSFpEM3ltNHY2eEhxemotcjVZMGhuNGR6bVRXRmRUSDZKU0xvV0dLNHVIbUZ6TE5DVGQybUlySmxlNjZwcnVMV3hWVnFsY3FEbFF5U0ozR0xNZk9FbzJTT2hObTItX2JUYw?oc=5",
       "source": "VOA 한국어 홈페이지",
       "date": "2026-10-01"
+    },
+    {
+      "title": "\"실적은 대박인데 왜 자꾸 팔아?\"…외국인이 반도체주 내던지는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UU25vZklvT3dxXzNrSkNVREtZSkM3TVVoNnBQZkNxTUd0WHNaenZjanNPZ1NxUmpGb0NNRzlhVW5aYnY5Z0JtYlBqUnRNT1hieFFPbTVkS19lcHV6aGpzWg?oc=5",
+      "source": "KBC광주방송",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "충남 외국인투자기업, 산업안전 강화·상생협력 네트워크 구축 나서",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CYjhmMFZkajhHYkIzUDdkaXJlaVR6N2JkcVZSY3BDclFKaXRyT1kwY2dsa2xZXzZyLURLbS1nT1FwRXNoYnE3N2p2ZEdZTGhuT1NPV3RJd1k4RDFwMnhiZ0F1XzhVYzdSZEE?oc=5",
+      "source": "충청매일",
+      "date": "2026-11-21"
+    },
+    {
+      "title": "\"외국인 놀이터 됐다\"…한국 주식 산 개미들 분통 터진 이유 [분석+]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OM2tVX1B1QlBGZnI3NUpXZEtVb3VCX3VFb2ZUZVJ3dnJNOWhfU2R0aXBHcGVXTnpyRzZBUFhOcThVWi1UODA3LWFtaEhyaEZaOE5kODlxMzVPdw?oc=5",
+      "source": "한국경제",
+      "date": "2026-11-12"
     }
   ]
 }
