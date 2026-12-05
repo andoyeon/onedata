@@ -1,61 +1,25 @@
 {
-  "generated_at": "2026-12-04T10:34:44+00:00",
+  "generated_at": "2026-12-05T02:48:54+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "코스피 5% 급락…양 시장 매도 사이드카 발동",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TcDVJSlRvWFVzVzAxQmxLYjNjX1pTSThoR0dBSnQ4cXBkQnJpNFJWR2J2b2dSWVJMa3JQZHhmMTI4TDVBMkVyNjVOaGNXUFFlY1lNS1lSR0VodGlUSUdENnpwTmhWOWgwOVlucWRBYTgzdDTSAXdBVV95cUxPT0dWZWJkc1ZDRjFRb3BuNEdPQkN1cm9INDV5YVJTVlozYWh5R1NmdWRKcnVkVXp4aE0tZXlEbWM4MGxCVFA3MFZvU3JYYkRFUm5SX0pmbW1XVFFMZUFFYnJUSzBkdkR2bGFjb1V1VkNFUXhXSktHZw?oc=5",
-      "source": "스트레이트뉴스",
+      "title": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDBXb3U4VHFLNXBoSmVELXVhTHl4YnZtenJqWnVYSW03X29nc3pGNTlRSWsyUlVOZ0N2UnVjRXBSc0k1N1dPVDRFeUI4RnZuRnZTalJQd3F1WkdLVFA3cU16TW1UQzcxZlUzQmswNnhIZ2pXQ1M2LUt2NW9sZjhpV9IBlAFBVV95cUxNcVNWeC1rcC10Qk9Za2JnWi1iUy1nbnhxelVDX2pGa0tTUHZja3Rud0d1RkFGaVMyMDVpMWVzMEFnbGFHcWFjZGQ4ZlhfZWt6VWFHMlFkZktVVFJraHV6eVhnN190a3pCSGJBdnRqbkdKS2ZqSy1LWkZiQUNPbGtCRWdRN2UyU2l5V202cWMtYXFRc2VT?oc=5",
+      "source": "Chosunbiz",
       "date": "2026-12-04"
     },
     {
-      "title": "일본은행 총재 \"금융환경 완화적\"…12월 日금리인상 전망 탄력",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2FjelhlandYVVFHOFZUa2VSbzRyQ25GN3lORjEtbG9iNnpXcTVUX0NTR1Q5a0JyYjlqZlZQT2stV2N1ek02OXlLX2ItRWd2UjhFUEdUSTZmTXPSAWBBVV95cUxNZ2NDYjYwaDdqcE9FajVXQ1g4Wm82QWUtaG5aYmN3aVBiRllvWm1jckQ0YVRZQXFhSDhvMHZKaHRuNWduOWVqQlo5VEJYMTBfNzFFMkdadTJYdFhPNmpqUDI?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "코스피·코스닥 동반 급락···매도 사이드카 발동",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtUHRpQ3FVZ3hkMTNPcVN5Q1dzLUZXNjVvRk85U1ZtZGhUSllDOUxydkZDWFVzZG9fY21ENWFzVHpaQ0dxeElhcFFOLXdjZG5TQWFSVHo3Vl9ZcDhaYkhaaWpDTWhEMjVtcVE?oc=5",
-      "source": "서울파이낸스",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "코스피, 5%대 급락…매도 사이드카 발동",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HaFYtWk4xc2VpVkpaNEc3ZU1pdUNvS1BlcU1FU0pPRk9mQ3BQelhLLU5HZWxQRjJOWmZxeFAycFViM21OMWdkRVU2eWYydE93a0JqZElISjdROVp6bUROMEhlTS1yTFhKLW4xVdIBcEFVX3lxTE9xeXZxY2pwOG5DUXZHajhpYU9MNFlQLXlYMlM1emNwZ3Y1RmxCUGRGMHJQNTBwRU1famcxVUhNajVFcV9oVHJxc0F6X1FkVW9oZzdVcUJGR24xcnpWQTlqVGtTcmd3U2ZiU3pRZHVMNG4?oc=5",
-      "source": "한국금융경제신문",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "증시 꺾이자 증권사도 '휘청'…3분기 순이익 60% 급감",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZNEJqbTFXc0VRbXVPaDg2RzlwcHlIUnNjY0tTNUV4a01tTmo0RUxHVVRoREtObWlKSVRVQUh2Tkp2RmhIaEUyRDJVdllBN3dEOWFkYkJrZXY1MUZSQ2ZhYjN4OXMyS1BDQnc?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "법인 파킹통장, 하루만 맡겨도 금리 적용…농협상호금융 4일 출시",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcDZNeEVZQ0MzbnBnVERDNGxvLWNGZjUzVTZtUDJ3X29ZdW5TRFpBRHpNbG5NSVBGRENZREZoNFp6akVIZjhOSzBWY3RuTGJsNkNkUFRUVV9RT25VbFgxYURGVExmc2Mx?oc=5",
-      "source": "창업일보",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "신협, ‘3저(低) 맞춤형 신용대출’ 시리즈 출시…금리 부담 덜고 금융 문턱 낮춘다",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DRnJxTXBPMW9kdWt5djhvUkQ5V2Nrc3c1bXNUeXZwX2hxaHhsN1hkX1pJM25Pel8teVh4VVNacFREN0F6SjBiOUk5RWVCZ3lpbVJxc1cwbVZNaGUzcmNldg?oc=5",
-      "source": "증권일보",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "마이너스통장 연체 68% 급증…'최고금리 20%'에 막힌 서민금융, 불법사금융 내몰리나",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c0I3X2lfeWdUd1JmODJGbmlCbnV6N3ZtbGVnZlBNQ1c2YTBSZ0RScjJCb010YXA5WHd6S2pub3VqX0RCVzN6Y2NxcEdXNWg2MjlzMEFZdVFVQ2pYdFh3ZEZFMDJJdXJH?oc=5",
-      "source": "녹색경제신문",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "[금융 한 입] 반등한 코스피…12월 산타랠리 올까",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RUJLU0Y3S0xJUkVWU0hLZ3pROVM1bEZzRG9lcXNERDhaQkswYTI1TVNUc0owbFVIVFl2b29XLV90R0EzcTdZNV9qYWJNdmF5cDhVbG03RTk5TTdJcktYUkRPdk9jMVlQU2hN?oc=5",
+      "title": "AI 악재에 뉴욕증시 일제히 하락…나스닥 2.37% 급락",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMzk5RzZmcGowT01sdkQyNkNHZzM5NUJGYm9aMW81ZUV0Snl1cjRCQm53MDJROVlGWi0xa2taSUdxaTRZc0hkVTBBZnpFNDltR2xUWWlqVmg3VkVqbklJTVFaLUdfcHRmX2ZZ?oc=5",
       "source": "BBS 불교방송",
-      "date": "2026-12-01"
+      "date": "2026-12-05"
+    },
+    {
+      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jOExFSUJORXY2djl3Z2xUNUY2Tks3eGc4VDRBNXhxUGdaOXYzcDVuZHlXUGFkdWs3ak1tRTAxRFdTOXBCam9nY1hZbXJPWnpDSjhXb0ZCSEY0Z1J2OUVvZ3l2RQ?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-12-04"
     },
     {
       "title": "부동산서 증시로…가계 금융자산 비중 9년 만에 최대",
@@ -64,16 +28,52 @@
       "date": "2026-12-03"
     },
     {
-      "title": "금융업계, 증안펀드 재무영향 미미…증시와 함께 증권주 반등 기대-LS",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52bTlKcFZld3lyV0gxQm1FbzdaZDhzVVFNY1NJQXlvNGdMazYxY0F3T2x0clppbTBNampzTjBSeFhWRUdPakRyc01jTFl3UktfZEhDUEhhbDUzNzVMcTJ6Qk1TVDhMOUJR0gFuQVVfeXFMUEk3eHM1bF82bE1qaWpqbjlTaWozQUVNUEpjRFJQQUNzQnFqbzRCdUJyVURja0t5eXZSMlFtZ1pVeTZDZXU1VXYyMHY4MWZMX25pd0tObzFoUzVZN0tEd2RXWTZlaDFjeGZucThrblE?oc=5",
-      "source": "머니투데이",
+      "title": "일본은행 총재 \"금융환경 완화적\"…12월 日금리인상 전망 탄력",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2FjelhlandYVVFHOFZUa2VSbzRyQ25GN3lORjEtbG9iNnpXcTVUX0NTR1Q5a0JyYjlqZlZQT2stV2N1ek02OXlLX2ItRWd2UjhFUEdUSTZmTXPSAWBBVV95cUxNZ2NDYjYwaDdqcE9FajVXQ1g4Wm82QWUtaG5aYmN3aVBiRllvWm1jckQ0YVRZQXFhSDhvMHZKaHRuNWduOWVqQlo5VEJYMTBfNzFFMkdadTJYdFhPNmpqUDI?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "중금리대출 금리 구간별 인센티브 차등화 추진…저축은행 우선 도입",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yeXZXMzlhSXFRNDY3ZU5RTDFPVVJjUmdQcU9SWVZTSFBzRjBMa1N5TjlUUlhMc3ZqWHAwZ3hiQ3lTbWpLVUxDOVBrekNhdVdXRnRpTElGSTctMzVVcU1JSU0tZE03Q2hMaTIyNHctZXF6dw?oc=5",
+      "source": "KB Think",
       "date": "2026-12-03"
     },
     {
-      "title": "증시 급락·거래 위축 직격탄…증권사 3분기 순익 60.3% 급감",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mWV9OVlJkVGxNTnl6amdfaW1ydGtEdzhWakNWakVRc29UdGNnMm5kQjRobFlkN2xUWS1fclJHLVlZZ181SnQxc2RVU2JVejF5eDlVTVNES1VTaXEySlhVM0hPdlJZMGg0WWRZ?oc=5",
-      "source": "뉴스로드",
+      "title": "정책서민금융 성실상환자, 연 3%대 금리로 최대 3000만원 대출받는다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZ3JCMTNJb1ltZFBVUDJmUmcwUXZzTWJPc21xeVJjUTAzY1RIVXlqV0RBRTRSYlBQRUtJZFNXRGIzSUlIaEk5a1cxN2VxTXlMSDJXM2UwMnhMNWxBX2FEVnNiLU1md1pwak8w0gFvQVVfeXFMTkxiY3ZtX0tObTM0Z3pLVG1ORUdPMjNzdW15VlV5VVJTTXY4Q1BRWUpWY1JqenAzOEpFUFFRREdrZlBoWEdfaW5Vc192UDM3b3hSbDBPNDRMYWJJX0JSZUZkSzZFU1NEMmd3M0pIZ3k0?oc=5",
+      "source": "더퍼블릭",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "자영업자 변동금리 대출 급증…금리 인상에 이자 부담 가중",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRT0dSQkJQUFlkR1BaZFpBQWVKeEZOQ2xqLW1iUE5kQ3NNWFU1bElFQ0FYaGVmV1hwb0JGbGs2d2RQajBuQUZWS1J6Z1Z6OGVrYUFNUkZoVzhseFFtUHhtNG1xS1BtZ0lFTFE?oc=5",
+      "source": "금융소비자뉴스",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "[한국재난뉴스_신협] 신협, ‘3저(低) 맞춤형 신용대출’ 시리즈 출시… 금리 부담 덜고 금융 문턱 낮춘다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdE1idnVNdXBudmg2VEVHQVNpN2w0b2NzNnNacnVSR0JLT2Z3ak9kMERZOHRSXzFORlVlR21aQldBdHVnVWhMS3JMUTd3SlplZ003QmZKcjJRM1RDU2xpdWZUd195RGVYQUE?oc=5",
+      "source": "한국재난뉴스",
       "date": "2026-12-04"
+    },
+    {
+      "title": "[이슈] 금리 상승에 가계·은행 '이중고' ··· 비용 부담 증가",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Q0JZRUFVS1N1X2xESnlZMEtiLTgzRkNzQkpZNEFTaE5hb3B1YTVVTm0tWVFFYmdoaHRLRVhYa0ZkT1NkZDZ1cEJieU9oUFp4Q0taMUMzQVgzbGdscWhGNUpxcUctUHNhNU9wUNIBcEFVX3lxTE9iT1doNlpNbGNwMnRraF9MYWp1bi05SXRRajBKbHRNd2NtSDZyQW03OFVyMGpkcFBPeVdxNzNaVVZiRl8xeUl4YUhHWlFqZTM5dHJlc09URnFnLWY3Z1BVVmVKb1BLdnVCR1J5aHI5cGo?oc=5",
+      "source": "데이터솜",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "“7% 이자, 3%대 됐네요”…빚 잘 갚은 중저신용자, 대출 문턱 낮춘다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjc2VJWlh6eUlHLWFvWklRLXEzaDczeW5vZkw4V2lEV0k2Si13b280dHkyWVNrd0VfNWVXU3pRSl82Vy1nNzVINlY2dG9NUkRReGc?oc=5",
+      "source": "매일경제 마켓",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "마이너스통장 연체 68% 급증…'최고금리 20%'에 막힌 서민금융, 불법사금융 내몰리나",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c0I3X2lfeWdUd1JmODJGbmlCbnV6N3ZtbGVnZlBNQ1c2YTBSZ0RScjJCb010YXA5WHd6S2pub3VqX0RCVzN6Y2NxcEdXNWg2MjlzMEFZdVFVQ2pYdFh3ZEZFMDJJdXJH?oc=5",
+      "source": "녹색경제신문",
+      "date": "2026-12-03"
     }
   ]
 }
