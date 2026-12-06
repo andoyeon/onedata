@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-12-05T02:48:54+00:00",
+  "generated_at": "2026-12-06T02:10:40+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDBXb3U4VHFLNXBoSmVELXVhTHl4YnZtenJqWnVYSW03X29nc3pGNTlRSWsyUlVOZ0N2UnVjRXBSc0k1N1dPVDRFeUI4RnZuRnZTalJQd3F1WkdLVFA3cU16TW1UQzcxZlUzQmswNnhIZ2pXQ1M2LUt2NW9sZjhpV9IBlAFBVV95cUxNcVNWeC1rcC10Qk9Za2JnWi1iUy1nbnhxelVDX2pGa0tTUHZja3Rud0d1RkFGaVMyMDVpMWVzMEFnbGFHcWFjZGQ4ZlhfZWt6VWFHMlFkZktVVFJraHV6eVhnN190a3pCSGJBdnRqbkdKS2ZqSy1LWkZiQUNPbGtCRWdRN2UyU2l5V202cWMtYXFRc2VT?oc=5",
-      "source": "Chosunbiz",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "AI 악재에 뉴욕증시 일제히 하락…나스닥 2.37% 급락",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMzk5RzZmcGowT01sdkQyNkNHZzM5NUJGYm9aMW81ZUV0Snl1cjRCQm53MDJROVlGWi0xa2taSUdxaTRZc0hkVTBBZnpFNDltR2xUWWlqVmg3VkVqbklJTVFaLUdfcHRmX2ZZ?oc=5",
-      "source": "BBS 불교방송",
+      "title": "주요 소식",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmZ0VU5UOWRFNnNIZENibHFXRkx3MHBkcWdvOGtVYi1RbTVrUC15czljdE5SX2h2UnhwNkR0ZDlLWFZQbzFlc3dwblp0OHJNRnZmNVg5M29jLS1fTEdPM3ZkeFV5alNkQkZRYkpEb2U2Z0tFOHJUY0ZkQ3lKbjQ0bVpObw?oc=5",
+      "source": "금융위원회",
       "date": "2026-12-05"
     },
     {
-      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jOExFSUJORXY2djl3Z2xUNUY2Tks3eGc4VDRBNXhxUGdaOXYzcDVuZHlXUGFkdWs3ak1tRTAxRFdTOXBCam9nY1hZbXJPWnpDSjhXb0ZCSEY0Z1J2OUVvZ3l2RQ?oc=5",
-      "source": "조세금융신문",
+      "title": "증시 호황에 국내 부자 50만명 돌파…인구 1%가 금융자산 60% 보유",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94WTJ2elVWczk0TUV3a2FvaEw2bXUwZ1I4LWdXdVB3Q1FiMnBPQ3VHQTdhTVdiTTFoZTNUekJvS1hxTWFFU1Z2LW03OUl3d3JXS1RMSDh4Yk1yeUMwQ0ljc09yTFppc1hCcmc?oc=5",
+      "source": "www.hidomin.com",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "KB금융 \"한국 부자 54만5000명…증시 강세에 인구 비중 첫 1% 돌파\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vX3Y0RXlKblAyMXVxRXVGeHBwRFJTZXNQUW1SbjhJdUJPMlgzdFZUVDdHd3lJRnQySEdlTGs2a2J6U21qZkMyRTF2THNXTmV2dzgyRDFNZ05CNnVt?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "증시 안정·개혁 투트랙 본격화…증안펀드 출자사 규제완화 고심",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZdDNIWWZQaWNHMV9jRE15N0IwVWdLbDhWSEZKWVRsNlBJbktCU3RDbXlGNjRwUURPeXF2RTAzOHZCSGRSTE5XWTRoVmxBSlN4Q0I3LUVwYUoyUm_SAWBBVV95cUxPTlRULWgya1RYSWJTc3I5V0lZY2pOOFFqaVRjRU1GVFNfOUIzYTE3QlF2cGhEcDF6aXJ6MEhfQ1JtUHZMQjNWQWRTNGlNQkhCU2txa2hhYmpEbk1JWTdNblE?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "증시 호황에 한국 부자 50만명 돌파…금융자산 100억 미만이 주도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40TlpJSUlKVEFwODUtODdreFV2WTh1TUNOclJjMkxoQ3pHWVJOX2E1VkkxcFRwcmlNeDNkNURrd0t1YTZNc0dZeGRWVjlUb1pwRmNFZGx3bTExZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "금융자산 10억 이상 부자 55만명 육박⋯증시 호조에 14.6% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5feURvcXNPY25FNS1FZldmZVNjS0RzOWxwN1BycWtycTh1RjVqeDRkS0VkRE5mVHBiY0VXeWpmM2FFOUlhWi1ZNVFjUEpUNUVMUmZMcg?oc=5",
+      "source": "이투데이",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDBXb3U4VHFLNXBoSmVELXVhTHl4YnZtenJqWnVYSW03X29nc3pGNTlRSWsyUlVOZ0N2UnVjRXBSc0k1N1dPVDRFeUI4RnZuRnZTalJQd3F1WkdLVFA3cU16TW1UQzcxZlUzQmswNnhIZ2pXQ1M2LUt2NW9sZjhpV9IBlAFBVV95cUxNcVNWeC1rcC10Qk9Za2JnWi1iUy1nbnhxelVDX2pGa0tTUHZja3Rud0d1RkFGaVMyMDVpMWVzMEFnbGFHcWFjZGQ4ZlhfZWt6VWFHMlFkZktVVFJraHV6eVhnN190a3pCSGJBdnRqbkdKS2ZqSy1LWkZiQUNPbGtCRWdRN2UyU2l5V202cWMtYXFRc2VT?oc=5",
+      "source": "Chosunbiz",
       "date": "2026-12-04"
     },
     {
@@ -28,52 +52,28 @@
       "date": "2026-12-03"
     },
     {
-      "title": "일본은행 총재 \"금융환경 완화적\"…12월 日금리인상 전망 탄력",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2FjelhlandYVVFHOFZUa2VSbzRyQ25GN3lORjEtbG9iNnpXcTVUX0NTR1Q5a0JyYjlqZlZQT2stV2N1ek02OXlLX2ItRWd2UjhFUEdUSTZmTXPSAWBBVV95cUxNZ2NDYjYwaDdqcE9FajVXQ1g4Wm82QWUtaG5aYmN3aVBiRllvWm1jckQ0YVRZQXFhSDhvMHZKaHRuNWduOWVqQlo5VEJYMTBfNzFFMkdadTJYdFhPNmpqUDI?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-11-30"
+      "title": "은행 예금 금리 줄줄이 인상…연 4%대 상품 속속",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tMVE0S2dkU1B3WG8tT3RoRmVnYjdiWVZ2VlVycUp4TTB4TEw4UktVOXJIVjY1MEI5MGRRSDhVVWhDcS1HbXp5bWMxZ3c0eWx4MG5pWVU3VjBORlhpTVBoc2g0WHdCTF9i?oc=5",
+      "source": "공감신문",
+      "date": "2026-12-06"
     },
     {
-      "title": "중금리대출 금리 구간별 인센티브 차등화 추진…저축은행 우선 도입",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yeXZXMzlhSXFRNDY3ZU5RTDFPVVJjUmdQcU9SWVZTSFBzRjBMa1N5TjlUUlhMc3ZqWHAwZ3hiQ3lTbWpLVUxDOVBrekNhdVdXRnRpTElGSTctMzVVcU1JSU0tZE03Q2hMaTIyNHctZXF6dw?oc=5",
-      "source": "KB Think",
-      "date": "2026-12-03"
+      "title": "[금융 한 입] 반등한 코스피…12월 산타랠리 올까",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RUJLU0Y3S0xJUkVWU0hLZ3pROVM1bEZzRG9lcXNERDhaQkswYTI1TVNUc0owbFVIVFl2b29XLV90R0EzcTdZNV9qYWJNdmF5cDhVbG03RTk5TTdJcktYUkRPdk9jMVlQU2hN?oc=5",
+      "source": "BBS 불교방송",
+      "date": "2026-12-01"
     },
     {
-      "title": "정책서민금융 성실상환자, 연 3%대 금리로 최대 3000만원 대출받는다",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZ3JCMTNJb1ltZFBVUDJmUmcwUXZzTWJPc21xeVJjUTAzY1RIVXlqV0RBRTRSYlBQRUtJZFNXRGIzSUlIaEk5a1cxN2VxTXlMSDJXM2UwMnhMNWxBX2FEVnNiLU1md1pwak8w0gFvQVVfeXFMTkxiY3ZtX0tObTM0Z3pLVG1ORUdPMjNzdW15VlV5VVJTTXY4Q1BRWUpWY1JqenAzOEpFUFFRREdrZlBoWEdfaW5Vc192UDM3b3hSbDBPNDRMYWJJX0JSZUZkSzZFU1NEMmd3M0pIZ3k0?oc=5",
-      "source": "더퍼블릭",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "자영업자 변동금리 대출 급증…금리 인상에 이자 부담 가중",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRT0dSQkJQUFlkR1BaZFpBQWVKeEZOQ2xqLW1iUE5kQ3NNWFU1bElFQ0FYaGVmV1hwb0JGbGs2d2RQajBuQUZWS1J6Z1Z6OGVrYUFNUkZoVzhseFFtUHhtNG1xS1BtZ0lFTFE?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "[한국재난뉴스_신협] 신협, ‘3저(低) 맞춤형 신용대출’ 시리즈 출시… 금리 부담 덜고 금융 문턱 낮춘다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdE1idnVNdXBudmg2VEVHQVNpN2w0b2NzNnNacnVSR0JLT2Z3ak9kMERZOHRSXzFORlVlR21aQldBdHVnVWhMS3JMUTd3SlplZ003QmZKcjJRM1RDU2xpdWZUd195RGVYQUE?oc=5",
-      "source": "한국재난뉴스",
+      "title": "신협, ‘3저(低) 맞춤형 신용대출’ 시리즈 출시… 금리 부담 덜고 금융 문턱 낮춰",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBISEtUTWJiSXBLLVp5Y095NkhWd000U1htMDZ6Tmtmb2lJanhPWmJlMl9VVkZNREM1UUk0R2JyVUxwWFc4WFZCTjRCV3dlTGpyVVFocWFfZnoxN0o2VmlrT2ZGY0hubm1YaGdj0gFvQVVfeXFMT3NBMGlaTU13QlpzQ2ItNThyVktNQmVLQmF5WDBXV01CNV9Sb1J6RzAxaHdJa3VsMHRfWEtyTWprd1d6RnZpZ2dMa09YZWJfdlg3azhMTXc3dnpnNGJ2cDVIVm5yWm5xVUxEQlZLS3Vv?oc=5",
+      "source": "한국보험신문",
       "date": "2026-12-04"
     },
     {
-      "title": "[이슈] 금리 상승에 가계·은행 '이중고' ··· 비용 부담 증가",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Q0JZRUFVS1N1X2xESnlZMEtiLTgzRkNzQkpZNEFTaE5hb3B1YTVVTm0tWVFFYmdoaHRLRVhYa0ZkT1NkZDZ1cEJieU9oUFp4Q0taMUMzQVgzbGdscWhGNUpxcUctUHNhNU9wUNIBcEFVX3lxTE9iT1doNlpNbGNwMnRraF9MYWp1bi05SXRRajBKbHRNd2NtSDZyQW03OFVyMGpkcFBPeVdxNzNaVVZiRl8xeUl4YUhHWlFqZTM5dHJlc09URnFnLWY3Z1BVVmVKb1BLdnVCR1J5aHI5cGo?oc=5",
-      "source": "데이터솜",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "“7% 이자, 3%대 됐네요”…빚 잘 갚은 중저신용자, 대출 문턱 낮춘다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjc2VJWlh6eUlHLWFvWklRLXEzaDczeW5vZkw4V2lEV0k2Si13b280dHkyWVNrd0VfNWVXU3pRSl82Vy1nNzVINlY2dG9NUkRReGc?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "마이너스통장 연체 68% 급증…'최고금리 20%'에 막힌 서민금융, 불법사금융 내몰리나",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c0I3X2lfeWdUd1JmODJGbmlCbnV6N3ZtbGVnZlBNQ1c2YTBSZ0RScjJCb010YXA5WHd6S2pub3VqX0RCVzN6Y2NxcEdXNWg2MjlzMEFZdVFVQ2pYdFh3ZEZFMDJJdXJH?oc=5",
-      "source": "녹색경제신문",
-      "date": "2026-12-03"
+      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jOExFSUJORXY2djl3Z2xUNUY2Tks3eGc4VDRBNXhxUGdaOXYzcDVuZHlXUGFkdWs3ak1tRTAxRFdTOXBCam9nY1hZbXJPWnpDSjhXb0ZCSEY0Z1J2OUVvZ3l2RQ?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-12-04"
     }
   ]
 }
