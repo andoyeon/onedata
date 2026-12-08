@@ -1,25 +1,43 @@
 {
-  "generated_at": "2026-12-07T02:22:08+00:00",
+  "generated_at": "2026-12-08T07:00:59+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "금융자산 10억이상 부자, 작년 처음 50만명 넘겨… “증시 덕분”",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxa01xc1ZEMFFsbkg3ZklXOGdtMFRxYS1PNHRnbWRHYWMxbm1RRVc1cUVWTDgxNVBjOWxZZElTTVc2VDhEeXozQnNOdkhKQ0tnVW55cWFjenp1RWh0eTQxYW1oVjNrWWxVeHc1ZEV0cTFWeEczdHfSAWZBVV95cUxOTE10N3AzUUxVUEZfelJ3OXh5d2FlM3hNNUFycXk3WjROay1xTG1jd2FfdHpHM2gzSWRqdHJ6emJYOW5FXzRld3FIX2dza0JUWmgtdWI3VUVSM3BzaUJFNzBPS2JxSWc?oc=5",
+      "title": "[속보] 코스피, 2.11% 내린 5113.64 개장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJaGhDX05WOHl2OXVVRDB5M0RqbWRDeXA5X0E4VXJDZ2dXUlR3Wl9hdzRIamVnd3paa3hKa01JTGszM3ZVeUZhblNGdFcweVpfNzhmZWdVSGFyOUtSLThaV1h3b1dFcTVJcFJtZDFjV3VSWjDSAXdBVV95cUxPT3ZjWjZWSGpNVXVxTEw3SUtnN0pZLXNmSHh1Mm5tQkJkMWFRZUI3TVJnUGlsdnNxMFJ3TG5tQWx5ci1CYS1XYnA1OWJ4Z3o5TDBDWHJLZHZvQWxWLVZ0WXlQUE1nYl9QOEVMRV85V09GQnMxT1RhOA?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "원달러 환율 2년만에 최저...1200원대 진입 초읽기",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bEF2REdYanhaTFFhSWROSkVxalZnSGN4Q19hMmpBQ00tY1ZGRkZYTWhfbTgySl94SGVUQXM4ekhiMGxVbk5TZWExaVFTQlAwend3bjYxbDFnT3ExbVAwVTg1cjI?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "[오전시황] 코스피, 낙폭 축소해 5200선 회복…지주·철강·금융株 강세",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZC1pMElSNUVjRS1mbUN4YUlVRUhUaFdWd2pQZ1BuWnlYNjNGbURnWGtTdmVaRWJmMVJ2Y09uU2g3Y0M3RWFNZWpicHRhblF5b3pjTE5DLXUydw?oc=5",
+      "source": "한국경제",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "우리금융연구소 “연말 코스피 5500포인트 회복 전망” [코주부]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Dc3BmUFFpX2ZpcUtKbDRUdGpfZ1JVbGhWVXRzLUVJNndpanVVQzMxOHJRamltem1TbkxnUk52WXl2NUFPb0EzZEpFR0EyRjlIbmfSAVNBVV95cUxQakJiQ2htN3A5c0t5bl9qNlVXUldoQ2VnNmdneVp2RENHcVhoaVdfbWhzMUdXZ0xXaWRza0JpUXhtWURpdC1obnZEUjFxZjhjS2pIYw?oc=5",
+      "source": "서울경제",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "대기업보다 높은 대출금리, 저신용은 13%까지…中企 ‘금융 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55a0lMN09GMUU5X2VPQVBQc09oQXNNeTZKOUNsMmYxSTFiYVJabmYwWHlvTlFCLUJ3UV8wT0d4YThGWDJFdEIyYUY1UE1XOXY5d1hoOXdEdWRCc01jUG42ZVZ4b05fLXZ3Y0I0STcwek50VS1VUHfSAWZBVV95cUxPYnlIeG90VHZ0emhzZHUtMzR4YXFWLW1RaTJuSnVNUVgyVWljdVJSeHpXX05aU2VDcnBGVFp4N3hlMm1iUHZpbHo0dlpLTFZMZ0lZZ0tUMWhMSjVyclI4WlBVQUx1blE?oc=5",
       "source": "동아일보",
-      "date": "2026-12-06"
+      "date": "2026-12-08"
     },
     {
-      "title": "중소기업 대출 10건 중 8건이 ‘변동금리’",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQ0hHY0xRdm9jakJyWTFsejVreWkxdWFoaUJEdzJqMHFBS1FHUTZyTEZPclJaTkxwTk9sY05VLTk2S09UbGFXVWZGSjhVemJwbkdHZDVITURmeG5tU3VpU0w5UHZGNE1MMUE?oc=5",
-      "source": "천지일보",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "중소기업 운전자금 대출 11.7조 증가…변동금리 77% 육박",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xYUNWWDl3SDhsenVJQTNuS0VCWUtHYXo2S1pDVmxBd1dCcmV3RU4wWGpuazJqQm9ZZ01naG9ZaDJKd3VoNmdtcHpiTXFHcDZmc05kZGFwUUZRRzJUblBGY294Wk5hY1E5bUE?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-07"
+      "title": "우리금융硏 \"美 금리 인상에도 연말 환율 1325원·코스피 5500 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lLWJ0NlZ4RWo2OEh1aHlZOUhJS2liNEZhT1NoRHVjdlIyRzM5TkI3Qm1ESl9pUF82M1JwUko1U3ZxMUY3NUZ4WTFGTlZWMW1RendncUk1TkNJNE1wdFhOMi1oLXBaV3hoOHZib253?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "date": "2026-12-08"
     },
     {
       "title": "주요 소식",
@@ -28,51 +46,33 @@
       "date": "2026-12-05"
     },
     {
-      "title": "코스피 반등 기대…외인, 반도체 매수 다시 나설까?",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14TEJkeVRFN0dtQVhUdGR0aXJkNVhyTExZRndCdjdhd0wtRGFuWGZuaG9mNkZXUUdnWms5NVRIdGlqS3Y3YzNqLUZzMkl5U3EwczhIUmp1TGlKb1VHYWw0Y2kwQ1VsWi0tRUZmX2VSUXZjZzTSAXdBVV95cUxQN1M0dE5pRDczMWdqWGlBcERheVlualQtaXZGbUUyZE1KWlVTbzJ6YmVsNVEtTFNqdXRRWmppQ2F1MlJLaGcwLWk1d0JWc2hSd0pGUWtib1hrWmpBZ2VCRURUamhTQndqMXNLbWJYYlFhQmZURjJZaw?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "중국 중소은행들 예금 금리 인하…\"대형은행 대비 금리우위 사라져\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZeXRkZ00yNmtVOVRickdKX2hWUzFOelFmVnVDS253SFRmYTlmWEV2b004RzA2anNOYTFXU2twbkJHYnBXRk5TUzZqMV9FNGxGT0tMQjE0RE1hYUw1Sm5RZQ?oc=5",
+      "title": "트럼프 압박·증시 변동성에도…\"연준 연속 금리인상\" 전망 제기",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83REVLQ2ZFUWxKenNBVW1zMEpEU3pGYUNNTUM5QkI4LTg5eTkxZVVodmVqclo5NXR4dHRZTXRLa3dFbTBhdmp6ZW1fX0JnckQ4OWNBcG55VkFlcW80c2tZdUVYNA?oc=5",
       "source": "조세금융신문",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "중소기업 대출 변동금리 비중 77% 육박…이자 부담 가중",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZjQyRXdoSmFkTUd0YjZPQm9WVm85dlpxdjVkV3V4UVZjdXAwdWRzeTZCMFctRlh6Y3hRRDFKSDJ2eWtaTHE5LW50WlpWWmVzeE02dVh1MmhMLXpuWVpBUTZ6VXpXdnZ1WkpFQ01Wc0fSAXRBVV95cUxOenJ4NTZDMVl5V1dSRU00U004S2dEbUZfdC00RkFUZnRpTHNnZk1HOTJWaWItRnR4WGpyVk54SHRvZXpxd05KTnJlSlNBNnlqbzdrRUVIR2t6SUtUVlZ6Um5feENPN19zY3lRdkk2Zmo4ZlAyVA?oc=5",
-      "source": "산경투데이",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "코스피, 5180선 약세...AI주 불안 재확산",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOSV91Tk1SRDB5YlJHWVNzZW03dC1YV2xUaVJJY3dzajJhelNNLUlWUTZ1dWQ0S0JVMERZUElaQ3k0bHZXUV9VTWxvTVh1c0R5c2xLa1RtMG9yeUhQVWZUZ2lDb0tBZ0d0T0tBM9IBcEFVX3lxTE1LOXpxVlV2VEJEc25fLUZOUDVSWmdxMzNzazlmNnpPQWh4bWVxRThLR0ZhNXFScVlzaEhuRm11U0FwYlNtWkRfVzVQSEVOLVZ2OVEyaDhaRVB2MmZrZHJQVC1ZTlI0WkZoTzBTYUo5Tzg?oc=5",
-      "source": "한국금융경제신문",
       "date": "2026-12-07"
     },
     {
-      "title": "국내 금융자산 10억 이상 부자, 증시 호황에 첫 50만 명 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DQzM5cXdFSGZuTVA2X3g0QTFieERfRmZ2b1Bld0lBOTB1dlc5dmk0TGpzcEhTakJQdEZoT0QyRDI5SWoxNFBEb281TWgySWVoMkE?oc=5",
-      "source": "노컷뉴스",
-      "date": "2026-12-06"
+      "title": "SK하이닉스, 협력사 금융 지원 3축 가동…금리·한도·속도",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yeW1MQkZTcDRSNktUNEpsNklhZXVoOXFsRXJHT1dKRFlpcFZ5Nmp4RmppaF9yUlhjYi11cTVjZlhZZjRqQzBhWjRKSW1kNDdpSjBuS2NVVlpnNU1LT2Q4SEgtQTE3RjYxSXFZ?oc=5",
+      "source": "라이센스뉴스",
+      "date": "2026-12-08"
     },
     {
-      "title": "증권사 단기 발행어음 금리 인상…장단기 격차 축소",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQzhIYl9DMklDbG5FcTZRUVFmeHhFcnBfYXZBbU5VZGdRMjF1UjNKeTFEVWVnS3RTQmxwS0tVU25wOXN2aVZCZ29heE16Mzg2OGFpa2oxLWV4bWlQOTA2bW10NnBnNm8?oc=5",
-      "source": "자본시장뉴스",
-      "date": "2026-12-06"
+      "title": "반도체 주춤하자 철강·금융 뛴다…코스피 상승 전환",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55dklMR3NUUXgxdGtaU2VMVk5LcDFGNHh5Vy03bHVvNWxjbzdwdUxhRjZLRFRRSTNZaUNhRm82M0F6ak5kdkQ2QWhJT2t1LVUxWG1ldUppTnI?oc=5",
+      "source": "경제타임스",
+      "date": "2026-12-08"
     },
     {
-      "title": "[국제금융리포트] 美 금리인상·AI 불확실성에 금융시장 긴장…중동 리스크도 변수",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fVGNOekZyelVFTFNlUWI1MUJxVUMwZVhzcTcwQmQtU0hJdkVtcjdadDNNUjhNWnFJQlcxRUd5dXhLa2ZHc3pIaUdQMG13NXdGZW9VdnlpUDZyUdIBWEFVX3lxTE5uOHFXNnYwanZ1bU9vSFMtZXFvRVYzZXFUeHpZWlBWTVhYbkVhMnFZSmJJM1RsaWNJcVpScGd2OTV2VXJhQ3R4NnNqa1QxaXhQVmctU0QxSkU?oc=5",
-      "source": "아주경제",
-      "date": "2026-12-06"
+      "title": "보험사 경영공시 대폭 강화…금리위험·자본증권 현황 상세 공개해야",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IdWF2cXBuS1RCTlJPVDc2TnlrQTJ6YmtzQzVKTVJRcjdEVUZIVkFzanZHMnVLTThORFdjb3FMZHZkTGtURGZ0WlZlb3luZTlmS21fY09MVmRqRExRcXQ0TFNTdklnckdaUE1vZNIBb0FVX3lxTE9nV2JGTFBORG1IUkZFMVFIaUlFNE94TjZGaDE4R2Noa21sWUVwbE93M2dYZUVzS2JRMkdwLW5xSmtVemhYWDVTcDVxcS1vWmhpU2V6RExZZ2dHbWdVZ1dta0lnUEZIVVNQZUJaeFMtRQ?oc=5",
+      "source": "뉴스로드",
+      "date": "2026-12-08"
     },
     {
-      "title": "자산운용사 321곳 적자…증시 하락에 수익기반 흔들",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NzhjejlHeVZnMjQxTWgyMW1QWmx6UFAwdVhpME1TaWpvcVIwLUV4UGx3bHNXdGZVNU5faFM4aFRCbGJPM0FFMkV5MnFrUXQta0pWbi1zakFkWjBNN0xsQzJVU2ZURmZSMEl5VA?oc=5",
-      "source": "스페셜경제",
+      "title": "美 금리 인상 초읽기, 흔들리는 AI 신화…글로벌 금융시장 ‘성장의 대가’ 묻는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SeGg4MEJneWFZbkIzVEFoblNnZ1dGcDFzV3MtNXQ5RE9DUnpESDNXWlNRVVllNTV2SHJOcDhSTGtXeFZrTzRlTVBqMnNVa3JfemtuSmxrRmpyNE5NRWc0NmRRelc?oc=5",
+      "source": "지이코노미",
       "date": "2026-12-07"
     }
   ]
