@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-07T02:17:09+00:00",
+  "generated_at": "2026-12-08T06:59:32+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
+    {
+      "title": "\"투자→성장→재투자\" 경기도, 외투기업과 반도체 초격차 유지 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KbFVtTFg2WnFOU1NiN3JMZTdDMTViOTZpQWREeE9nLTQ4a215MXI0OVFLNWw1TjdoVWtHMTRLc09RV0hLeHBUQ1h3b0tWSE9jZGFIb2pZV0VkbEg4Rk1sZjhiRFBQYmtpUUHSAW9BVV95cUxOWVJ4Q3U4eGg1NkpQT3VrMUw1UG5rSWVBSy1qTTZsRUhxYTQzUm52bmE2OE8wRnFXMk5EMUVpU01Nanc4dTE2WVdkd0RsTjhOQTM5YUdtMnZONjR5U2VSWVg2TDBSamV0dW9jY0M1SnM?oc=5",
+      "source": "머니투데이",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "경기도, 외투기업 규제 완화·재투자 촉진…첨단산업 경쟁력 강화",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QZ0c4TnhkX2YtLWpwdkcwbFpmQUFfVGZkYVRrckdSS25iRFNROGc0OXlHMmxfZ09oTzhwRjJzOTR3YzNIMXloV2ZsejdBRjVoWUNCSHhFcFl0UHRCQ0dvdU5BdzJLWHkzRXNaQkxR?oc=5",
+      "source": "아시아투데이",
+      "date": "2026-12-08"
+    },
     {
       "title": "외국인투자기업 CEO 초청",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGszbmRvRWgwRGZTQnRaM2JRblBpT3dQdXNxWnczV1RrSkZvTDItMXRqSHpWWTNjNUthZnFRbDNHcGpsbzJTSTNmLXlrdzU4cW93Wmw4WndGbE5zRXBfZXUxeXVtTXB2cUhGMTNfMDA5algyWnlmT2tFSGY3QWYyaldtUGk0cFk?oc=5",
@@ -10,16 +22,22 @@
       "date": "2026-12-01"
     },
     {
+      "title": "경기도, 외투기업과 '투자·성장·재투자' 선순환 비전 선포",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tSUpUQ2UwUDFkYzZ2WFB3ajIyS2tqUW9XZ3A3VGgzdTI5cnc0b21qRXhWZ3ZTUXdMV2FvUTN3a05hNmR6alFkSVN6Sm9RcmpSY3JQM25R?oc=5",
+      "source": "뉴스1",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "[오늘 증시 전망] 코스피 5,200선 지켰지만 뉴욕 기술주 하락…8일 FOMC 앞두고 외국인 수급 주목",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wTi1vdElrdDJyamhRaGMwNGJYc3hUeVd5cXdoZ05HaVpybTFkSkljTWxvdXRPbzJYaG5qNUhBanlxSW92NGJUVERycjJlSEtHMno5dVI4c0R3ZThrc290N1BrMFJaUHQ4UXhKUnR3?oc=5",
+      "source": "업코리아",
+      "date": "2026-12-07"
+    },
+    {
       "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRmU5Q0Q5d2lsMTNlU3U3NEVVVFZVV1Q3QnZzLVBaY01qRVB3Ylc3aTVZZDJCcjRHS19qc3NkenQzVllrTkhDWVJZZ0Q4dVByMEE?oc=5",
       "source": "매일경제 마켓",
       "date": "2026-12-02"
-    },
-    {
-      "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
-      "source": "KDI 경제교육·정보센터",
-      "date": "2026-11-15"
     },
     {
       "title": "비수도권 외국인투자유치 강화…지역성장 지원",
@@ -34,46 +52,28 @@
       "date": "2026-11-19"
     },
     {
+      "title": "대미 투자 관련 투자자-국가 분쟁사례 연구: 미국의 외국인투자 정책 변화 검토와 주요 판정례 분석에 따른 한국 기업과 정부의 대응 방향",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PNzdJa3dQOXJUNlVNc29yOUk4WkxMYkpXVUJDY0p4c3QzcE1DU3BIX0czX3BJV2taaEdfT0p0Z0xRaXJ0cS1CYzhaV3VuOXpHcmp5OXRzY2ZEN0p4WnJHUGkxN0hRaFZ5Qkhn?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "date": "2026-08-12"
+    },
+    {
       "title": "[마켓 뷰] 외국인 두 달 새 45조 '셀코리아'…반도체 실적도 못 막은 자금 이탈, 귀환은 언제",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JczJtcWgzbXpwMFpJTDZ6N0hyaU1HN3E4a2swT05DODhwcVdqNzhlM1ZTMHFzNnFwTlJycDRvNlVxNmx3Y0lkYTBPY19hU0dXNTdKOWlCTGRBVGVWYWpxekJsdi1iU3FsZ2c?oc=5",
       "source": "https://www.moneystorm.kr/",
       "date": "2026-11-20"
     },
     {
+      "title": "3분기 외국인직접투자 동향",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOWwzVDRrMERJaGppU25CS1R0U0hFcTFDMGZtYTROdXNYeGVBcDBsdFdnUlhGYU5GSHFVZUdTSlRDQVA4dDZydV9oQUhwbXNfOFEybmhmQjBEV2NHTWlXZzNGQk9Hcy1FTU5RM2t4TF9mNWNKSThn?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "2026-10-07"
+    },
+    {
       "title": "\"실적은 대박인데 왜 자꾸 팔아?\"…외국인이 반도체주 내던지는 이유",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UU25vZklvT3dxXzNrSkNVREtZSkM3TVVoNnBQZkNxTUd0WHNaenZjanNPZ1NxUmpGb0NNRzlhVW5aYnY5Z0JtYlBqUnRNT1hieFFPbTVkS19lcHV6aGpzWg?oc=5",
       "source": "KBC광주방송",
       "date": "2026-11-17"
-    },
-    {
-      "title": "\"외국인 놀이터 됐다\"…한국 주식 산 개미들 분통 터진 이유 [분석+]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OM2tVX1B1QlBGZnI3NUpXZEtVb3VCX3VFb2ZUZVJ3dnJNOWhfU2R0aXBHcGVXTnpyRzZBUFhOcThVWi1UODA3LWFtaEhyaEZaOE5kODlxMzVPdw?oc=5",
-      "source": "한국경제",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "충남 외국인투자기업, 산업안전 강화·상생협력 네트워크 구축 나서",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CYjhmMFZkajhHYkIzUDdkaXJlaVR6N2JkcVZSY3BDclFKaXRyT1kwY2dsa2xZXzZyLURLbS1nT1FwRXNoYnE3N2p2ZEdZTGhuT1NPV3RJd1k4RDFwMnhiZ0F1XzhVYzdSZEE?oc=5",
-      "source": "충청매일",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "고품질 외국인 직접투자 유치: 기업을 공급망에 더욱 깊숙이 통합시키기.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0xlQXNNcVRzNlRwaVFBbU1UTGVjU01HbXppQkFsQlNxaC1lSWpwcGFXb01mdmNtd1BYbnVKNkZYWHNFemdBaUxJcmpJRG5vNGxacHpXRjhFeXlTeWZvVzMwVFFtakVOX3JzM3JzRW9VZThNZUFFNEc5cEFIMG1xWlFZUXdvU2phMkVWc0VLNll4S3FYZUlF?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "외국인투자 97% 지방으로···코트라, 지역 투자유치전 가속",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BWjV3aXRBUUV0TjN1Y3hVa0pWZjhSYm1rd0RHODJWbEk3ZWFBME1TelNIM3BzSDdDRHRDQ3JfWVdkdmpHTUdqSEFtVHZXRUNkNEVpd29zU2N2N1ZXaUdQV0duVTJQNFZLbTFsWFp1R2rSAXRBVV95cUxOdGFrX3RTcVFUTWdick5nSW5jNDFrWWdmUlNLTUFXLUduLVdIVnd0LTBzSDJqOUJDRnhyZjNKS21QcmZBYUxLM3RNelc0bjF3cGUyNmRoRHkwSkVVQ0htZGRLMGtTLWY0VDNJSVBjV2x6b2xGWg?oc=5",
-      "source": "이뉴스투데이",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "[장중수급포착] 한화투자증권, 외국인/기관 동시 순매수… 주가 +4.70%",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5acVFLaUg0MmcwNmwxbU1abzZJYXRPajFaeEdyOElLc01NdU5lbF96T2ZyVFFyUXNUNXVpdVJWRHJ0UjFBVEx3T2tJRjZ1UGppRkhkUzJFNDJubnVE?oc=5",
-      "source": "뉴스핌",
-      "date": "2026-11-24"
     }
   ]
 }
