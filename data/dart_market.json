@@ -1,357 +1,357 @@
 {
-  "generated_at": "2026-12-08T07:00:57+00:00",
+  "generated_at": "2026-12-09T05:23:32+00:00",
   "source": "DART 전자공시시스템 (금융감독원)",
   "category": "market-disclosures",
   "disclosures": [
     {
-      "corp_name": "코웨이",
+      "corp_name": "DB증권",
       "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261208",
-      "filer": "코웨이",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800490"
+      "receipt_date": "20261209",
+      "filer": "DB증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800301"
     },
     {
-      "corp_name": "대신증권",
+      "corp_name": "동아지질",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261209",
+      "filer": "동아지질",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800264"
+    },
+    {
+      "corp_name": "롯데렌탈",
+      "report_name": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "receipt_date": "20261209",
+      "filer": "롯데렌탈",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000166"
+    },
+    {
+      "corp_name": "미원홀딩스",
+      "report_name": "주요사항보고서(자기주식취득결정)(자회사의 주요경영사항)              ",
+      "receipt_date": "20261209",
+      "filer": "미원홀딩스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800262"
+    },
+    {
+      "corp_name": "삼성증권",
+      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "삼성증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000163"
+    },
+    {
+      "corp_name": "동남합성",
+      "report_name": "주요사항보고서(자기주식취득결정)",
+      "receipt_date": "20261209",
+      "filer": "동남합성",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000159"
+    },
+    {
+      "corp_name": "신영증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "신영증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000158"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000157"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000154"
+    },
+    {
+      "corp_name": "신영증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "신영증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000152"
+    },
+    {
+      "corp_name": "한솔로지스틱스",
+      "report_name": "현금ㆍ현물배당결정              ",
+      "receipt_date": "20261209",
+      "filer": "한솔로지스틱스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800250"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000146"
+    },
+    {
+      "corp_name": "한솔로지스틱스",
+      "report_name": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "receipt_date": "20261209",
+      "filer": "한솔로지스틱스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800242"
+    },
+    {
+      "corp_name": "신영증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261209",
+      "filer": "신영증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000145"
+    },
+    {
+      "corp_name": "DB증권",
+      "report_name": "일괄신고서(기타파생결합증권)",
+      "receipt_date": "20261209",
+      "filer": "DB증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000130"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000142"
+    },
+    {
+      "corp_name": "DB증권",
+      "report_name": "일괄신고서(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "DB증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000126"
+    },
+    {
+      "corp_name": "성신양회",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261209",
+      "filer": "성신양회",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800218"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000132"
+    },
+    {
+      "corp_name": "신영증권",
+      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "신영증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000131"
+    },
+    {
+      "corp_name": "유안타증권",
+      "report_name": "[기재정정]증권발행실적보고서",
+      "receipt_date": "20261209",
+      "filer": "유안타증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000127"
+    },
+    {
+      "corp_name": "성신양회",
+      "report_name": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "receipt_date": "20261209",
+      "filer": "성신양회",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800219"
+    },
+    {
+      "corp_name": "현대해상",
+      "report_name": "주식등의대량보유상황보고서(약식)",
+      "receipt_date": "20261209",
+      "filer": "피델리티인스티튜셔널에셋매니지먼트트러스트컴퍼니",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000125"
+    },
+    {
+      "corp_name": "오뚜기",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_date": "20261209",
+      "filer": "함영준",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000123"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000122"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000121"
+    },
+    {
+      "corp_name": "오뚜기",
       "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261208",
-      "filer": "대신증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800489"
+      "receipt_date": "20261209",
+      "filer": "오뚜기",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800211"
+    },
+    {
+      "corp_name": "프레스티지바이오파마",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261209",
+      "filer": "프레스티지바이오파마",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800203"
+    },
+    {
+      "corp_name": "롯데렌탈",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "receipt_date": "20261209",
+      "filer": "렉시콘코리아홀드코",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000114"
+    },
+    {
+      "corp_name": "롯데렌탈",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_date": "20261209",
+      "filer": "렉시콘코리아홀드코",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000113"
+    },
+    {
+      "corp_name": "현대약품",
+      "report_name": "투자판단관련주요경영사항              ",
+      "receipt_date": "20261209",
+      "filer": "현대약품",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800193"
+    },
+    {
+      "corp_name": "신일전자",
+      "report_name": "[기재정정]주요사항보고서(자기주식취득결정)",
+      "receipt_date": "20261209",
+      "filer": "신일전자",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000099"
+    },
+    {
+      "corp_name": "미래산업",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261209",
+      "filer": "미래산업",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800184"
+    },
+    {
+      "corp_name": "한창제지",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261209",
+      "filer": "한창제지",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800179"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000098"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261209",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000096"
+    },
+    {
+      "corp_name": "코오롱",
+      "report_name": "주요사항보고서(교환사채권발행결정)",
+      "receipt_date": "20261209",
+      "filer": "코오롱",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000091"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000085"
     },
     {
       "corp_name": "프리티",
       "report_name": "[기재정정]주요사항보고서(유상증자결정)",
-      "receipt_date": "20261208",
+      "receipt_date": "20261209",
       "filer": "프리티",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000245"
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000074"
     },
     {
-      "corp_name": "신송홀딩스",
-      "report_name": "주요사항보고서(자기주식취득결정)",
-      "receipt_date": "20261208",
-      "filer": "신송홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000228"
-    },
-    {
-      "corp_name": "대교",
-      "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261208",
-      "filer": "대교",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800483"
-    },
-    {
-      "corp_name": "애경케미칼",
-      "report_name": "주식등의대량보유상황보고서(일반)",
-      "receipt_date": "20261208",
-      "filer": "AK홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000256"
-    },
-    {
-      "corp_name": "SK",
-      "report_name": "주식등의대량보유상황보고서(일반)",
-      "receipt_date": "20261208",
-      "filer": "최태원",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000249"
-    },
-    {
-      "corp_name": "코웨이",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "넷마블",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000247"
-    },
-    {
-      "corp_name": "MH에탄올",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "김일환",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000244"
-    },
-    {
-      "corp_name": "코웨이",
-      "report_name": "주식등의대량보유상황보고서(일반)",
-      "receipt_date": "20261208",
-      "filer": "넷마블",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000243"
-    },
-    {
-      "corp_name": "교촌에프앤비",
-      "report_name": "기업설명회(IR)개최(안내공시)              ",
-      "receipt_date": "20261208",
-      "filer": "교촌에프앤비",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800444"
-    },
-    {
-      "corp_name": "GS건설",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_date": "20261208",
-      "filer": "GS건설",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800424"
-    },
-    {
-      "corp_name": "교보증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261208",
-      "filer": "교보증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000238"
-    },
-    {
-      "corp_name": "영원무역홀딩스",
-      "report_name": "주식등의대량보유상황보고서(약식)",
-      "receipt_date": "20261208",
-      "filer": "피델리티매니지먼트앤리서치컴퍼니엘엘씨",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000233"
-    },
-    {
-      "corp_name": "MH에탄올",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "권경록",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000229"
-    },
-    {
-      "corp_name": "KTis",
-      "report_name": "주식등의대량보유상황보고서(일반)",
-      "receipt_date": "20261208",
-      "filer": "케이티",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000225"
-    },
-    {
-      "corp_name": "삼성증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261208",
-      "filer": "삼성증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000224"
-    },
-    {
-      "corp_name": "일동제약",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "박정남",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000216"
-    },
-    {
-      "corp_name": "NH투자증권",
-      "report_name": "일괄신고서(기타파생결합사채)",
-      "receipt_date": "20261208",
-      "filer": "NH투자증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000079"
-    },
-    {
-      "corp_name": "NH투자증권",
-      "report_name": "일괄신고서(파생결합사채-주가연계파생결합사채)",
-      "receipt_date": "20261208",
-      "filer": "NH투자증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000083"
-    },
-    {
-      "corp_name": "대교",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "방형식",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000212"
-    },
-    {
-      "corp_name": "KTis",
-      "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261208",
-      "filer": "KTis",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800387"
-    },
-    {
-      "corp_name": "대교",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "허정윤",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000205"
-    },
-    {
-      "corp_name": "대교",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261208",
-      "filer": "임현경",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000203"
-    },
-    {
-      "corp_name": "삼익악기",
-      "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261208",
-      "filer": "삼익악기",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800379"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000197"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000194"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000192"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000189"
-    },
-    {
-      "corp_name": "농심홀딩스",
-      "report_name": "현금ㆍ현물배당결정(자회사의 주요경영사항)              ",
-      "receipt_date": "20261208",
-      "filer": "농심홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800353"
-    },
-    {
-      "corp_name": "DKME",
-      "report_name": "[기재정정]의결권대리행사권유참고서류",
-      "receipt_date": "20261208",
-      "filer": "김현태",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000183"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000181"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주식매수선택권부여에관한신고",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000178"
-    },
-    {
-      "corp_name": "유안타증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261208",
-      "filer": "유안타증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000174"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주요사항보고서(회사분할결정)",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000151"
-    },
-    {
-      "corp_name": "삼성증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261208",
-      "filer": "삼성증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000168"
-    },
-    {
-      "corp_name": "이수화학",
-      "report_name": "유상증자결정(종속회사의주요경영사항)              ",
-      "receipt_date": "20261208",
-      "filer": "이수화학",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800328"
-    },
-    {
-      "corp_name": "미래에셋증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261208",
-      "filer": "미래에셋증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000157"
-    },
-    {
-      "corp_name": "유안타증권",
+      "corp_name": "키움증권",
       "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "receipt_date": "20261208",
-      "filer": "유안타증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000147"
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000072"
     },
     {
-      "corp_name": "디아이동일",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261208",
-      "filer": "디아이동일",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800269"
-    },
-    {
-      "corp_name": "카카오",
-      "report_name": "[기재정정]주요사항보고서(회사합병결정)",
-      "receipt_date": "20261208",
-      "filer": "카카오",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000125"
-    },
-    {
-      "corp_name": "다스코",
-      "report_name": "주식등의대량보유상황보고서(약식)",
-      "receipt_date": "20261208",
-      "filer": "칸서스자산운용",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000142"
-    },
-    {
-      "corp_name": "유안타증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261208",
-      "filer": "유안타증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000141"
-    },
-    {
-      "corp_name": "ESR켄달스퀘어리츠",
+      "corp_name": "코오롱",
       "report_name": "타법인주식및출자증권취득결정              ",
-      "receipt_date": "20261208",
-      "filer": "ESR켄달스퀘어리츠",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800258"
+      "receipt_date": "20261209",
+      "filer": "코오롱",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800155"
     },
     {
-      "corp_name": "미래에셋증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261208",
-      "filer": "미래에셋증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000133"
+      "corp_name": "키움증권",
+      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000066"
     },
     {
-      "corp_name": "미래에셋글로벌리츠",
-      "report_name": "의결권대리행사권유참고서류",
-      "receipt_date": "20261208",
-      "filer": "미래에셋글로벌리츠",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000131"
+      "corp_name": "코오롱",
+      "report_name": "유상증자결정(종속회사의주요경영사항)              ",
+      "receipt_date": "20261209",
+      "filer": "코오롱",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800153"
     },
     {
-      "corp_name": "미래에셋글로벌리츠",
-      "report_name": "주주총회소집공고",
-      "receipt_date": "20261208",
-      "filer": "미래에셋글로벌리츠",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000127"
+      "corp_name": "SG세계물산",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261209",
+      "filer": "SG세계물산",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800151"
     },
     {
-      "corp_name": "현대차증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261208",
-      "filer": "현대차증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000123"
+      "corp_name": "케이씨텍",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261209",
+      "filer": "케이씨텍",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800150"
+    },
+    {
+      "corp_name": "까뮤이앤씨",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261209",
+      "filer": "까뮤이앤씨",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800144"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "일괄신고서(기타파생결합증권)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000021"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "일괄신고서(파생결합증권-주가연계증권)",
+      "receipt_date": "20261209",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000019"
     }
   ]
 }
