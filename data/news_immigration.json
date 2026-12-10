@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-09T05:19:31+00:00",
+  "generated_at": "2026-12-10T09:13:11+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
     {
-      "title": "김태형 경기도의원, 외국인투자기업 정책·예산 지원 강조",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjSzh1SGhaNEwwSVN5VzZoaVgzaTZrOEpqSXZTY3pGNl85OWpvTElVZGtTMHMzVUJDQUZWMFlLTjU2czI0azJjdnBoRTZXS3dOZkJsd000OHZ6cW5ubE5TcmszbEdlR0ttMU14V3FXTHZndw?oc=5",
-      "source": "디스커버리뉴스(DISCOVERYNEWS)",
-      "date": "2026-12-08"
+      "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
+      "source": "전자신문",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "베트남 레 민 흥 총리 \"외국인 투자 유치 고부가가치 중심으로 전환할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52eEZsUkhSTE9VUUxmcUVGcmFKZnRSS2pTajV2WTlGaWxLYmN3ajdBdmtHaF9YempsOHpTWm5NWXhKV0JSWXhjSkd5dWc0SUN2VXJSbVZVb2NwUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "[기획] \"환율하락하면 외국인 매수 아닌가\" 외국인 사흘간 2.6조원 팔아",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84MkVySnNQVjg3UVlFQk5VblNmazJPdVlfSUdsR1lUeEZkdVhzUnotWjVhODZSUUR3WW9xTk5tZ3h0Y25jV2tlamxiX3NGa05OTjlPMGlKVFdtNjdrVlprZ3JBVXk?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-09"
     },
     {
       "title": "[산업통상자원부] 새 정부 출범 후, 첫 번째 대구모 외국인 투자유치 행사 개최",
@@ -16,22 +28,10 @@
       "date": "2026-12-04"
     },
     {
-      "title": "외국인투자기업 CEO 초청",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGszbmRvRWgwRGZTQnRaM2JRblBpT3dQdXNxWnczV1RrSkZvTDItMXRqSHpWWTNjNUthZnFRbDNHcGpsbzJTSTNmLXlrdzU4cW93Wmw4WndGbE5zRXBfZXUxeXVtTXB2cUhGMTNfMDA5algyWnlmT2tFSGY3QWYyaldtUGk0cFk?oc=5",
-      "source": "산업통상부",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
-      "source": "업코리아",
+      "title": "김태형 경기도의원, 외국인투자기업 정책·예산 지원 강조",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjSzh1SGhaNEwwSVN5VzZoaVgzaTZrOEpqSXZTY3pGNl85OWpvTElVZGtTMHMzVUJDQUZWMFlLTjU2czI0azJjdnBoRTZXS3dOZkJsd000OHZ6cW5ubE5TcmszbEdlR0ttMU14V3FXTHZndw?oc=5",
+      "source": "디스커버리뉴스(DISCOVERYNEWS)",
       "date": "2026-12-08"
-    },
-    {
-      "title": "[글로벌에너지투자] 외국인투자옴부즈만, 해상풍력 투자 활성화 위한 민·관 협력 강화",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmeVE3YzdOenRaRlJHUXd2ZHNJTkd3Ty1VUG9xRjIyMG9ydXpkVTZjOTBGWXBjMnd6XzFJeWRFVTlaTUhncFFEYmhna05OZVpkcElnU0pnN0dyUjZOcUVmbHBRRnVOSERNVE9mQXpR?oc=5",
-      "source": "코리아포스트 한글판",
-      "date": "2026-12-09"
     },
     {
       "title": "외국인 투자 빗장 풀린다…글로벌 뭉칫돈 들어올까[갈림길 선 코스피③]",
@@ -40,40 +40,40 @@
       "date": "2026-12-06"
     },
     {
-      "title": "코스피, 사흘 만에 5,300선 회복…외국인 매도·거래 위축 부담",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QQzdLdmN4cW02TGJOVXpZNUN6NEdUU3dBZDA4bDZUcWVmWEtvaE1CVXpfbnBSUmhleWJUT2kyOGR2bEYtQTJrakxZZ2RfeGlFR2xiaHkzdDZLSnVOY2RIRk8xRzNGM2RPSjIzRUpYQjPSAXRBVV95cUxQazRYbVdZRURKSkdXcDJtejBDSW5FYzkwUEVkdFlBbkQ5NWVFakVMRXpWYUU4bDkwVlNKN1p0YTRodllKc1NTOTdzSXg5ZlByOEZ1bzY2YUMzcFJvN2NhZWNtb0thMGVZWENhek9IV3BTaGYyNg?oc=5",
-      "source": "산경투데이",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "경기도, 외투기업과 ‘투자ㆍ성장ㆍ재투자’ 선순환 비전 선포",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jcnd0Q05RUzBZYmFkb0lXY0hNaDZiSHBib1ptV0FVa19walNFcEtrZGwtX3VaejdVbFp4RjdZOEstRlplWjNzMTZB?oc=5",
-      "source": "경기평화신문",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "[수요 아침 주식투자 동향] 코스피, 외국인 1조 원 매도에도 2% 반등…美 FOMC 앞두고 글로벌 증시 긴장",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBGcHd3anZPY0IxWWVIRHhXT3haSjNEQmYyWGJXRE5JWHQ4c2dzOV9wOE96VGhBSUMwcXF1ZTJuaC1YeWc?oc=5",
-      "source": "한국공공정책신문",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "[도정소식] 경기도, 외투기업과 투자·성장·재투자 선순환 비전 선포 등",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOHZwWXZMZ05CU1FWdTc0NVk5S2JvR1RoWVp3TWtTZmZncDcwRFNBMnIwOThZYkJnYVpiTjhxX25MOTZCSGFqSGlsdkNPYTc1UmJ2LTRTQ1ZZZmhQa1FJeU1FNXlJV0FFVGc?oc=5",
-      "source": "서울파이낸스",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "베트남은 외국인 직접투자(FDI)가 자국 경제에 더욱 깊이 뿌리내릴 수 있도록 해야 합니다.",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0x3SlR2SVlyX0xRUmxOMmJzVkl1bGxqeEVaelBiMnlaOHJIZmM3VE13cHl3LVU0al8tTmJmZDZuZWk1Ym5pT1k3T2VvWDRiOFVPcmhMVUR3b3E5YlZqX3Z0MEZFMXU4UkkzQVJSM1N6SWprNU50eGhRNnpiU05wSXBSRFJJdEk2WUJISzJWNA?oc=5",
+      "title": "외국인직접투자(FDI)의 효과성을 높여 국내 연계를 강화하고 국내 역량을 증진합니다.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0RmOHJSQkZGdHdubGlMSGRqWmtKbWxaU2NhZzI3Y3dDbjhVR2M0N3JMWTVmWEYzQlFiZ3lpZlBMNnpLbGtmekt3SVpZb1E5ZUR5LXluZGtsRk9RalZDczNHYXMxQ2pMaEtOWTZJQXQzV08wNkxJUzFhbWJmVW00SS03ME1rSHc?oc=5",
       "source": "Vietnam.vn",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "title": "\"투자→성장→재투자\" 경기도, 외투기업과 반도체 초격차 유지 나선다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KbFVtTFg2WnFOU1NiN3JMZTdDMTViOTZpQWREeE9nLTQ4a215MXI0OVFLNWw1TjdoVWtHMTRLc09RV0hLeHBUQ1h3b0tWSE9jZGFIb2pZV0VkbEg4Rk1sZjhiRFBQYmtpUUHSAW9BVV95cUxOWVJ4Q3U4eGg1NkpQT3VrMUw1UG5rSWVBSy1qTTZsRUhxYTQzUm52bmE2OE8wRnFXMk5EMUVpU01Nanc4dTE2WVdkd0RsTjhOQTM5YUdtMnZONjR5U2VSWVg2TDBSamV0dW9jY0M1SnM?oc=5",
-      "source": "머니투데이",
+      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
+      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
+      "source": "Thông tấn xã Việt Nam",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "date": "2026-11-15"
+    },
+    {
+      "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
+      "source": "업코리아",
       "date": "2026-12-08"
+    },
+    {
+      "title": "미 국무부 “한국, 외국인 투자 유치 확대…규제·노동정책은 과제”",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0ZXVndROTJKT0FNc2xtRGJCcmxUY3NhLXMtWHVSYTJEd1N0M0FSSk03MzZmakQ5Q2pjQUQ3TDYtQ3h2X2hkcEdNV2JrR040MF90V09saURpMk01MkZLSmNDSldXZmVBeFI0NGd2bWR4VGM0R3VnTjVBMEFfNHJmcHpxMGJUV2RvZjlqNE80aVVjZFUtWUNlZtIBmwFBVV95cUxPbFJXVmtCWXpSa0xiOVBNOE56VjZneDF0NG1LS0JPZ0JUc2dJQXA4WHV4b2xqWTZzSUpCSFpEM3ltNHY2eEhxemotcjVZMGhuNGR6bVRXRmRUSDZKU0xvV0dLNHVIbUZ6TE5DVGQybUlySmxlNjZwcnVMV3hWVnFsY3FEbFF5U0ozR0xNZk9FbzJTT2hObTItX2JUYw?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "date": "2026-10-01"
+    },
+    {
+      "title": "비수도권 외국인투자유치 강화…지역성장 지원",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yOXh3S1k1dm9SRXE3bDRNSHNMYXMtWlAzMmJkX2FkSkM4ZTI4RGVvc3dCNmFaV3gzeXZFY1lMbUdNa1d0dnRNZmI4TFNxSHNQN2VDa0EwZjQtT1ZDUmFHYkhKUlZ2MHpMaUw4UVFtZ9IBc0FVX3lxTE1STHJmaklhaFUwd25nOTVZTWVDX0YwUklHODdPUVJLUWpscjU4MEF6T2R2U0hESWhobGJzdFI2Q3hqUjhOZzhpWTBaQU02QWQ3djBfV29ZNkFGLXpTd25qUlFmeHJDMjFlbWtzTDFqd1ZUTFE?oc=5",
+      "source": "뉴스웍스",
+      "date": "2026-11-20"
     }
   ]
 }
