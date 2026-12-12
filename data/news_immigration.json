@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-11T10:47:19+00:00",
+  "generated_at": "2026-12-12T10:53:14+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
     {
-      "title": "외국인 증권자금 10개월째 순유출…11월 152억5000만달러 이탈",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hcEVaX05TWUJCRG0xcW1DNG53bnAzRE1pcFhhRFpjcXVyXzZlaG9fZk9kVS02X1FFN0YyOHBtY3JmR3VPb1hnbGJyb3ZKaEhKVUlZRmxIV0ZhaTJM?oc=5",
-      "source": "뉴스핌",
+      "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
+      "source": "전자신문",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "[기획] \"환율하락하면 외국인 매수 아닌가\" 외국인 사흘간 2.6조원 팔아",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84MkVySnNQVjg3UVlFQk5VblNmazJPdVlfSUdsR1lUeEZkdVhzUnotWjVhODZSUUR3WW9xTk5tZ3h0Y25jV2tlamxiX3NGa05OTjlPMGlKVFdtNjdrVlprZ3JBVXk?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "외국인 11월 韓 주식·채권 20조 빼갔다…10개월째 자금 이탈",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Gb1NXYkx5dTl1dFBiRVRDRWJONDdTeXBKVEpkeVVwUC1lYnJmUlhzaE9CYWZPUVJGdkVJLUw5NzNBbFVYQVdlcFN2RXVaWDRWVTZvYg?oc=5",
+      "source": "뉴스1",
       "date": "2026-12-11"
     },
     {
@@ -16,22 +28,16 @@
       "date": "2026-12-11"
     },
     {
-      "title": "외국인 11월 韓 주식·채권 20조 빼갔다…10개월째 자금 이탈",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Gb1NXYkx5dTl1dFBiRVRDRWJONDdTeXBKVEpkeVVwUC1lYnJmUlhzaE9CYWZPUVJGdkVJLUw5NzNBbFVYQVdlcFN2RXVaWDRWVTZvYg?oc=5",
-      "source": "뉴스1",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
-      "source": "전자신문",
-      "date": "2026-12-09"
-    },
-    {
       "title": "[산업통상자원부] 새 정부 출범 후, 첫 번째 대구모 외국인 투자유치 행사 개최",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0ItQm1DUDM1ajVnSmJUZG5pNkhLZFprWkJRRHI2YmwzMG1faEo3VGpfaTBBWVgybUVJdU82ZXZuZDAxYmRhZXFDUWJMTXNfWE1lNFhGbExtUmVuYk5XSnd4TFd1dW5IYjVITGdfV1RWaXZvLUJwVUhTOVhkdE1GdjExeEJndi1oanJuLVdnNk01a0ZBTjVzY05yR1B4cWxtbnR2SU12czFZZjN6dkwtNHlFZ0k1TWpLblI2MWk5YmRZeFJDRHB0TXVXcHdHZ3UzbmdfSmhJWlI?oc=5",
       "source": "국가기후위기대응위원회",
       "date": "2026-12-04"
+    },
+    {
+      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
+      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
+      "source": "Thông tấn xã Việt Nam",
+      "date": "2026-11-22"
     },
     {
       "title": "베트남 레 민 흥 총리 \"외국인 투자 유치 고부가가치 중심으로 전환할 것\"",
@@ -40,9 +46,15 @@
       "date": "2026-12-10"
     },
     {
-      "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스페이스 샀다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPVnEtOEJFNlJZNmh5THdUeUJlUEpnamlKa19QSXpCblJMTElheUhVTDlDNHVwZTF0RGpFTC05dUl0SmZaM0lvM2FWV05GSjY3eVZpaUNQQ0ZPcXltd2pCc19pejJ6dUQwX0RHNzRGWjZHZXPSAXdBVV95cUxNOEhOS2lpaU53X3dBWDQxbW9Fd0xKV0M5c05QX2RTa09vMHlKbklQU0twR2t4Q1NXYW4xVG05STlraHdlX1JvaDBIVE5lZlVqMnBOX0NCVXdpLUhqZnlDNjRnTGxHWVJkSkJFZzFkQjVYbFF4V0lLQQ?oc=5",
-      "source": "핀포인트뉴스",
+      "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "date": "2026-11-15"
+    },
+    {
+      "title": "코스피 또 5%대 급락…AI 투자 불안에 외국인 '팔자'",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBbHd3alkxbEpzUUxWdjV5RHlmQmFBd1lnaVRaVTNzaFVSY09STDlTZ2J4eWRmQm9LQ0xSdjlwdlh6MnRNeDhOUFRxVjdhNFN1U0E?oc=5",
+      "source": "노컷뉴스",
       "date": "2026-12-11"
     },
     {
@@ -52,22 +64,10 @@
       "date": "2026-12-06"
     },
     {
-      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
-      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
-      "source": "Thông tấn xã Việt Nam",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
-      "source": "KDI 경제교육정보센터",
-      "date": "2026-11-15"
-    },
-    {
-      "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRmU5Q0Q5d2lsMTNlU3U3NEVVVFZVV1Q3QnZzLVBaY01qRVB3Ylc3aTVZZDJCcjRHS19qc3NkenQzVllrTkhDWVJZZ0Q4dVByMEE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-02"
+      "title": "외국인 국내 증권투자자금 10개월 연속 순유출, 올해 1760억 달러 빠져나가",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QT21EbGplcWd6ZXFZak5iSjd4Yjgtc2taODJ5VHpPczdVUTNQSlAxQ21jcTZuOXlZMjlyTERyREVCYmFjWlpjclUxWGFnanVrTGVhZ2tIUlM2c0xUN2NOdTJ4bnlDRVdrNmJrb0dHRElEN3M?oc=5",
+      "source": "비즈니스포스트",
+      "date": "2026-12-11"
     },
     {
       "title": "미 국무부 “한국, 외국인 투자 유치 확대…규제·노동정책은 과제”",
