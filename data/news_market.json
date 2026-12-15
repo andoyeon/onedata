@@ -1,25 +1,31 @@
 {
-  "generated_at": "2026-12-14T09:24:47+00:00",
+  "generated_at": "2026-12-15T15:19:06+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "5대 금융 교육세 1.5조, 2배로 '껑충'…대출금리에 불똥 튀나",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBadUQ3b3NkWnFjSDdZMUdzeTZaNzJBeW5qYXBCYzliMWZiWWVuZDU4YkVXY0dLNl9qR3VhVXI3eFlLYmY3OUtJOFFaV3VQSFJpYTNGSDBGRGpmX1pXbEZPZmwxRTdTY0V4Y1lR0gFwQVVfeXFMTmJoSDZLdGxLSFVnckROMjZIeFhiRGl1bWRWdm5XNlBzTFR5akNYSXFTWGVPWm5WUkFDVmdWVnFLSmpwbS1rSnBvQlZLeU9ZdFRxMURQUTVpendzeFVLN0hCVFNNMzlhUXFxNFVjcDh1Xw?oc=5",
-      "source": "머니투데이",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\" |",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYnJuSTZscTVhRzhYLVU1RUU3eTZRbTRWSjY0MnhPXzV3VWpsSFNpc1VaWEw0SlFqQ0diYWNxTEI5SURTNGRnZHl1TVRhNlk2NHlWd3ZMbHE3Z1NoVC1weHU4ZVVla2RxRWZpRUZaV2t6MkQy?oc=5",
-      "source": "연합인포맥스",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "AI 다음은 금융·소비재… \"日증시 내년 8만선 넘을 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxc0lwOTlzZW9KMTB1b0ptSVhJQkMyUFYzZXlsbVd6TS0zUExYSkZrdi15N2diLTc5UjRDZG1pbTdySlZnY3Z0WWd6ZVZhS3JYcF9lYnFhOUtLdw?oc=5",
+      "title": "[오후 시황] 외국인 2조 매도에 코스피 3%대 급락… 하나금융지주 9%↓",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTG5TM25fVmpSMEpzWnpzS3ZlNU1SMy1KX2pGelZkZENHRXAxbTVBdXBMcnJzYzRJa0x6S0tJVS00cGdydXRUc3ZrYU9tM2NydE1oMWZveGpEUQ?oc=5",
       "source": "한국경제",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
+    },
+    {
+      "title": "4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈린다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fempmcEllQ3FXVGtiLUhsWWZ5RFVqOTJOeFQwSFJWTkg1TFN5NmVTTXBYaVNzcEY4UmtVbm43MmpkWkdwaUJBYzhTV2xnUU13UVRMMUYxVUNaSXNLYnVPSmN3NW1DenAtdzNHOWtLRXVqZw?oc=5",
+      "source": "오피니언뉴스",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "\"대출금리도 이젠 AI 비서가 알아서 인하\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocFNlcUdiNFQxbVdwQXZTcF9SMmpKYnR6WlpwMnRzUkx1SEp5S2w4QkMyTE4zelZWTjJpWF8wSmZGSnV3bnQ5bTRKdDE5Qk5Sd2pXLWNEbHQ1TlRUMHpxMTNNN2o?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "[속보] 코스피, 0.51% 내린 5105.12 개장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vUmhkZ09KeFI3SUg5T0lFdFJtTzg2STRzSjN2ZHNuQUZkTlQyaUxua0hzNGRvQXdLdXZpSXFCblQ5LWdFT0dHVDNrS3hNYVBrTnpWUEJXRDhnX1owOC1DWlNoeVBEZEJZUmluT3M2QWNnSkHSAXdBVV95cUxNNHJ6OGFLOTdwY2xNVkQ1SmFwM3BZLWEybEZPZ1pOOE8wRGZ3Ylc4TFRRSGgycUpOakpoMVFrT0NWZGx4clRKbHVodncwb01RTWl2VGhqU3FHaEMwSkliME03OEVyZlRQaWwwWGRVZHFQazdfTTY3NA?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "2026-12-15"
     },
     {
       "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
@@ -28,52 +34,46 @@
       "date": "2026-12-11"
     },
     {
-      "title": "[속보] 코스피, 1.95% 오른 5163.16 개장",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XS1lOdGptSWNNWU1rSVhBY09RZ09FTlVRNk1FM21VSHdWOVVncml0eFdoRjdfX001MEcwb0JZZTU5akhhTV9CUTYxSllXN3NhdGRqcU9vZjhjUHM4d2RRc252bXhER3RubjVDRExNdmVzaEnSAXdBVV95cUxOei0tTkwxLW84MnhGZjRRQ2RxUUdtajdxOEJHV2d4cmotTHAzbnZHVXRqOHRxdWZSSEZlMGRxTHJ2dWMzVmJic1IyM09nZG5LckppM2NaRXM1NlNIaDdfNkw2TG81S19WWkRTRjZydEI2OGViSUJ2Zw?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "2026-12-14"
+      "title": "코스피, 외인 매도세에 2%대 하락 마감...금융株 ‘급락’도",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdEJqblg1LXNwTEY0Q0lIWW5EeGdydmN0by1VRUVRd0FMbGh4Y1YydXBIQV9XNjZKVGstUGN4M1M0TE5Pdzl6TlM2R1VVRXNsdFpLcWtCeTNVUGNOQVpyRks5RGRhaFM4VFA0?oc=5",
+      "source": "한국증권신문",
+      "date": "2026-12-15"
     },
     {
-      "title": "“증시 아예 박살나야”…금융위기 때도 없었던 연말 약세장 오나 [머니+]",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84TW5JRUhUaXZWa0poZWdNVDJTTXhaa3pvd3V1VnF1Uld5SUJBSkg1eDRhNl9MNUhfRDRTaEVhQklSU2NVZW9iLS03VjFCWVZQRUFMUDFmcVY5aVU?oc=5",
-      "source": "에너지경제신문",
-      "date": "2026-12-14"
+      "title": "금리 올라도 은행주 '뚝'…마진 하락·규제 강화에 KB금융 8% ↓",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KWkJVUmJKb0doS1VORmhvVThFOXJVRjJRbFF4bHRUWlJQUGxCQ1lCSm05bTJyenFxYnEwRFlNN05reXYwNGg3TjNHYU9yc3piWi1HM3ZZbWV4ZVpvN2dn?oc=5",
+      "source": "뉴스1",
+      "date": "2026-12-15"
     },
     {
-      "title": "코스피, 외국인 매도세에 강보합 마감… 환율, 달러 매도에 하락세",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85aE83aGtibmpqUmxINS13aG9aODZxMGF1aERyTWxXeXljbVRJUVNoVEJ5NlFNSWl4dDMwWS1YZXExQzdMMWdwcmtELWVEVmdXclZCMV9ReTJWOXExOXRuSWoyQ2JwbzQtdXc?oc=5",
-      "source": "천지일보",
-      "date": "2026-12-14"
+      "title": "[특징주] 신한지주·하나금융지주 7%대 급락…시장금리 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5",
+      "source": "자본시장뉴스",
+      "date": "2026-12-15"
     },
     {
-      "title": "[마켓펄스] 국제유가 급락에 코스피 1%대 상승 출발",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSXVhTktTLXpTRGQtaVhhWHNaSHBPcVhhVDRXSjRFMHR6ZVM1WnVyallSb1RDN1Y1aVlTemtqWmNkMjdlaGhtM2F6TEpUUnBfTnR3dVBBSF94UVF3TmxaUXlKZnJFay1jWW5v0gFvQVVfeXFMTUp2ZHpNVXVZM00xQ0JiSWR6NHczdmVWaVZkaV9BT2xsWkIwaHNWNThpWnVENG1SSVhEdmdTeU5CRHpUY2Z1WHBmSWpSOUF0ckh1b3R1cjhMNFNCRG56bmxiQldXUTZYZHMteFBwdnZF?oc=5",
-      "source": "투데이신문",
-      "date": "2026-12-14"
+      "title": "[서울데이터랩]코스피 시총 상위주 장중 약세…금융·반도체·바이오 일제히 하락",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQkdtU0taaDVOaGhsMFZjbnhJX2V5ckUtd0kwMjBYOFlKcDQ2dFdwQmJxaVZzUFd6N2w3ajZtamFpa2d1UUJBSnFRTGd2b3BuOFEtLXhLNnF2ZWFkOFVNQ3ZnMA?oc=5",
+      "source": "www.twig24.com",
+      "date": "2026-12-15"
     },
     {
-      "title": "코스피, 5130선 마감…코스닥 3%대 급등",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTmVhWWl4aGpqU0JRR1AwYWowQTFFQ3QteDEtV3ZXSTRfNmFOOFZXRVlZMlV2cVFzLTBpSkUxa3NrWkloX1NRSFR1b2RMd0hjMmx5N1N2NUJPT0hHdUxDRmp2Q1dMSnNVbFFhcdIBcEFVX3lxTE5Cc3RJZFNDeVpRY2t1em10LVlUWWZVWGVZVmhrc25TOXdEV2ltOVJMLXZrd2xvaGJUWG40NTQ3SUV1cnN2c1ZfZ3JHZXp0WVZ5U01RSndySUxkc0lxQzlSRGxMX2ZLbFJmbEZDUTVUWWk?oc=5",
+      "title": "코스피, 외인 2.8조 매도에 5010선 후퇴",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YdDVhU19qWVZVbG1yTGIyT2FTM1EzZDVwTzRZVzdScGJ3a19nOXFDY0R5dTlGRmxnQWExRHVpa1N0ajFIeVBaYjU2QzdMV2VSMmVvb1ZJekVvX3B3YWNUX240eFV4ZDFPdFZpetIBcEFVX3lxTE5vWGplNHF1OFg2bmFkeUtSSnhwbUQtUVZvdExWY213TjBMQUdmbG1ycjctZUE5RHFOZTZsclNvajNWS1dEY3ZycFQxMU9FNHNMNVl6ajlqb2YtOUxGaktBT21HMFFsM0p5TzItbkhkZC0?oc=5",
       "source": "한국금융경제신문",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "title": "외국인 매도 속 코스피 5100선 탈환",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53QzdubWpMdU1ydmNoZWg3SGkxNHR2STNmVlpuSlZVSlh2bkVRWllueVVIYzMwYkNrNVZmOGdYaTdhd3VlTHZILVNEQUJUSkRaTWZxVHRGN29yTUtGeG5DRkw1YUZlaHBuWld3QlYxeVbSAXRBVV95cUxOWi1wTzhLS3o4dnpDaVRpMlpVY0JKWUg4ZmdGS0NiVEtVRks5eGRKaXFQMG8zU0FWdk5lMm9ERjhGbER4ZmtiZFM5bGgxcmJZd01rZnBOQ3h5NzZOTWN3VDY0WnZ6N0hNNnhCOWpHLVlsN2lwcA?oc=5",
-      "source": "뉴스클레임",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "[종합 환율] 12월 14일 주요 통화 환율 비교",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZNDRYNVNfTmZHaG1Dbkx0NnAySWM5NnpMN1ZNR193VVM5eWJyU2RrbFVMa2w2VjhES19BZl9uQkR5VnQ4V3pGNi12ME1adkxMWU5UeTUwNVlVVWw0TGRyc19MWnRTaDdmWDV0SXFR?oc=5",
+      "title": "[종합 환율] 12월 15일 주요 통화 환율 비교",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZMzh0TFJxYk9YTzRqbUdFUERhTnN5S0hsd1ljMm5fYkhYQXlCUWpUcnVva3JrMVJNMTBROGtxRnZYbmxQNEl2dGdEMXNvX1VYM283Y2pXMklPOVFZMHQ5MllsdmtoN181RFVOUU5n?oc=5",
       "source": "투어코리아",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "title": "[국제금융리포트] 美 추가 금리인상 우려에 AI 불안까지…글로벌 증시 흔들",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZXRxUzNFRU9QQTMyMDRVMXpjVFpObXBXbXcxWURIUFNmN0RNX2dqQTk1OTdXRm5naXdYQ29uMkg5VXlYN1FLdFY1LXNOcFNBa01SWnY4Vy1vd9IBWEFVX3lxTE14Q19nZVA5T1kxZnZLWV9kLXRpaDBpWXBsOUxDT0c1cTZjSHZKVEExR1VITTNZUlU2aFFXOEdoTDU4Vmt0bmhEaXZtYUNkSV9CZWNubk01SkI?oc=5",
-      "source": "아주경제",
-      "date": "2026-12-13"
+      "title": "[특징주] 한미 금리 인상에도 은행株 약세…신한지주 5%↓",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rUGNHWmhWTmhJbndhUFBQd1NrYmoycXhSbnhscjV0cDRkVmV1MGNNcW85Rm92MFRTQ1pYVUhrNXJfZXh1Z2N3M1Rlb19INDN3M2wxSWZNWVk3dHhj?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-12-15"
     }
   ]
 }
