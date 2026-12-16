@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:16:10+00:00",
+  "generated_at": "2026-12-16T09:26:17+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
@@ -10,10 +10,16 @@
       "date": "2026-12-13"
     },
     {
-      "title": "﻿중국, 외국인 투자 문턱 낮춘다…해외송금·외환관리 절차 간소화",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTHFpd1RfSERvU2ZPT2Z2ZG1NVnAxWndiZllUeUZIcjRlRHI1azNMRXR5aDJTSXJDR2ZVSFhSMHVKMXZkRF9CdWY2VXpVRmRSb08tblJxNjBZTS0xSFVaUmlTcnp6VUF2elUw0gFvQVVfeXFMTi1xdjIxcEJfMGxRWnNZeW54RFh4bmo2czRMTVlTNU43QnJfOVFyVWF6ZlhfY1l5dTdwdnJNdUg1YVZaRlJuNWNsQWg3SkNnUk1IX3VudC14ZWRFaXBpR3lSS29QanMzRTJVWXljQjFN?oc=5",
-      "source": "서울일보",
-      "date": "2026-12-15"
+      "title": "부산진해경자청, 외국인투자 7억 달러 첫 돌파…역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UdmZMcXVxc1VmMWZoM01NREpKUFY2SDI2OE5Qdks2SjZ1Z0k5MDFnMVlTOTd6b3ZrcEkxbGRxU01XekFDX0ZSbEhhUDI5M3FvQlNEenlvV21ELXpnUk9CYVVUVzMtay1MRjlSTEpMaUhXUQ?oc=5",
+      "source": "인더스트리뉴스",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "“코스피 4900선도 깨졌다”…외국인 매도에 코스닥 동반 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wQmxGaUs0UEQtOER0dmJlZmpCZGFjVU9Sa2ZCQkZ4cHFLak5RSllTQ0FhNHA1RUFoLTFVeFRKN1JmODU0NkgzaUFOZUhyeFdQUGdxYXlBcUtSMDRGc1FyR0VTQVM?oc=5",
+      "source": "디지털데일리",
+      "date": "2026-12-16"
     },
     {
       "title": "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
@@ -22,22 +28,28 @@
       "date": "2026-12-13"
     },
     {
+      "title": "﻿중국, 외국인 투자 문턱 낮춘다…해외송금·외환관리 절차 간소화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTHFpd1RfSERvU2ZPT2Z2ZG1NVnAxWndiZllUeUZIcjRlRHI1azNMRXR5aDJTSXJDR2ZVSFhSMHVKMXZkRF9CdWY2VXpVRmRSb08tblJxNjBZTS0xSFVaUmlTcnp6VUF2elUw0gFvQVVfeXFMTi1xdjIxcEJfMGxRWnNZeW54RFh4bmo2czRMTVlTNU43QnJfOVFyVWF6ZlhfY1l5dTdwdnJNdUg1YVZaRlJuNWNsQWg3SkNnUk1IX3VudC14ZWRFaXBpR3lSS29QanMzRTJVWXljQjFN?oc=5",
+      "source": "서울일보",
+      "date": "2026-12-15"
+    },
+    {
       "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
       "source": "전자신문",
       "date": "2026-12-09"
     },
     {
-      "title": "정부, '외국인 원화계좌 없이 국내 주식투자' 검증⋯야간 외환거래 인센티브",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQzNaSjVUa1dGZHdBZnlxd0tvV3VKOG1lbS02LXdzSUMzTzQxSVBhT0Vjd3hBWUN2Y1ExNmpGdzBwbnJ6R0VOY3pNeUJpWXBGZFRaVQ?oc=5",
-      "source": "이투데이",
-      "date": "2026-12-13"
+      "title": "美 통화감독청장 \"외국인의 미국 은행 지분 보유 금지 안 해\"…WLFI 인가 관련 답변",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95SW5JdnV3VG5uUnlpSXNWS05iSHVHOHctNmstTDlUMG5DUWF4ajF5cUx6d1NZX0xQUk8wTG1ERm5FYWpzOVA1XzVlRmVBcENV?oc=5",
+      "source": "블루밍비트",
+      "date": "2026-12-16"
     },
     {
-      "title": "외국인 국내 증권투자자금 10개월 연속 순유출, 올해 1760억 달러 빠져나가",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QT21EbGplcWd6ZXFZak5iSjd4Yjgtc2taODJ5VHpPczdVUTNQSlAxQ21jcTZuOXlZMjlyTERyREVCYmFjWlpjclUxWGFnanVrTGVhZ2tIUlM2c0xUN2NOdTJ4bnlDRVdrNmJrb0dHRElEN3M?oc=5",
-      "source": "비즈니스포스트",
-      "date": "2026-12-11"
+      "title": "외국인직접투자, 11개월 등록 581억 달러…전년 대비 72.5% 급증",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qY3pINVByV0ROYlpQZ3RzNFhxeTNTcHpOUUsyNWFoT1lncExhclRnOVZyYjlXdmQ5dU5KYlFpeExpZ1NDMl92eEtYZjRWMG1zVk1pNmxPdXI0aTR3T2d2WnM4UXo0dDFLUUFrQ0F3bVQ?oc=5",
+      "source": "굿모닝베트남미디어",
+      "date": "2026-12-15"
     },
     {
       "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
@@ -46,34 +58,22 @@
       "date": "2026-11-22"
     },
     {
+      "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "date": "2026-11-15"
+    },
+    {
+      "title": "외국인 국내 증권투자자금 10개월 연속 순유출, 올해 1760억 달러 빠져나가",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QT21EbGplcWd6ZXFZak5iSjd4Yjgtc2taODJ5VHpPczdVUTNQSlAxQ21jcTZuOXlZMjlyTERyREVCYmFjWlpjclUxWGFnanVrTGVhZ2tIUlM2c0xUN2NOdTJ4bnlDRVdrNmJrb0dHRElEN3M?oc=5",
+      "source": "비즈니스포스트",
+      "date": "2026-12-11"
+    },
+    {
       "title": "부산·울산·경주 관광축 연결…외국인 여행객 '1천만 시대'로",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uSkZNdlZ4WDhGaFhOVEZ0UHh0M0NZazN1eUZBeW1YcGNPZXRRbkNhMkx3ZF90SWJHaWRkN1pVaVNxQ0M4VjdacHdVdkg0b1lWTkdOc0N0RzJ3UQ?oc=5",
       "source": "한국경제",
       "date": "2026-12-14"
-    },
-    {
-      "title": "낙동강권 받쳐줘야 외국인 관광객 1000만 시대…먹고 자는 명소로 키운다",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0ZWdzR6dTVFRTR2NkExQVNqWGRYN1B1ZURITjhTdnM4R2lvalc2aExrYXdlRXFFenpGb0l4Wm04UDA1ZEZJRDBXbS1Ga2QwaE5yYURBRE0yd0VfQlRGVzVDOWtYV0FkNmxKYndNNTlQR3draDFNbDRVUmNrdTBwb0NVbEJTbWZ0Qk1TQUpB?oc=5",
-      "source": "국제신문",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "부산 외국인 관광객 1000만 시대 시동…체류·소비 중심 전환",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YdGZDc0JrOXpoX1k2VlVybkpzT0hBUmQxVE4ya1N0dFJoZE1aMl9IZjdNRGNkaldmU0tpMm1tTWFmcVBfbW5rRlZPUQ?oc=5",
-      "source": "재경일보",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRmU5Q0Q5d2lsMTNlU3U3NEVVVFZVV1Q3QnZzLVBaY01qRVB3Ylc3aTVZZDJCcjRHS19qc3NkenQzVllrTkhDWVJZZ0Q4dVByMEE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "외국인 투자 빗장 풀린다…글로벌 뭉칫돈 들어올까[갈림길 선 코스피③]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RWk15YVoxeEZiTnNtdHh6SFJiZVJTekxXYVdiRGtwMWtXWmlIYndPeTNlbnRXZUNGQXhBcTRJelRiNFRudlhfeUg0bm9odGtOMzZ0QkJoTFQ4UlhtOEh3T9IBeEFVX3lxTE1IYkxaaDYxOXZ6UV9wRmkxcldGRFgydTVmbHpHbmVJM3hSYzNDVjNVd2RhbTJocU1ZRkhjZ0MtWExURUhHU2llNzZBM2FValFzVU95cFZGX1REd2F5YVF1Z3MyaldnV2hfaFhIYlBjcjhBbkJDWUY5Vw?oc=5",
-      "source": "뉴시스",
-      "date": "2026-12-06"
     }
   ]
 }
