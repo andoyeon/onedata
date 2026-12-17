@@ -1,8 +1,113 @@
 {
-  "generated_at": "2026-12-16T09:27:43+00:00",
+  "generated_at": "2026-12-17T01:44:00+00:00",
   "source": "DART 전자공시시스템 (금융감독원)",
   "category": "market-disclosures",
   "disclosures": [
+    {
+      "corp_name": "한세예스24홀딩스",
+      "report_name": "유상증자결정(종속회사의주요경영사항)              ",
+      "receipt_date": "20261217",
+      "filer": "한세예스24홀딩스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800162"
+    },
+    {
+      "corp_name": "한화",
+      "report_name": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+      "receipt_date": "20261217",
+      "filer": "한화",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000129"
+    },
+    {
+      "corp_name": "유니드",
+      "report_name": "기타경영사항(자율공시)              (배당기준일 안내 )",
+      "receipt_date": "20261217",
+      "filer": "유니드",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800136"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261217",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000112"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261217",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000110"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "receipt_date": "20261217",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000108"
+    },
+    {
+      "corp_name": "삼화전기",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261217",
+      "filer": "삼화전기",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800132"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261217",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000099"
+    },
+    {
+      "corp_name": "고려산업",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "receipt_date": "20261217",
+      "filer": "서영재",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000066"
+    },
+    {
+      "corp_name": "트리니티항공",
+      "report_name": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "receipt_date": "20261217",
+      "filer": "트리니티항공",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000023"
+    },
+    {
+      "corp_name": "LIG디펜스앤에어로스페이스",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261217",
+      "filer": "LIG디펜스앤에어로스페이스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076"
+    },
+    {
+      "corp_name": "종근당바이오",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261217",
+      "filer": "종근당바이오",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800006"
+    },
+    {
+      "corp_name": "진원생명과학",
+      "report_name": "투자판단관련주요경영사항              ",
+      "receipt_date": "20261217",
+      "filer": "진원생명과학",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800003"
+    },
+    {
+      "corp_name": "광명전기",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_date": "20261217",
+      "filer": "광명전기",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800002"
+    },
+    {
+      "corp_name": "롯데관광개발",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_date": "20261217",
+      "filer": "김기병",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000470"
+    },
     {
       "corp_name": "진원생명과학",
       "report_name": "기타시장안내              (상장공시위원회 개최 결과 및 상장폐지 결정)",
@@ -247,111 +352,6 @@
       "receipt_date": "20261216",
       "filer": "최창원",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000437"
-    },
-    {
-      "corp_name": "NAVER",
-      "report_name": "[기재정정]타인에대한채무보증결정              ",
-      "receipt_date": "20261216",
-      "filer": "NAVER",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844"
-    },
-    {
-      "corp_name": "메리츠금융지주",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "메리츠금융지주",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801794"
-    },
-    {
-      "corp_name": "하이스틸",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "하이스틸",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801784"
-    },
-    {
-      "corp_name": "SK이노베이션",
-      "report_name": "[기재정정]금전대여결정(자회사의 주요경영사항)              ",
-      "receipt_date": "20261216",
-      "filer": "SK이노베이션",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801759"
-    },
-    {
-      "corp_name": "하이스틸",
-      "report_name": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-      "receipt_date": "20261216",
-      "filer": "하이스틸",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801779"
-    },
-    {
-      "corp_name": "TP",
-      "report_name": "타인에대한채무보증결정              ",
-      "receipt_date": "20261216",
-      "filer": "TP",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801838"
-    },
-    {
-      "corp_name": "NAVER",
-      "report_name": "[기재정정]장래사업ㆍ경영계획(공정공시)              ",
-      "receipt_date": "20261216",
-      "filer": "NAVER",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757"
-    },
-    {
-      "corp_name": "씨에스윈드",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "씨에스윈드",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801785"
-    },
-    {
-      "corp_name": "경보제약",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "경보제약",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801793"
-    },
-    {
-      "corp_name": "롯데관광개발",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "롯데관광개발",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801815"
-    },
-    {
-      "corp_name": "삼성생명",
-      "report_name": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-      "receipt_date": "20261216",
-      "filer": "삼성생명",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801788"
-    },
-    {
-      "corp_name": "이엔플러스",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_date": "20261216",
-      "filer": "이엔플러스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801751"
-    },
-    {
-      "corp_name": "삼부토건",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_date": "20261216",
-      "filer": "삼부토건",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801731"
-    },
-    {
-      "corp_name": "삼부토건",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_date": "20261216",
-      "filer": "삼부토건",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801720"
-    },
-    {
-      "corp_name": "신세계인터내셔날",
-      "report_name": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "receipt_date": "20261216",
-      "filer": "신세계인터내셔날",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000424"
     }
   ]
 }
