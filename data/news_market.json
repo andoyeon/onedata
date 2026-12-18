@@ -1,24 +1,42 @@
 {
-  "generated_at": "2026-12-17T01:44:01+00:00",
+  "generated_at": "2026-12-18T00:19:32+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "[속보] 코스피, 3.03% 오른 5192.30 출발",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MdEl2c3B0SEdpNTFPc3I2UjdMekp0bUlvX0hCVGlmOERhMm9zZ1hJU3dHNUtSZ3kwV2RvZmJZWmRGbER4eFN0cHhEV3NyWmladUtHMHZ4dTdXMTlvc2VSUjhxTlNsZGJ4VTZiMHhvd2VEWDDSAXdBVV95cUxPWWZfSDl6SmFES0RUQUtQS1BvU0dKb25TSGY3WDJBQ0lPeUtkRkNFdm41WV9BcjdyeUkzZjFlNnZhT0lnWldLbENnemVxVUNraHV1U25xWndCWGt2NXpJbFo0cUgzN24wakZVWm5ncFVQdVBYMzJwbw?oc=5",
+      "title": "[지난밤 뉴욕에선] 반도체 강세에 3대지수 급등",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYnJnQW5OSFo3QmcwdVNjbTlzckVjcDhPMDk2X183NjlZbkQyVWtlN21FZXJvZ2tnc3ZESzZRdHRJUWp4RG9tSGFEUnliamRWWVBvMkxQUUowUUJ1Zk5EX3lkejA0eE45QkI0U1lIeF9FOGfSAXdBVV95cUxOUU43djBKYTZBeXBsYVhwdklrUFRxVFN1eWFEci0wYlJKMXRhZTlPbVZzT2s5QnRXRHVjUHQ3Z1NsWDluNG5IcVoyNTVTV0NYTXlXQ3hJZU9lMlEzNTZ3Y0FJN2pYSWY3QTZMVnFMeGJadFBaVHRnSQ?oc=5",
       "source": "스트레이트뉴스",
       "date": "2026-12-17"
     },
     {
-      "title": "이르면 내년 3월 '10년 고정금리 주담대' 나온다…금융 당국 \"소비자가 선택할 만한 금리 내놔야\"",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUhEWlItY2pYUlJrR0hDLWFETERISU40OWRYZ0VFUHgyN1JPdXczN01RUUlJcWY0aWJkakcwV3JKODVvdGU0ZGw2RnJxZld4dVlCaUZLLWVRQ2poTVFURHIxdWE5M0laT2dXVUp2NlczQndhRkJVV3JkTkppWk1NZ01uX0MzVVlzcmlsdkdB?oc=5",
+      "title": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시]",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kbEU3Zkd1TnUxQldpT3JsNGkwSWdBajJSQU9WcDdfMGZkdEZhZFk2YWRSTkY1OEVyMnFGbjhZSXhnUWtJNEw5R2poVWNfZGtaN2RTeU1wUmdDUFYwMmo3QzV6Um8?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "239조 코리보 대출, 만기연장 하려면 금리 기준 바꿔야…신규 중단",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lcUtGS3BKZ05HX1ZBSE42eVdPdlR6UDdSTnZLUEVNNTd5QzZ6SGNZVXhwdm9QNGdOU3VObk0xZDVBMGduLThkQUtZTWVZLUdlVEZwYTlHTFgwenZyakNDMk1PWXM0Q2dHVXNwR3p0ZVZWdw?oc=5",
+      "source": "KB Think",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSY29pYzNUQXlaV1FIRlFoN0FpYWg0aWd5Y09XWHlpQ2lrNHZQVlh2T1pDaFN5YmNWTV9FQWl1Sk1FYXpGVmlreWZNMFRJdVN6VWtRRmxqN2c1b09IaFdQQWlJYw?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "10년 고정금리 주담대, 이르면 내년 3월 출시",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5",
       "source": "조선일보",
       "date": "2026-12-17"
     },
     {
-      "title": "반도체주 끌어올린 계약 호재...나스닥 1.48% 반등 [뉴욕증시]",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WmRaU0c1ZmlYejJwSC1KTjJRUGVWTGVWUWdQOWZuY0otU3VwanFGRzZFbHBSR0Nsa2NOSmdLRTFyZjJ1bzFJM29NRk85a25DREUzSG1FX1RNa0dFeUxZOXhHa2g?oc=5",
-      "source": "매일일보",
+      "title": "[국제금융리포트] 美 국채금리 하루 새 9bp 상승…물가에 발목 잡힌 세계경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rak1kMUYyTzRJNWh6TU1lYkhab2htTlBYOFcycnlzTXdTeGNmYkx4VlpDUEVEUEFUMmp5eC16R0NiNkprVTd5Ykp5endvclMtV09oZjBWQXBPUdIBWEFVX3lxTFBhRkNQREl4c0hnaXBXYnpHU3ZnUFJwZU1QbHVESnYzX0xxYm5XbThWTzk1ZHhoNUhkMTRTUkR5TWNVclZicEhjWUhrN2E4bS1uQ3pBSjMwWlk?oc=5",
+      "source": "아주경제",
       "date": "2026-12-17"
     },
     {
@@ -28,28 +46,22 @@
       "date": "2026-12-11"
     },
     {
-      "title": "코스피, 美 반도체 랠리에 5160선 강세",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWT1o5emRTVV9GejBVU05VZmpfa2Q4QnVLbEdmNk9seUExZUlTY1dOMkVqQ1FlUHRKdkFoWVZYUnA2QUc2NDU0WS1Nc3VJYjdzSzB6eHRJNzBPX19ZM0Jya3VaNUtzYXNNLVlVQtIBcEFVX3lxTFB5WFlXZzAxOGpEbnBxeF9kTm5Ca0hYdEtFWEpoY1ZMdE9QZEtPVTc2dEw1OEtJWjZ6LXRjbDhfVl9yVWNuR3VuU2hZUG9ETFFDUjVtMnJab2VPVHo5Tk5na2lheGx0Z3lidGtWZGk3VTk?oc=5",
-      "source": "한국금융경제신문",
+      "title": "NH투자증권 “코스피, 내주 '4800~5800'…반도체·ESS·로봇 주목”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRm9SQU9DVUR2S09DT1NLaXNtekI3ckctNXJGcUZmQTZLVW9DdW5MQklqVXBOS3VucDJGR09Ua05kWk9mSkQyS0dVUEV1Rkd5TEJXVWc3czJFNXhrR3FIVXpyUVN4Zy1jaFVNeGkwa9IBckFVX3lxTE9RTEVhcEg1NUx4NmtxaEpXZk5aTnFTcjlqNldTXzN0YzhDOXlBaExhaXBLSDB0bDNxRmFjX3ZPV25EUEtvRXlaejRVeVpnWTZWMDlYSHhNY0xtT25wbkVRLXV1NUc5bUZ5dlJVWUlJaWtFZw?oc=5",
+      "source": "팝콘뉴스",
       "date": "2026-12-17"
     },
     {
-      "title": "코스피 극적 반등 5039.69 마감, 18일 마이크론 실적 발표 주목",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZF9TZ2w1a2RRMW1VaDdHbVRFdFFLWGsxZ19VbkM2QjhvTENsRXhwRDNabmgzRlpXbkxFZTFvQjMzMEFKTlduMm1BNzdUMWpYR3hIM3dEN0FDMURPcUhFTE1jZEdTbkswREE?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-16"
+      "title": "AI 반도체주 폭발에 나스닥 4% 급등…뉴욕증시 이틀째 ‘질주’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oc21OVTBiZ3ZpenMtdHhxbkN5SFpqbU9aMFpNSWtha0o0WVZRaWdkd3F4UkRLdlRXU05iZ3ZJRGlDWGg5NnpDNUZOT1J4X1RQRE5oZEtYVFdYeHVUS1ZBbUVpejFXcU01TmZN0gFvQVVfeXFMTUtHVHAzbFFiQTc4b1hieDRrYm02c0VLS1ozRU45X0xTZi1FQWR0dnJobWZ2RUMzYThRWHVhdFpaSUQyRzB6Wmw1OS03QUtBNzlULTllU0pDajQ5TkZlQlQwTmVzM3o3aDFMTkVhazJN?oc=5",
+      "source": "뉴스로드",
+      "date": "2026-12-17"
     },
     {
-      "title": "매출 29억인데 금융자산 2339억…광무, 증시 변동성·차입 '이중고'",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QeEk4UDFub09sU2c2T2M4R2N2MDVTQUlBOEo4d2Z3czhOQTVFRFZELTYxMmVnbXVaTzRSX194bG9hNEdYcUV0bnVTWGJ5SlhZcXJVSkduUU05MnE5cEQtSERNU0NZRURh0gFsQVVfeXFMUE9VUlBPcUUtelI2cmcwYnZhWTVseEE5RnJjbmhnd1NENFBEYndVakxYdVFJZ01kRVhGb011UEtSYldZVWpMNHduV2F5akxsMDhuR2pIRS1TNER3bnRpVi1zX29Hd3NFcV84RXcw?oc=5",
-      "source": "블로터",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "반도체 반등에 뉴욕증시 모처럼 웃었다…나스닥 1.48%↑",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNXJkYXpxeURnMk1vUF9HY0ttTjZ4dGMtZ09XR3U1TWJvcHB4dmdrbGdVaVp6VkNhaGM2bzZNTkpMdkNKMnYxbzFZUm5fRzBLT1BTcF9GaW94djBBd2lFNXdyZ2RZLXIzd2FVMQ?oc=5",
-      "source": "뉴시안",
-      "date": "2026-12-16"
+      "title": "[D-BIZ 금융 기업] KB국민은행, ‘KB Star FX 환율 전망 포럼’ 성료… 2027년 외환·AI 산업 전략 공유",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqNVYwbUdIMlliZFhSc3VoeHFpdGlzZ0dTLUxYS2ItWjNnR0E0RExvdVlOalVsV2t3NGtsMlBfckNqS3JScXRoaEVVRExNS3lSZVNKenBqZUEyckI0R1ZXeFdxblNRQko5bkhneQ?oc=5",
+      "source": "데일리비즈온",
+      "date": "2026-12-17"
     },
     {
       "title": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\"",
@@ -58,22 +70,10 @@
       "date": "2026-12-14"
     },
     {
-      "title": "[단독] 하루 1200번 울리는 증시 경보…금융위, 거래소에 VI 개선책 요구",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLXZFSU9mNXR5ZU5MV1d3b0Z5ZE9KTnlieHlKNmNqWklXSlRWZHdSZ2x0RURvTEc0UkFyWGY5UTJ2QXI1SWJJT2ZoYUw2R2FDYnfSAVNBVV95cUxOSU5tdGVlVmwxQ3pCb2VHeWtTaE1qSDl4dW42UGtkajhYVU56NDdMOThRUGY4RWZJVlZ6R3ZiN3RJNk5McC1QTkFSbXQ5NWk4V1Raaw?oc=5",
-      "source": "서울경제",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "[국제금융리포트] 美·中 반도체 협력 기대에 증시 상승…금리인상 경계는 여전",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXTXYyWFJJMTkxWFJ5d1JmdHlBYVJuNmRSQ19vUHpFb2hadzlIOV9QOWlvWkVtRlRoS3JUdTBxMEZtZEhrakd6YXo2dW1HdUV3c1d3Rmt4MWxHZ9IBWEFVX3lxTE15Y2k3ek9mWUlIeDV4ZUNxRVdLS1NpTmEtX0FiTUpDN0JQZ1k4cVRGTXZQQzhObGpnd2s3TlhyTEVhU1hiZmpiQ3k2NjdTUjR1LXpRWnAzRmo?oc=5",
-      "source": "아주경제",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "[오후 시황] 외국인 2조 매도에 코스피 3%대 급락… 하나금융지주 9%↓",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTG5TM25fVmpSMEpzWnpzS3ZlNU1SMy1KX2pGelZkZENHRXAxbTVBdXBMcnJzYzRJa0x6S0tJVS00cGdydXRUc3ZrYU9tM2NydE1oMWZveGpEUQ?oc=5",
-      "source": "한국경제",
-      "date": "2026-12-15"
+      "title": "국민은행, 'KB Star FX 환율 전망 포럼' 성료",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqV181N2JfT2tXM3o1cE1icjFlajBBRWN0V1dVNVF1M3p1QV96dDhXVmlPdnppNkhfWW9FZzlqMDdBQ3pXd3BNejVyRkVIX1NRSmJSS0pSMWVxcmhYU3AzeGFRem0?oc=5",
+      "source": "매일일보",
+      "date": "2026-12-17"
     }
   ]
 }
