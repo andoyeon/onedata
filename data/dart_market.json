@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-19T23:47:19+00:00",
+  "generated_at": "2026-12-21T00:17:36+00:00",
   "source": "DART 전자공시시스템 (금융감독원)",
   "category": "market-disclosures",
   "disclosures": [
+    {
+      "corp_name": "대한화섬",
+      "report_name": "기타경영사항(자율공시)              ",
+      "receipt_date": "20261221",
+      "filer": "대한화섬",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800112"
+    },
+    {
+      "corp_name": "태광산업",
+      "report_name": "기타경영사항(자율공시)              ",
+      "receipt_date": "20261221",
+      "filer": "태광산업",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800109"
+    },
+    {
+      "corp_name": "포스코인터내셔널",
+      "report_name": "특수관계인에대한주식의처분",
+      "receipt_date": "20261221",
+      "filer": "포스코인터내셔널",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000005"
+    },
+    {
+      "corp_name": "포스코인터내셔널",
+      "report_name": "특수관계인에대한증여",
+      "receipt_date": "20261221",
+      "filer": "포스코인터내셔널",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000004"
+    },
+    {
+      "corp_name": "미래에셋증권",
+      "report_name": "증권발행실적보고서",
+      "receipt_date": "20261221",
+      "filer": "미래에셋증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000003"
+    },
+    {
+      "corp_name": "키움증권",
+      "report_name": "증권발행실적보고서",
+      "receipt_date": "20261221",
+      "filer": "키움증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000002"
+    },
+    {
+      "corp_name": "SK",
+      "report_name": "중대재해발생(자회사의 주요경영사항)              ",
+      "receipt_date": "20261221",
+      "filer": "SK",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
     {
       "corp_name": "대동",
       "report_name": "[기재정정]피보증(담보)법인회생절차및파산관련신청              ",
@@ -37,6 +86,13 @@
       "receipt_date": "20261218",
       "filer": "태영건설",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801015"
+    },
+    {
+      "corp_name": "디아이동일",
+      "report_name": "주요사항보고서(유상증자결정)",
+      "receipt_date": "20261221",
+      "filer": "디아이동일",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497"
     },
     {
       "corp_name": "대동",
@@ -296,62 +352,6 @@
       "receipt_date": "20261218",
       "filer": "효성",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800879"
-    },
-    {
-      "corp_name": "한성기업",
-      "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261218",
-      "filer": "한성기업",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800878"
-    },
-    {
-      "corp_name": "한화투자증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261218",
-      "filer": "한화투자증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000428"
-    },
-    {
-      "corp_name": "삼성증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261218",
-      "filer": "삼성증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000427"
-    },
-    {
-      "corp_name": "NH투자증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261218",
-      "filer": "NH투자증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000426"
-    },
-    {
-      "corp_name": "신영증권",
-      "report_name": "일괄신고추가서류(기타파생결합사채)",
-      "receipt_date": "20261218",
-      "filer": "신영증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000425"
-    },
-    {
-      "corp_name": "삼성증권",
-      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "receipt_date": "20261218",
-      "filer": "삼성증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000424"
-    },
-    {
-      "corp_name": "신영증권",
-      "report_name": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "receipt_date": "20261218",
-      "filer": "신영증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000423"
-    },
-    {
-      "corp_name": "HS효성첨단소재",
-      "report_name": "최대주주등소유주식변동신고서              ",
-      "receipt_date": "20261218",
-      "filer": "HS효성첨단소재",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800858"
     }
   ]
 }

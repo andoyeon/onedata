@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-19T23:47:21+00:00",
+  "generated_at": "2026-12-21T00:17:37+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
+    {
+      "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtRFJZMEhwNTlnVEZIZWpNX1RoenpLcGpfYkNJdi14dGc5WThxd1JrMDJUOWdHdjNtMk1hV3FadkVMd2lGZ2hYb1ZqRnF6NDhOczQ1cXZXSUdsZ250a0ZmZ9IBYEFVX3lxTFBtRFJZMEhwNTlnVEZIZWpNX1RoenpLcGpfYkNJdi14dGc5WThxd1JrMDJUOWdHdjNtMk1hV3FadkVMd2lGZ2hYb1ZqRnF6NDhOczQ1cXZXSUdsZ250a0ZmZw?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-12-18"
+    },
     {
       "title": "청년 재무상담으로 금융력↑, 적금 우대금리도 ↑!",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXIyY1AyaTBMOEpieElBSE41X1hSM1loYWRNRDNDRkJ6bHk1eG5ZY3Y3cFJWT2NvU3U5VnNIOFFyTm9RVDJQTTRvT3FpT2xvZVoxeGhxSlN0WXRUUmd5YlVxUDFRVkpabkhpel9kazJEWThJMXlUVFRleWtIY3hXOEd2MkdoazdrNFQ2dFl4bw?oc=5",
@@ -10,9 +16,27 @@
       "date": "2026-12-19"
     },
     {
-      "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtRFJZMEhwNTlnVEZIZWpNX1RoenpLcGpfYkNJdi14dGc5WThxd1JrMDJUOWdHdjNtMk1hV3FadkVMd2lGZ2hYb1ZqRnF6NDhOczQ1cXZXSUdsZ250a0ZmZ9IBYEFVX3lxTFBtRFJZMEhwNTlnVEZIZWpNX1RoenpLcGpfYkNJdi14dGc5WThxd1JrMDJUOWdHdjNtMk1hV3FadkVMd2lGZ2hYb1ZqRnF6NDhOczQ1cXZXSUdsZ250a0ZmZw?oc=5",
-      "source": "연합뉴스",
+      "title": "일본은행, 금융완화 지속 결정…'마이너스 금리' 내년 해제하나(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qWWVKM1JCVmdIVVBwTExoelVQNl9MN1JVM3QyYVlhMXhHSmFZRG9SaGdVaUFaN1RrSk9BZGc5ZnU3MUtBbHBWa3FOemlOU1NS?oc=5",
+      "source": "매일경제 마켓",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "[국제금융리포트] 美 물가 둔화에도 금리인상 전망…달러 강세·금융시장 긴축 경계",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zRVZFY0JRbjBDQk1ydEt4UmJ0MlNNSjk2dkhMUDExT01pU0dBNEtJdVpReFpnM25DOUx1dXBQV2FDc0VzZE1Kc2NWTjJ5ZUFXemxHZ1U5bnpHUdIBWEFVX3lxTE51RUtUWi16d0h3N0xJWU54MkI2S2xFeEhLY3JHb1ZfbXRLTnpYbUR1TTNfTHFLeS02T09ub2luSkN5Zk5HMXRLYktuSExDaG5sbFo0Y0o2U1c?oc=5",
+      "source": "아주경제",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "하나은행, 금리인상기에도 저신용자엔 상승 억제 [금리로 본 포용금융]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03d3ppRnlicEV1ZW1WZ09vYVVENVFmREstck96UDV5QjU0TTFSZHJjYThIT3BETmY5MEN4Tnk0WEVQbktDZGtldlJxMmlqVVltUk9UbzFhOHFuTUQtdFY5UWFQNGtxc0JyOTRPUFhuWXJQdXJ0ZmNNRDlFV3M?oc=5",
+      "source": "한국금융신문",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "[속보] 코스피, 0.16% 내린 5145.57 출발",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFSXBRc240V1VOVVJmSjdSVWhCb1F6Z011X1FDcDJXcUl4dUl4MFNRX0dqTEpVMEJhTWQ3TjlsWjNES29EX3lVQ2xXQ0pSSXdfRThDeGs0M2ZxX09Ea2Vwd3lEVjB0M1NsUS1EZV92dFlYX2fSAXdBVV95cUxPbUNEMFk3STQ4aE5kVzQtaUhZNHNiTHRrVHMxU2p6em1KOFp0ZWFGVnRjVjlhQ0J5eElWYTRlOEtLTEJVeGtiSVdKM0JEUU9jZ0JUWE5rbGV0dmZ5Xzc4cUo3MnYxeTZlVkhZWFJjYjZYa05fUzRtWQ?oc=5",
+      "source": "스트레이트뉴스",
       "date": "2026-12-18"
     },
     {
@@ -22,22 +46,10 @@
       "date": "2026-12-18"
     },
     {
-      "title": "[속보] 코스피, 0.16% 내린 5145.57 출발",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFSXBRc240V1VOVVJmSjdSVWhCb1F6Z011X1FDcDJXcUl4dUl4MFNRX0dqTEpVMEJhTWQ3TjlsWjNES29EX3lVQ2xXQ0pSSXdfRThDeGs0M2ZxX09Ea2Vwd3lEVjB0M1NsUS1EZV92dFlYX2fSAXdBVV95cUxPbUNEMFk3STQ4aE5kVzQtaUhZNHNiTHRrVHMxU2p6em1KOFp0ZWFGVnRjVjlhQ0J5eElWYTRlOEtLTEJVeGtiSVdKM0JEUU9jZ0JUWE5rbGV0dmZ5Xzc4cUo3MnYxeTZlVkhZWFJjYjZYa05fUzRtWQ?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "이르면 내년 3월 '10년 고정금리 주담대' 나온다…금융 당국 \"소비자가 선택할 만한 금리 내놔야\"",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUhEWlItY2pYUlJrR0hDLWFETERISU40OWRYZ0VFUHgyN1JPdXczN01RUUlJcWY0aWJkakcwV3JKODVvdGU0ZGw2RnJxZld4dVlCaUZLLWVRQ2poTVFURHIxdWE5M0laT2dXVUp2NlczQndhRkJVV3JkTkppWk1NZ01uX0MzVVlzcmlsdkdB?oc=5",
-      "source": "조선일보",
+      "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSY29pYzNUQXlaV1FIRlFoN0FpYWg0aWd5Y09XWHlpQ2lrNHZQVlh2T1pDaFN5YmNWTV9FQWl1Sk1FYXpGVmlreWZNMFRJdVN6VWtRRmxqN2c1b09IaFdQQWlJYw?oc=5",
+      "source": "조세금융신문",
       "date": "2026-12-17"
-    },
-    {
-      "title": "4대 금융 시총 일주일 새 17.8조 증발⋯'금리 인상 후폭풍' 경계",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xN3VUMlZjR1dyZXltUW5oTmV2NUllMzdnZFQtZHdvYXB0S01aNUx1SEFHN3RFNkp5andDT1hnQ3pfYm1HVjhaYTVqTQ?oc=5",
-      "source": "아이뉴스24",
-      "date": "2026-12-18"
     },
     {
       "title": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시]",
@@ -52,28 +64,16 @@
       "date": "2026-12-18"
     },
     {
-      "title": "원·달러 환율, 유럽·일본 금리 인상에 1,330원대로 하락",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdFBIYWIzTHExVG9RWllCLVpoVWtUVHNwSWNraHF2Q2hkUk05RWlGLUt6Zlc3NmFnUjEzR3RsaFl6R01MRF9BdkZ1VTZTQWpjOWJ1WjN1NEZocUpMUmtVZ214Mk11anZwWFhoZzBfN1HSAXRBVV95cUxOVFVYU3NmcnlDaEotMkFNTkxEQWFSQm95azVlUlNzU216UTY2RnBLbTh3SXo5aEVQQ3dSNFEwd25GcGtKUGNsNnhHT2xVb3NjMGphUzVmdmNlWVZPWkFQUUpCWU5SVnI3M2J0ZFd2alZ5U3IxYg?oc=5",
-      "source": "산경투데이",
-      "date": "2026-12-18"
+      "title": "[금융] 베트남 주택담보대출 우대금리 종료 '충격'…변동금리 12~18% 적용에 월 상환액 최대 1천만 동대 급증",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LM0R2YWh0T3hlUjBueHN1X3ZaZnZ1QTlLdFppOTEyY2M5dEdxV0V2OHltM0xBMUdIQkFCNjlYdzBZSThObXZhc0syellrdXRnLTFRSUZ1QXFNUms1ZklqWmdSZmhOc0ozZkh3b2l0Z1E?oc=5",
+      "source": "굿모닝베트남미디어",
+      "date": "2026-12-20"
     },
     {
-      "title": "일본은행 총재 “금리 올려도 금융완화 유지”…추가 인상 시사",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoaGVpcGZRNC1PZVlNZHphcWdWYVFIX050QVJTNHlDU1U5eE96OFNxTXB4QzlYX1ptU0hoYUo2TlFpdzZlS3RNT2hDeXZjSjd3UFI5MGVWeXVza1pPQlBxRtIBeEFVX3lxTE5jRDdOS2ZjRGlZRVNnc09uRXh3ZmdOa3VhWHVnd01vS2d4U0tnT1R5eHlxVm9VaTcySHlGRFpqdWJVYVUzdFVuM3VMYmlEMG80U0hPSS11em5aOUJoTmhudzNoQ003UGwzaFY3bXFZa1Q1MDRFdmJMNg?oc=5",
-      "source": "뉴시스",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hb01Xa2oyNDU3aUYyQTNHcEVZUGRNS2MxMjhEcnZRRHZIbER2b0ZZQkZLUFdZZWtmbzg3VEFremxncnduU2E2Ulg0cXAxY1FSVUVQdG9xZ001T0XSAWBBVV95cUxNM254cTdEczgwYU5OSG5QMVp5Zl9PT2hKQU1KOXgwY3p2VmxvSTVmT09aajlHZEdLRzk0ZTJzZzM3RV9VS1p2T0wwMC1HUEJVRUlMaUd5OEgtZWRqRUhsNVQ?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "[지난밤 뉴욕에선] 반도체 강세에 3대지수 급등",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYnJnQW5OSFo3QmcwdVNjbTlzckVjcDhPMDk2X183NjlZbkQyVWtlN21FZXJvZ2tnc3ZESzZRdHRJUWp4RG9tSGFEUnliamRWWVBvMkxQUUowUUJ1Zk5EX3lkejA0eE45QkI0U1lIeF9FOGfSAXdBVV95cUxOUU43djBKYTZBeXBsYVhwdklrUFRxVFN1eWFEci0wYlJKMXRhZTlPbVZzT2s5QnRXRHVjUHQ3Z1NsWDluNG5IcVoyNTVTV0NYTXlXQ3hJZU9lMlEzNTZ3Y0FJN2pYSWY3QTZMVnFMeGJadFBaVHRnSQ?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "2026-12-17"
+      "title": "신한은행, 고·저신용 금리격차 1.66%p…5대銀 최소 [금리로 본 포용금융]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBITU9xNko0bTV4SzYzUExESkNFdGtnRVA1ZV96YnFUVmcxTjh1TGtYcmdSWll0VTFFbGZ4RTFiSTZ6UkltUFFCYy1rdUlUZmxaSmVKVXIzRGR5MG5GSU1hYnFtWjBWeGxVUkZ1YW03dExNTFp6OWlMdFNhaEo?oc=5",
+      "source": "한국금융신문",
+      "date": "2026-12-20"
     }
   ]
 }
