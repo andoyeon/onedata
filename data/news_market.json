@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-22T02:35:47+00:00",
+  "generated_at": "2026-12-23T01:09:17+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
+    {
+      "title": "[속보] 코스피, 0.53% 오른 5200.64 출발",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqczVycngyeGdSYnJ5TzBscW1XTXdyek5KSm1XYVl5WjFzYzYxQWRUSmpCUzE1bzJHU2dkRjRiR2VDQk44aVk4UlhXR1lIeEdUSmhoeDR5X2VGWmlCZmw0bDlsUWpXNmdsYV9FT05TU3JDdEnSAXdBVV95cUxQUlIwWlpTVVZ0dnAwWWFCLVZxY1BXYi01WWdpUFRwMUFxZDdicHBoTEhYUFBRaUJtdEk0RWZ5Q2RPVTBtdUtHRlBfOWtVcUROR0ZKZlRUZW8tZUd2Mnl4M3BNY3FfcjhzNnF6Ynp6TzBUSll0M2pHNA?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "시총 격차 불과 1조 원대…삼성물산·KB금융·셀트리온, 코스피 ‘톱10’ 각축전 [코주부]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IZG4ybU9tWExhbWNLZVVERXR3bEQ3eUlsTEFxeW94T01mR2FoeWJIS1RSRTdPRE93NDdvS0ZhU05Oa0tMTlFUUG05dVZQTFRrcmfSAVNBVV95cUxNNGpybFVWREtaajlQRUZTU3h5b09ZQllKR29lVXptSkw2LW1vaEpGQmdUdDBaUklMNEpwaWxvSzJIUF9BVXU1S2NrZjdiU2JSVTVBaw?oc=5",
+      "source": "서울경제",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "유럽증시, 자동차·금융이 오름세 주도하며 나흘 연속 상승세… 기술주는 1.6% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EcGd0bjlIRW9fZ3gxa1JXOEtCdXkwRjBteWs0ZHpTZXhzRjFNMVBTaXJHckJQMW5xTVZROHdBNC1rWE9mQW5TZDVBQ3NQWTBuRUJWSkNYUTEtTEJi?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "코스피 급락에 국고채 금리 일제히 하락…3년물 3.5% 하회",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sTDVtMVFBOTJrNWpCLUIteEpseFJ0Wmpka0N3X1h2VEMtSUduaDdURXMxWWhhZ2NVaVRJNGhvWnhSNExpbTNHNlE0c0g3MVlLNHVFOFlZUXJ6M2JIdzZtVkxsbTNObjd6ME52VThRc07SAXRBVV95cUxOZWFleS1lUEpTcTVDX205NVlCaGlobWd6SGxVMXpEVWZMZmtaZEJud29GMUppZHc3SnowSWZMQ2o0eHljc1JCbWxUb2hrRGdiS3N6VXhFdGppdWk4YjBCVkhUZUNHUk9KU1czYl85UG1KZEs4MA?oc=5",
+      "source": "산경투데이",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "금리 1%p 오르면 기업 이자 부담 증가…절반은 금융자산으로 상쇄",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02TFowUVdtSE1yYnZlWHAtWVprU3ktTUlIMWtkcFJYTHllMDRoUGV3eTA1U2VrWEJrdjlHOHJpbFVTTnlzekRIX3J6LVoyY3RmalRkQVBCYk1rWkNqSkl0cEs0dVBCUlQ0YTVXeXNlWVRTdw?oc=5",
+      "source": "프라임경제",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "청년 재무상담으로 금융력↑, 적금 우대금리도 ↑!",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXIyY1AyaTBMOEpieElBSE41X1hSM1loYWRNRDNDRkJ6bHk1eG5ZY3Y3cFJWT2NvU3U5VnNIOFFyTm9RVDJQTTRvT3FpT2xvZVoxeGhxSlN0WXRUUmd5YlVxUDFRVkpabkhpel9kazJEWThJMXlUVFRleWtIY3hXOEd2MkdoazdrNFQ2dFl4bw?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "반도체 호황에 금융자산 불어난 대기업.. 한은 \"금리 올라도 이자부담 작을 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1raENyOFRua290ZWpfZ2UzM20yMVRDTGJiVnJIYlVZUlRlWjg3UGI1XzRIYUdHTHAtSDVTTUxXSGRZdVhEdjN6TFJXOGszRXphZGc0aXVReEZLdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-22"
+    },
     {
       "title": "[2026 증시 결산③] ‘예금’에 밀려 17兆 벌고도 금융지주 주가는 ‘울상’",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcXF4Z0hDMjljN2ktNzhBSFZMZ3ktZVRvckZEaHVHSnJtblBrUk10ek9TLVV5REJtcWxFRGUzdkt6TTFMVEs2eVg0OXowVk9EMDF1WDlKbUF0V0gzcVJxLUlNbVp6cFZYcUlZZ3RKLXNLd9IBdkFVX3lxTFAtdGlXZEsteTJ3M1NOVzVaRzJvdDhHRXZxbEJBZFVpbGFMcXU2ZlhMNFFkcUw1dzhBa3F3eWI3S2NZTWVobkFLNnk0dldsNVBKaVViNmstblNtOFFjYjFjUFA2ZkdHY3luOVlNTUF5cDU4OXRUSHc?oc=5",
@@ -10,9 +52,15 @@
       "date": "2026-12-22"
     },
     {
-      "title": "[속보] 코스피, 0.54% 내린 5261.63 출발",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qZkRpMk1pZ0JFX1NiOEE3dnZXN01MWXhvSm1CaU9tLWVxazBwdmlxYW13c3JRMDlKZnFWNlpaeUl0OHB3RE41MW1ZQ3JfTVZrTXNDN2xLa0JYSFp5R0FpUGNYaS0zTDJJaUJ6SnQzSnlHZGvSAXdBVV95cUxNdklFeGx4ekNvTC1tSnJUcnQySXg5RmJObURjblVMYW91TkRnLWpobXdRNURpTUdFVEFmQXNwME1kQzQtX1ZoVFpSa2lOT2RMckoxRFgtVE4yQkowaHhCbWFWeTB4SmRCLTl0alpxY18wVGpoaDNpaw?oc=5",
-      "source": "스트레이트뉴스",
+      "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5",
+      "source": "자본시장뉴스",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "한국에는 산타 안 오나…5200대 끄트머리 선 코스피",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEem4za3FtQi1zR19qQkFhZldCdzVSV2RtaEhndEM4VjIyaEF0OFVnNmRaVUxnOHljWkRjNmxndzl4VktaWnA2OEZMaGgyRllfTUFoeS03a3hvY1poTGt3OUxUZC1sSXdJUmZV?oc=5",
+      "source": "더리브스",
       "date": "2026-12-22"
     },
     {
@@ -22,58 +70,10 @@
       "date": "2026-12-22"
     },
     {
-      "title": "토스뱅크, 금융위서 장외파생 인가…금리·환율 변동 대응력 강화",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuVThaRHczaXhBVUFxTnpBNEQ0aTJWdG1EbHJQbzZiUS1tTzRZcjNFcFZmLWxtaUNwakhrX0IwS2M4N214c3YyeUQ4ZWI0eElTMlBlUFRjbmlPb0Z4WUtSOGZzVFBZc05R?oc=5",
-      "source": "FETV",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "청년 재무상담으로 금융력↑, 적금 우대금리도 ↑!",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXIyY1AyaTBMOEpieElBSE41X1hSM1loYWRNRDNDRkJ6bHk1eG5ZY3Y3cFJWT2NvU3U5VnNIOFFyTm9RVDJQTTRvT3FpT2xvZVoxeGhxSlN0WXRUUmd5YlVxUDFRVkpabkhpel9kazJEWThJMXlUVFRleWtIY3hXOEd2MkdoazdrNFQ2dFl4bw?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "[기획] 내년 금리격차 더 줄어… 금융당국 '포용 온렌딩'",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ydndDTVh5TE5hLXZuTnRWZ2Y0NUpsdHo4WUhhNEF1QVVKWFNYX3puOHZBNjdRU0NQd1RzaFh1YlBPQ08tSG5rVXVvX1lZUXFFNXA3NGdWZG5JUE1TXzcxcEFqRmo?oc=5",
-      "source": "매일일보",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "한도는 열리고, 금리는 오르고…새해 대출 '반쪽 숨통'",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GR24wSnBmMXlZUlJ2V2dJLW5sWDVfelM2QkxQc2tvV3pBQktTX1RLQ19LREk3OUJ1R1Y4US1WSHJIbzRlUElYbFJhSl9neTZZSGZ5X09sZUZmMlRadmdHRjByNUEzZXFZSEJFTA?oc=5",
-      "source": "뉴시안",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "카드사 조달금리 1%p 상승에도 중저신용자 카드론 금리 하락…포용금융 영향",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHT1h0RWx1amZsMGZFWlJOZV9VSHl2VUFvaDBLT0pycXRycjMtbDVhT0tteXZaQnZMSXREbWh3c1ktVFJyVlotQ21yUWVlbXJZb3psTFZWWHJBTGR5dnlRa0lQc0U2NWlueFNhemln?oc=5",
-      "source": "폴리뉴스 Polinews",
+      "title": "이재명 “금리 올라 서민부담 폭증할 것…민간 금융기관 연체 채무 조정해야”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcEJZVTc2aXRfc3hHS2R5cl9FS0NzS01zaU0wQVVON0hoY0s0SHR2NmNPVW12OEdQU0duQ2NpdEstRnhncDQwN1dlUUE0M2dqeTI3RFJKenUtYzROVmxPdzIxMk1tendH?oc=5",
+      "source": "강원도민일보",
       "date": "2026-12-22"
-    },
-    {
-      "title": "‘산타랠리’ 기대…뉴욕증시, 나흘째 상승",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14bl9NaTRiclhPc3diczlQbVo5Y0g5cDVXd1hsaEprU2UtUVRmUDE4SGZEcEkydDRYXzgyU3A4VHg3SmdoVHd3bVRQdFZWWHhxWGF0VExRanNncWRTWEFVWkwtLTlRZlRqQ2c?oc=5",
-      "source": "월요신문",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "일본은행, 금융완화 지속 결정…'마이너스 금리' 내년 해제하나(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qWWVKM1JCVmdIVVBwTExoelVQNl9MN1JVM3QyYVlhMXhHSmFZRG9SaGdVaUFaN1RrSk9BZGc5ZnU3MUtBbHBWa3FOemlOU1NS?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "코스피, 5290.34로 상승 마감…현대차 'CES 2027' 기대감 확산",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uNVh3aTliMUtpU0R3RnhvUUQ4WlFORkp1N2o2czBuQ3h0OUtHM2psSUgwc2FhTnYzRmFUNVhJTlJVb2RnU2pXQy1xRDhFRjlsMEVKRVFocDBoRWJxNUtrZFlfYmhmc2JFTUE?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝'",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5",
-      "source": "초이스경제",
-      "date": "2026-12-21"
     }
   ]
 }
