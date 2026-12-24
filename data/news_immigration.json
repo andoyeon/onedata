@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:04:12+00:00",
+  "generated_at": "2026-12-24T01:11:43+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
@@ -10,40 +10,28 @@
       "date": "2026-12-20"
     },
     {
-      "title": "뛰는 만큼 '외국인투자' 받는다!...외투카라반, 39.9억 달러 투자수요 창출",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yTnhuTEQ2MUp1TTlkNkw5NFdPRmlDS0ZNRzFMazNoVTNXLXRYMDlIUTdFWEpMZDg0T1o2UFNTdUhvSFY0dklkUEJ2VWllV2FoTjh6THM1OGpuUmc5YW5VZ1lsWUw5dXJXUEYweQ?oc=5",
-      "source": "데일리경제",
-      "date": "2026-12-22"
+      "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0R2RBVTRLeHYwcjhCdmFJTWo1QVRiVkVvQXJ4QmZkZmNOUE5RSGw5My1MZkU2b0FzZkxNUzFSWFF2c293NmZKMlJad3lPTnZseEJtY3ROS3ZJRmFvTFBBWFZ4bnpEWl9KWkkydDdkVQ?oc=5",
+      "source": "강릉뉴스",
+      "date": "2026-12-23"
     },
     {
-      "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSFRVdXdDZjRhcVhpMGFHOFBacG5mY3picHZHMzhOUGZrbnVWeXFXbnpSMTYyd3dXWlBCZG5pVXFVOFVtWXNNdmp5TXZ3dw?oc=5",
+      "title": "미래기금 운용 첫날 코스피 반등…연말 랠리 기대감 커져",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42czdqNENSX2RPbkZqR0w3cU9ubHkwZXlJT25TZjVPOFU4cHFTNVZ2QUhjY3dONktiUnFZZ1I1X2lBWkp6SnZUN09zTEptcW1Jbl8tOFV4Ry1aYkc5bVBoUDRuMUNzMWJkR0ZjWnZOdU3SAXRBVV95cUxOY180VmNpaFFYTFBBQUw1cGUtMHllRHBrN0dBbWFiYU1TSTU0TDRRdGMzZUpGTzgwbVZYc1o5TVQ3bFNUV2tPVXVmal9tMDZxSE9rbnE0MnFDMWlkVTJ1ZE5HQTVEZjdoeDM3NFNKNEJJdnJWeA?oc=5",
+      "source": "산경투데이",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
       "source": "전자신문",
-      "date": "2026-12-20"
+      "date": "2026-12-09"
     },
     {
-      "title": "코스피, 하루 만에 5,200선 붕괴…외국인 1.1조 매도에 반도체주 휘청",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6d3JOdEhIY0hvcWg0WmZ3UmZaeTdMQkJKTFZBcUZMajRrc2g0Q1NGTnNiLWtWa2YteVNaYzhJZ1BWUGJYeWNQTVdhQzItbHNXbWlDTkhsWXREUGttWk5kd09uY3k3Wm8?oc=5",
-      "source": "제민일보",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "외국인 관광객 소비 47% 급증…글로벌텍스프리, 목표주가 9000원 제시",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBobW5naElaMzdUSlhXVVJBbzhRZXV3R1d0WG9sM01ZSnRWazA5Uk1oY0lOWFlha2JLcG9hM0tBSFVlVk1EYnRxUFZBVVQyR3UyRTBOcUZlSnY3QQ?oc=5",
-      "source": "한국경제",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "미국 소비심리 급랭에 달러 주춤…외국인 돌아올까",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4d3k4blQzSDBpMlVyVHhyaGV3dlNUMk43bWtDS1hKS0ZRMHQ5ak5mZ2FQOF9fUUZJWGxCcVFmSndQUC1JWk9WSmtnMU1OakFxTld3S1hiMllyX08tdlctU1N2d3hEQnRQbWgwR0JTWW9HRk3SAXdBVV95cUxQQVpCcWoyMXpQeFA4d191VDRiRWpfWW5sQS00ejQtUU1fWXliX1pPLXVaYm1EUDlTbHp4WmRrdldaQ3hPR2FwejRfLXdiTF9Vb0FSNEpzdWNCSFVyeUNneEJNRTR1TTJhc213ZXp3ZDFvaFFlRVRjMA?oc=5",
-      "source": "핀포인트뉴스",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "IBK투자증권 “글로벌텍스프리, 외국인 소비 급증에 실적 성장…목표가 9000원”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JUF9DbUg3d29LT0t6T0hXYVU3LTA5VGFGMTFhOHR5em13WGYxUEdKeUZOSjhWVFVNSUJJOTJ3SHMwUXRzeG9nRHV4Uk54eGRkZEExRA?oc=5",
-      "source": "이투데이",
-      "date": "2026-12-21"
+      "title": "외국인 11조 팔 때 셀트리온은 샀다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QT0NCOVZRWWpLZDJQcHdtTjNNQVVnbXBQdlJGVEt0NklCXzU0SmZMRW9YUnp2cTIyYkxuaXBsb3FOYjdFd2tXQUNGNjVoeE1YQ0ZnQXpUcnZKTVMzbk5YMVBUMXpBTHJMZFB5bmRR?oc=5",
+      "source": "중소기업신문",
+      "date": "2026-12-23"
     },
     {
       "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
@@ -52,10 +40,16 @@
       "date": "2026-11-15"
     },
     {
-      "title": "부산진해경자청-외국인투자옴부즈만 투자유치 활성 맞손",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53WGRiRFdkdmpkdmFzVnVCWVl0elRDV0QyWW5JRGNYTUtPX196Tko5eVpwcU5DdkNfQzRBWGh0c0xJcWNsaUMxaUg4U0NMT1Mzd24zS25iYmsyRWlSS1Y3WVhGckJmMnhIbVHSAW9BVV95cUxNal9yLUptam9ITnBWZjBfVlZRT2N6UlZGdDJtS0xXSUE5c05xd21WZmYwUmZ1LXV3bjhGeE1jOHBGTHBYTzhZTkRXYnNmSjJUeUhuOGE4RVZobEQwWDJWaVZYcVdOUVhaN3ZFLXdiVnc?oc=5",
-      "source": "머니투데이",
-      "date": "2026-12-18"
+      "title": "IBK투자증권 “글로벌텍스프리, 외국인 소비 급증에 실적 성장…목표가 9000원”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JUF9DbUg3d29LT0t6T0hXYVU3LTA5VGFGMTFhOHR5em13WGYxUEdKeUZOSjhWVFVNSUJJOTJ3SHMwUXRzeG9nRHV4Uk54eGRkZEExRA?oc=5",
+      "source": "이투데이",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "외국인 관광객 소비 47% 급증…글로벌텍스프리, 목표주가 9000원 제시",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBobW5naElaMzdUSlhXVVJBbzhRZXV3R1d0WG9sM01ZSnRWazA5Uk1oY0lOWFlha2JLcG9hM0tBSFVlVk1EYnRxUFZBVVQyR3UyRTBOcUZlSnY3QQ?oc=5",
+      "source": "한국경제",
+      "date": "2026-12-22"
     },
     {
       "title": "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
@@ -64,16 +58,22 @@
       "date": "2026-12-13"
     },
     {
-      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
-      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
-      "source": "Thông tấn xã Việt Nam",
-      "date": "2026-11-22"
+      "title": "﻿중국, 외국인 투자 문턱 낮춘다…해외송금·외환관리 절차 간소화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTHFpd1RfSERvU2ZPT2Z2ZG1NVnAxWndiZllUeUZIcjRlRHI1azNMRXR5aDJTSXJDR2ZVSFhSMHVKMXZkRF9CdWY2VXpVRmRSb08tblJxNjBZTS0xSFVaUmlTcnp6VUF2elUw0gFvQVVfeXFMTi1xdjIxcEJfMGxRWnNZeW54RFh4bmo2czRMTVlTNU43QnJfOVFyVWF6ZlhfY1l5dTdwdnJNdUg1YVZaRlJuNWNsQWg3SkNnUk1IX3VudC14ZWRFaXBpR3lSS29QanMzRTJVWXljQjFN?oc=5",
+      "source": "서울일보",
+      "date": "2026-12-15"
     },
     {
-      "title": "[AI MY 증시전망] 코스피, 美 기술주 강세에 반등 전망…외국인 수급 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rSUFkRWxtNTNXT2haVUJ1RW5UbnZHNWptbHd0c3JjR29idXZZa1ppd19mNGVOUzZHby1fMjdJYm1tVEluYWllamVfVXdZN09POXNuc3dkT2Qzd09u?oc=5",
-      "source": "뉴스핌",
-      "date": "2026-12-20"
+      "title": "중동 상황 장기화 등에도 외국인직접투자 늘었다! - 전체 | 카드/한컷 | 멀티미디어",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uRmxiai1ncXNqQWRLZVR6N1NMTjNuZWVzSU1ESXFfcWs4TFNoOXdzS2o3VUdPN1ZlaU1HSkotWnA5eUxzWHhoQTk4ZEo1NWs0NEpuc0JyejJqVjVOcXY1VlpWMlVQZi11SGk5a29n?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "[거래소 외국인] 삼성전자·SK하이닉스 팔고 셀트리온·바이오주 집중 매수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TUzhfTmFlemJZTUE1akt2QXBzUEQ1UmZZV1JOa3B5OXNXa1R6bjk0R1ZMUmZZT3drZGhCS3pNZDVrRHItNUpjeXo1b1FZam9qTjNTS1dHVk11aXRsXzVzeHVjLVJPU2NtSkNPSWFYSEtYWUnSAXdBVV95cUxQbXVxanc2MjZJeFhzQXVDZ1FKZG1YZEtQSWZGZEdFVVdMTXphQ0dXXzhValpVcTQzamtrNmhIOTRTOXlvLV9Zck5McnpSQ1c2UE5RQTBDWVhvTFVTRmJsbmtvaDBPMkpOeFFzbC0tbE13M2laOTAzWQ?oc=5",
+      "source": "핀포인트뉴스",
+      "date": "2026-12-22"
     }
   ]
 }
