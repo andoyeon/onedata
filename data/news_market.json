@@ -1,19 +1,25 @@
 {
-  "generated_at": "2026-12-24T01:15:16+00:00",
+  "generated_at": "2026-12-25T01:10:13+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "내년 저축은행·상호금융 대출 금리 상한 최대 0.7%p 오른다",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZl9CWGVDeTdtZXlvR21YUGJXbEtsUXRUXzFDdTlWbnJpUURnVjNrVkwtb2tsWmpKN3hLaW5OSzY5VUI0aVJfZWlJRFNLM3pETHMzODc3TGhqV3pRcWxSa0xDQTczSzRQRk9qMGVlM3FEVi1FZHNraTh6NmVjQ3Rydw?oc=5",
-      "source": "Chosunbiz",
+      "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYXJGQWlPSllFQ1JKTlpRQzNfYjFmNG9yM2VKUFdNQUFoN2tRekZpanpYU0R6UmZvUS1jU29WTGlQQ3pZSmRqOXU1d3pZYzZBNFhRRFpKT1BMSVXSAWBBVV95cUxNWU9ReWpid1NvV2VSLW9rMFpsOFRFRDVnQndkS01SMEZneEViS1AwOVFCME5ubWhfNXFaazJuVmZhSEdhS3NldXdNTW1LcE9mV0NKQmFlSVZOUUIzel94M24?oc=5",
+      "source": "연합뉴스",
       "date": "2026-12-24"
     },
     {
-      "title": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tY0xFX3dxS3MtX3dHaDZrMlg5VmhFMHBBaVJralQwQV80N256alJMcVhwRGtxNDBiM0ZmVW1KZDF0c0VRbk55X3VNbElObThNdTl0SzJWYmhCc1BBTnhfNVF5NA?oc=5",
-      "source": "조세금융신문",
-      "date": "2026-12-23"
+      "title": "청년창업 금융사다리 1조원 달성…대출금리 2%대로 낮춘다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJRVFRaDJhNTJ5NjVsMUlUNldSYXdYSEVZS0lSTllZVXZtN0F1dl9GbHFTWnZONlJfYnhnNEp4TzYxTkpDVmFKYVdKclBST0R4dGc?oc=5",
+      "source": "매일경제 마켓",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "일본은행 가즈오 총재 “AI, 금리 인상 시기와 속도 결정하는 주요 변수”…글로벌 AI 투자 확대에 금융시장 위험도 경고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pYnZzWE02NThFaUYzdkdJMVl5QmV6Zk9laDJmYmpWaWRHUDJQNFUxSXZzakJqb05PbTRlek5mTWx6VkVWNXB2b1hJdWFOUmh0NlFrcmViSnZha21fRGQtRnVXUmE3anc?oc=5",
+      "source": "인공지능신문",
+      "date": "2026-12-24"
     },
     {
       "title": "2027년 세계 경제 위험 요인 산재…“금리 인상 지속 땐 금융위기 가능성도”",
@@ -22,22 +28,10 @@
       "date": "2026-12-23"
     },
     {
-      "title": "교보증권, 코스피200 연계 월지급식 ELB 공모",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fMkg1MHRZRVdlcmphbUc1MmQ4Mnd2UWh3ZlVOQ0FaNTkwVWNVbnFRcGp1QU94NF9FMlo4VVJRR1RkWjhzZWJMMXJzWHpFa3lrc1FUbWRLS3Zxa2E5ZFpmTjI5SzU?oc=5",
-      "source": "매일일보",
+      "title": "뉴욕증시 ‘산타랠리’ 펼쳤지만...반도체는 ‘불안’[데일리국제금융]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVllINV9ucEM2eUdSUS1TUzU1WHFmY2JsREc1QjRxMFZ3UXQ5cjZEaTVaUTdMNzBWbWptQ2x1al9HU3N3SFFoUjk5c2NMNlN0eGfSAVNBVV95cUxORjdkUkxvZXV5clFqVXVnei02eGVOeWNpQ2lfMS1kenJXUVVLR2VGR1hGcGJua0RfUkdjM2YzT3E5SWVUWUtRZEJnWG13a28zd0tNRQ?oc=5",
+      "source": "서울경제",
       "date": "2026-12-24"
-    },
-    {
-      "title": "한은 \"금리인상 효과…취약차주 선별 지원\"",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pV1RYYy1VeG9mRkVBenVHdW9RNmN5WmZUVmoteGhWcUJ4LUtGcFZ3Uk1tYXI1bVlLYXZIZnl2eVFBLXVTZy1vb0ZXNlpqNE5PVG51bVk0c1RCRHJYVS1WT0V5Sy1yMTU4?oc=5",
-      "source": "www.ebn.co.kr",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-12-23"
     },
     {
       "title": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
@@ -46,34 +40,40 @@
       "date": "2026-12-23"
     },
     {
-      "title": "금리인상에도 가계대출 늘어…금융취약성지수, 10분기째 상승",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0NjXy05ckpLU09qVjZXNXh4ZE5fSkczRG1RWWNmWWdPc1JTRERmTk9Gc3pZTDBIWG13ZmhONE9xSUsxYWZWU3RvSWgwOUVNbDExaHkwMWk3c0xSb0Rac2JhbXJ4b2tqSU45d0dhWElxeS16bnNIN3cxQWpVU3hpYQ?oc=5",
-      "source": "이데일리",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "[금융안정보고서]주요국 장기 국채금리 상승세 지속…국내 금융시장 불안 가능성",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWNXhLRXpEMlBRN1dVVnhyczVOSGJpZDlOVUxpc2lMNW5KTXpPU0ZHcTI4dGozTm9uem1iRzFPb253Zll1UXIyYnFENUhrWVRrZjFqMGZFOUdISG9CdEVlTU9qc0dTTF9uVlRv?oc=5",
-      "source": "BBS불교방송",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZW1XRmR3VC1PVU9lV1g3eDROMHJhMWliS0lHTHhFOUZLYnpKajU3SHpYLW40X1hhQjhmallOTC0xQS02R2dsdTZmazc5VW9jVEE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "증권사들, 내년 증시 코스피 상단 '7500∼9000' 전망",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMllWZkRFc0FsOHRkQm1jemlkVjhHY3hLTllYSHJhT3V3d2hQQ3ZMMFBVVGViOGwzS1FBNXhkVmMtTTE5c3RnRXBaZV9tZVRCbXZSWnFNX2d5d2xaaDJZRzIyMGt6WWtNa3c?oc=5",
-      "source": "금융소비자뉴스",
-      "date": "2026-12-23"
+      "title": "내년 저축은행·상호금융 대출 금리 상한 최대 0.7%p 오른다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZl9CWGVDeTdtZXlvR21YUGJXbEtsUXRUXzFDdTlWbnJpUURnVjNrVkwtb2tsWmpKN3hLaW5OSzY5VUI0aVJfZWlJRFNLM3pETHMzODc3TGhqV3pRcWxSa0xDQTczSzRQRk9qMGVlM3FEVi1FZHNraTh6NmVjQ3Ryd9IBlAFBVV95cUxOMWoySmhGbDVBbFdVRy1RbncxWkF2ZWl2X2tMdlAzR3FDWVo5SU04RDVweTNQVmFZWHBPNXc5bFBDNkpiZURBQ2VzdXNZWW92ZFItRWZGazE4blFRUGdlVmx4NkVfSWo3VjMteHdGdDZsbGdRYndJVUZnRDRmWDZQNnZlaERPUWNVYmd0dWdfU0dSOHB6?oc=5",
+      "source": "Chosunbiz",
+      "date": "2026-12-24"
     },
     {
       "title": "[2026 증시 결산③] ‘예금’에 밀려 17兆 벌고도 금융지주 주가는 ‘울상’",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcXF4Z0hDMjljN2ktNzhBSFZMZ3ktZVRvckZEaHVHSnJtblBrUk10ek9TLVV5REJtcWxFRGUzdkt6TTFMVEs2eVg0OXowVk9EMDF1WDlKbUF0V0gzcVJxLUlNbVp6cFZYcUlZZ3RKLXNLd9IBdkFVX3lxTFAtdGlXZEsteTJ3M1NOVzVaRzJvdDhHRXZxbEJBZFVpbGFMcXU2ZlhMNFFkcUw1dzhBa3F3eWI3S2NZTWVobkFLNnk0dldsNVBKaVViNmstblNtOFFjYjFjUFA2ZkdHY3luOVlNTUF5cDU4OXRUSHc?oc=5",
       "source": "시사저널e",
       "date": "2026-12-22"
+    },
+    {
+      "title": "금리 올라도 24% 급락…4대 금융 주가의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sVVdrRXdCMnlpWGd2NzJJVmtpZXZCNjhuLW1fYkhVM0RCSHk1Y3JoTU5OcFJDemFFS01Hby1IcTFNWVd0NmhTenB2aENKeTlZcS1fbnlXdVYySEdwa2c?oc=5",
+      "source": "뉴스톱",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "[속보] 코스피, 0.53% 오른 5200.64 출발",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqczVycngyeGdSYnJ5TzBscW1XTXdyek5KSm1XYVl5WjFzYzYxQWRUSmpCUzE1bzJHU2dkRjRiR2VDQk44aVk4UlhXR1lIeEdUSmhoeDR5X2VGWmlCZmw0bDlsUWpXNmdsYV9FT05TU3JDdEnSAXdBVV95cUxQUlIwWlpTVVZ0dnAwWWFCLVZxY1BXYi01WWdpUFRwMUFxZDdicHBoTEhYUFBRaUJtdEk0RWZ5Q2RPVTBtdUtHRlBfOWtVcUROR0ZKZlRUZW8tZUd2Mnl4M3BNY3FfcjhzNnF6Ynp6TzBUSll0M2pHNA?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tY0xFX3dxS3MtX3dHaDZrMlg5VmhFMHBBaVJralQwQV80N256alJMcVhwRGtxNDBiM0ZmVW1KZDF0c0VRbk55X3VNbElObThNdTl0SzJWYmhCc1BBTnhfNVF5NA?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "금리인상에도 가계대출 늘어…금융취약성지수, 10분기째 상승",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOT1dRVTEyVHFRRmZ3QjFvOUhTZmsycWFBaWlhSzY4dDJfaEF1cWVhM1JXYjJNMnZWT0N5bnpoYXUxdFpDTXpQOE9yUWJkUTJQUmkxc3NHcDRxUWtBOXZMY3Y2TF9QZmR4M19PaTVhX204a3c?oc=5",
+      "source": "마켓인",
+      "date": "2026-12-23"
     }
   ]
 }
