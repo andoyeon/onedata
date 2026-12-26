@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:10:12+00:00",
+  "generated_at": "2026-12-26T00:59:47+00:00",
   "source": "한국은행 ECOS",
   "category": "market-financial-ecos",
   "indicators": [
@@ -8,7 +8,7 @@
       "category": "시장금리",
       "unit": "%",
       "area": "전국",
-      "period_type": "20261222",
+      "period_type": "20261223",
       "series": [
         {
           "period": "",
