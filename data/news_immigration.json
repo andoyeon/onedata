@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:56:34+00:00",
+  "generated_at": "2026-12-27T00:23:43+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
@@ -10,22 +10,34 @@
       "date": "2026-12-20"
     },
     {
+      "title": "[특집: 외국 정부의 한국 기업 유치 전략 제3편 중국] 중국, 첨단 제조업·미래산업 육성에 속도…한국 기업 투자 유치 확대 모색",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdU9uckdGSXdQWU0tUVFXemNrUGVxVjI1dV9ZaXVjYVFKTHNmc3VWWm50d3hxdExpNlZldDNUaUk4NGxDMGEtQmRLbVZhRmV5QlVxclhRU3RHdHhZbGs3cG9PYUttMGJ1dU10T21B?oc=5",
+      "source": "코리아포스트 한글판",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JOWpaWE9MSlBVWDQ2dy1rcUJveTdXNkF1ZWpvSGgyY1ByY240RzYxLUxXLURob2pmcnVCaTE2MkVXSUhxZ0UxWFlzRk9iSnRrUGJBcW00X21ZVG9pMWdOTmNpYkdfX3V4QV9B?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "date": "2026-12-26"
+    },
+    {
       "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
       "source": "전자신문",
       "date": "2026-12-09"
     },
     {
-      "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0R2RBVTRLeHYwcjhCdmFJTWo1QVRiVkVvQXJ4QmZkZmNOUE5RSGw5My1MZkU2b0FzZkxNUzFSWFF2c293NmZKMlJad3lPTnZseEJtY3ROS3ZJRmFvTFBBWFZ4bnpEWl9KWkkydDdkVQ?oc=5",
-      "source": "강릉뉴스",
-      "date": "2026-12-23"
+      "title": "9000 찍고 5000으로…반도체에 웃고 외국인 이탈에 울었던 2026년 증시",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fZVNaSXNhZlc2OFZsZWh3SV9PaVJUYW1jQm9BODRYTEVnY2xJM1BFMW9Za2FLc1B6T1ZhcjhTaVh1Q2pENTkxWDhRNV9ydUhkVUJTdg?oc=5",
+      "source": "이투데이",
+      "date": "2026-12-26"
     },
     {
-      "title": "외국인 11조 팔 때 셀트리온은 샀다",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QT0NCOVZRWWpLZDJQcHdtTjNNQVVnbXBQdlJGVEt0NklCXzU0SmZMRW9YUnp2cTIyYkxuaXBsb3FOYjdFd2tXQUNGNjVoeE1YQ0ZnQXpUcnZKTVMzbk5YMVBUMXpBTHJMZFB5bmRR?oc=5",
-      "source": "중소기업신문",
-      "date": "2026-12-23"
+      "title": "[주간증시분석] 외국인 1.9조원 팔고 기관 3.8조원 샀다…연말 증시 어디로",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGTzV3MldocU1GYmdzdElQWEYtc0dseDZ5SFVBSlc5SG5WNXZocjc5MDRSVmlTc19Nam5WUk9qQnJxTzBWUGhscS1LZ0RxcUNNWUdjalRsSG9sLTExMkJoWHhpdE5DY0plVnFrdkVFWQ?oc=5",
+      "source": "강릉뉴스",
+      "date": "2026-12-24"
     },
     {
       "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
@@ -34,16 +46,10 @@
       "date": "2026-11-15"
     },
     {
-      "title": "미래기금 운용 첫날 코스피 반등…연말 랠리 기대감 커져",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42czdqNENSX2RPbkZqR0w3cU9ubHkwZXlJT25TZjVPOFU4cHFTNVZ2QUhjY3dONktiUnFZZ1I1X2lBWkp6SnZUN09zTEptcW1Jbl8tOFV4Ry1aYkc5bVBoUDRuMUNzMWJkR0ZjWnZOdU3SAXRBVV95cUxOY180VmNpaFFYTFBBQUw1cGUtMHllRHBrN0dBbWFiYU1TSTU0TDRRdGMzZUpGTzgwbVZYc1o5TVQ3bFNUV2tPVXVmal9tMDZxSE9rbnE0MnFDMWlkVTJ1ZE5HQTVEZjdoeDM3NFNKNEJJdnJWeA?oc=5",
-      "source": "산경투데이",
+      "title": "외국인 11조 팔 때 셀트리온은 샀다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QT0NCOVZRWWpLZDJQcHdtTjNNQVVnbXBQdlJGVEt0NklCXzU0SmZMRW9YUnp2cTIyYkxuaXBsb3FOYjdFd2tXQUNGNjVoeE1YQ0ZnQXpUcnZKTVMzbk5YMVBUMXpBTHJMZFB5bmRR?oc=5",
+      "source": "중소기업신문",
       "date": "2026-12-23"
-    },
-    {
-      "title": "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUzRLM0ZMbU5Cb3k2QVZlY0VCcHI5b2dhNl9sc2dxNDhneGRheVhFbkpOdC1xZE5IREY2aE42ZGw5RTZRUmVrQTZ6eFh6b2NPcndjd2hHOGREQmNIdTROYU00NUdiSHVLZWt6c09hQ0U?oc=5",
-      "source": "연합인포맥스",
-      "date": "2026-12-13"
     },
     {
       "title": "미 국무부 “한국, 외국인 투자 유치 확대…규제·노동정책은 과제”",
@@ -52,28 +58,22 @@
       "date": "2026-10-01"
     },
     {
+      "title": "[경제 포커스] 외국인 韓 투자액 역대 최대라는데…공장 짓는 대신 M&A만 늘었다",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJ0WTVrRFA1aG5MbEl1QnFCT3pUR0hNX0JISS1HTkY1d1J4WUdkZGxrTzY4MlpZdmdXM2dKbTNKNWVhSVpZUlJGclk2QkNUZGJ2T1dXaWZkMlJzdDd4Z0JQZ3JjczA2Tjh2bjBvX2swR0xrMnhDVnR4enUwS1dGSXpNMVh6QdIBmgFBVV95cUxNQ2x4WHVsYmtnUFBCUWJkMEpkdUgtYTZoT1dzUGxUMk1JUzRoMjVFZkdUMk82RE9pTkt4ODhFa0hORk5xR0tuai1uSUl5YUNwN0xVdGxBVjY3OERDVUZBVVZzYl9mM1hkXzdNNEk1azhpeW9QajhOVnFLOGU5QkVvdjB6UEF4SHhPM015dkVyS0tyYUlTajhBc2x3?oc=5",
+      "source": "Chosunbiz",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUzRLM0ZMbU5Cb3k2QVZlY0VCcHI5b2dhNl9sc2dxNDhneGRheVhFbkpOdC1xZE5IREY2aE42ZGw5RTZRUmVrQTZ6eFh6b2NPcndjd2hHOGREQmNIdTROYU00NUdiSHVLZWt6c09hQ0U?oc=5",
+      "source": "연합인포맥스",
+      "date": "2026-12-13"
+    },
+    {
       "title": "중동 상황 장기화 등에도 외국인직접투자 늘었다! - 전체 | 카드/한컷 | 멀티미디어",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uRmxiai1ncXNqQWRLZVR6N1NMTjNuZWVzSU1ESXFfcWs4TFNoOXdzS2o3VUdPN1ZlaU1HSkotWnA5eUxzWHhoQTk4ZEo1NWs0NEpuc0JyejJqVjVOcXY1VlpWMlVQZi11SGk5a29n?oc=5",
       "source": "대한민국 정책브리핑",
       "date": "2026-10-08"
-    },
-    {
-      "title": "급등장서 개미 삼전닉스 9300억 팔 때 외국인은 ‘이것’ 샀다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BT1lXWmQ1VElPRGYtZXVsQlVKYzAtc1puTmZEczJwN1ZJOE5wMmdVUVhNcUVJNl9GQ3NZc0lVWTF3WHplQ3BXcklHOUxQcWRpU0E?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "외국인 투자 기업 간담회 관련 강유정 대변인 사전 서면브리핑",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CemI3bXFHSjZETmZBWWh5VTlLNDFwQTJjMHNUSFVoNm1yNlVENEVyNHloWVkyTE1tbUZVSXl2ZlZwdkQ1eHpIdmYxa2pISDMwUWtqNlFsdmFfUQ?oc=5",
-      "source": "대한민국 청와대",
-      "date": "2026-06-08"
-    },
-    {
-      "title": "오전엔 순매수 오후엔 순매도…종잡을 수 없는 외국인 투심",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM0MtellhM1NhMHRXTFlLbnRrSy12SS11MFItaktrbl9wSTRxZkNaQjBGOFVrRHNtTE5hNVRCeWQxc0p1MVZzZWN1S1BIekRkT051Y25xT3N1Zw?oc=5",
-      "source": "한국경제",
-      "date": "2026-11-13"
     }
   ]
 }
