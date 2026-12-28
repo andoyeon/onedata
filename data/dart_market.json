@@ -1,8 +1,99 @@
 {
-  "generated_at": "2026-12-27T00:27:38+00:00",
+  "generated_at": "2026-12-28T00:47:56+00:00",
   "source": "DART 전자공시시스템 (금융감독원)",
   "category": "market-disclosures",
   "disclosures": [
+    {
+      "corp_name": "DB증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261228",
+      "filer": "DB증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000068"
+    },
+    {
+      "corp_name": "미래에셋증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261228",
+      "filer": "미래에셋증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000063"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "투자설명서(일괄신고)",
+      "receipt_date": "20261228",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000062"
+    },
+    {
+      "corp_name": "DB증권",
+      "report_name": "일괄신고추가서류(기타파생결합사채)",
+      "receipt_date": "20261228",
+      "filer": "DB증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000056"
+    },
+    {
+      "corp_name": "미래에셋증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261228",
+      "filer": "미래에셋증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000052"
+    },
+    {
+      "corp_name": "교보증권",
+      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "receipt_date": "20261228",
+      "filer": "교보증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000044"
+    },
+    {
+      "corp_name": "한미반도체",
+      "report_name": "기업설명회(IR)개최(안내공시)              ",
+      "receipt_date": "20261228",
+      "filer": "한미반도체",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075"
+    },
+    {
+      "corp_name": "SNT홀딩스",
+      "report_name": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_date": "20261228",
+      "filer": "SNT홀딩스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800041"
+    },
+    {
+      "corp_name": "SNT에너지",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261228",
+      "filer": "SNT에너지",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037"
+    },
+    {
+      "corp_name": "유진증권",
+      "report_name": "증권발행실적보고서",
+      "receipt_date": "20261228",
+      "filer": "유진증권",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000004"
+    },
+    {
+      "corp_name": "현대로템",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_date": "20261228",
+      "filer": "현대로템",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
+    {
+      "corp_name": "삼양홀딩스",
+      "report_name": "[기재정정]벌금등의부과(자회사의 주요경영사항)              ",
+      "receipt_date": "20261228",
+      "filer": "삼양홀딩스",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800002"
+    },
+    {
+      "corp_name": "삼양사",
+      "report_name": "[기재정정]벌금등의부과              ",
+      "receipt_date": "20261228",
+      "filer": "삼양사",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800001"
+    },
     {
       "corp_name": "HDC",
       "report_name": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
@@ -261,97 +352,6 @@
       "receipt_date": "20261224",
       "filer": "이상수",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000589"
-    },
-    {
-      "corp_name": "DL",
-      "report_name": "주요사항보고서(자기주식취득신탁계약해지결정)(자회사의 주요경영사항)              ",
-      "receipt_date": "20261224",
-      "filer": "DL",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800766"
-    },
-    {
-      "corp_name": "영화금속",
-      "report_name": "주요사항보고서(자기주식취득신탁계약해지결정)",
-      "receipt_date": "20261224",
-      "filer": "영화금속",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000536"
-    },
-    {
-      "corp_name": "녹십자홀딩스",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261224",
-      "filer": "이민재",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000581"
-    },
-    {
-      "corp_name": "대원강업",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261224",
-      "filer": "현대지에프홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000576"
-    },
-    {
-      "corp_name": "대원강업",
-      "report_name": "주식등의대량보유상황보고서(일반)",
-      "receipt_date": "20261224",
-      "filer": "현대지에프홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000574"
-    },
-    {
-      "corp_name": "대신증권",
-      "report_name": "증권발행실적보고서",
-      "receipt_date": "20261224",
-      "filer": "대신증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000571"
-    },
-    {
-      "corp_name": "대한제당",
-      "report_name": "[기재정정]벌금등의부과              ",
-      "receipt_date": "20261224",
-      "filer": "대한제당",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800801"
-    },
-    {
-      "corp_name": "DL",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "receipt_date": "20261224",
-      "filer": "DL",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800751"
-    },
-    {
-      "corp_name": "에쓰씨엔지니어링",
-      "report_name": "전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)              ",
-      "receipt_date": "20261224",
-      "filer": "에쓰씨엔지니어링",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800797"
-    },
-    {
-      "corp_name": "평화홀딩스",
-      "report_name": "타인에대한담보제공결정(자회사의 주요경영사항)              ",
-      "receipt_date": "20261224",
-      "filer": "평화홀딩스",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800736"
-    },
-    {
-      "corp_name": "녹십자홀딩스",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_date": "20261224",
-      "filer": "박소영",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000565"
-    },
-    {
-      "corp_name": "대신증권",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_date": "20261224",
-      "filer": "대신증권",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000564"
-    },
-    {
-      "corp_name": "에쓰씨엔지니어링",
-      "report_name": "전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)              ",
-      "receipt_date": "20261224",
-      "filer": "에쓰씨엔지니어링",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800769"
     }
   ]
 }
