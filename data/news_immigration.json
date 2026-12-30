@@ -1,19 +1,49 @@
 {
-  "generated_at": "2026-12-29T03:29:28+00:00",
+  "generated_at": "2026-12-30T01:46:24+00:00",
   "source": "Google News RSS",
   "label": "외국인 관련 뉴스·보고서",
   "items": [
+    {
+      "title": "“외국인 투자 역대 최대…세계가 인정한 경제자유구역으로 도약”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfUGtHUkFzQXAzdExoQ1BxNmhzYTF5ODRTUDRmTFJEOEpnT2dnX01wMU1QOUtjV2lWOW4ydnBXOTBNTWpYNE5KY056d1ZVeFdhUEI3SkhfVzJEalN6bm8xXzdRX19IY0dQ?oc=5",
+      "source": "경남도민신문",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "[코스피] 외국인만 48조원 잔치판 … \"손실 만회 지수 7,764 언제 가능할까\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZzY2NGVxQTUtYzl0Qlh5cm11clVDSkhlb19EWUZjU0FNN09CNk1PTmFyUzdYY1pZRlRXNzY5bkRnNi1FLUptUVRQa0JVSnlpclZlUzRNelNrYlQwYUVXcWw2NjQ2WXlTYzF3bHp3?oc=5",
+      "source": "이코노미톡뉴스",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "외국인 투자 최대 실적 거둔 부산진해경자청…AI·첨단물류 육성 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CZnNMQ0M3clMzOXlXWTIzb042SHdPc1E2M1ZHREhzZzBhYkZ2TVFhUTBjSGlhb0ZEbURwVkpKRXJvZkhFQko2SllPQkZ2N1ozeURrWUZVV1l2ekpOWDd6dHJIOGdfdU5Q?oc=5",
+      "source": "녹색경제신문",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "외국인 투자 최대·AI 업무혁신…부산진해경자청, 2026년 베스트 정책 발표",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tcW9fdHBBTFBGMEF0UGp6SnFjRklVOW03cnNaSzdtM0Z1eGdCcXd1ckQ3eDdKMlJfTTNGbU83RjBVMDZOVU0tdXg3QmstaWwxRTROZkhuX3ppUTRQN2hXVVhNZGFUUVFscGM0?oc=5",
+      "source": "CNB뉴스",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "부산진해경자청, 외국인 투자 7억8000만 달러 역대 최대… 내년 유치 체계 강화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pUFFMVHZTbHJ6elFQWWFjVXlHQURmVGVnUWN1aU5HZzg1cV82dENDenhWVEJfRDhYeFBVNFAySVI4QTRqSFQ1SUFKVVFXYkMtYnhvV3V0a3Nadw?oc=5",
+      "source": "브릿지경제",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "338호 경제인사이드) 코스피 급등락·환율 불안…2027 금융시장의 방향을 묻다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wN25vNU5MWUN3aFFyWjBxMkdfTkJpQ1ZtLWZlMUhwOG9tbFJxWGgtWWV1VVNXajluZ0Z1NDF6TXZqN0VaeHE1VnlFR1p2Y09DSTViR1pYaWVSSWxQcVNhQUJ3?oc=5",
+      "source": "시사매거진",
+      "date": "2026-12-29"
+    },
     {
       "title": "떠난 외국인 돌아올까…삼성전자 주주환원에 쏠린 눈",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDUTlnVS1pZ09jVWw3dDZuUHBlMTRmR3BDZ0VhcUxCMVhKOVZrT1pNeG0zT1hHRnBLOUVWbnFUN0dScVQwTkVTeW1ZeW1zR1ZPMnFQWXExUTdDUkliSXp6atIBeEFVX3lxTE13N0U3dGpzVWY4TGlYZXNmTmFBR3Vtd0tlUTRLT3NvdlZCRFBDd1RKWHNRei1FNlZuZmNIZWJUeVcxdU1SV0FMSzVFZGtDNk53dlozMGV6Y0t4SnlRLWU2QkdRbDcwc1hWZERwaC1VaGpuTkpZVlFteg?oc=5",
       "source": "뉴시스",
       "date": "2026-12-28"
-    },
-    {
-      "title": "[산업통상자원부] 새 정부 출범 후, 첫 번째 대구모 외국인 투자유치 행사 개최",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSkVaNGFWdHJYMEhfbndnM3NWOHMwdG5HbU1RTlpna01pZ0JNNEQyaHZjOGlpRGU3QTdhTW9uTDlpVFFaWERTcHp3ODQwakVabGNYTWZMQnZJaWc1NndCS2tSUUZkTmhibmEwd0J5RWY2dFlvY2NfZXB0ZXVka2xaTmR6U2M1dzdPZTR2ZjhQaGRkS2oyamdkWmFiWHlyemF0SFRBT1pVVmFnUWR3S0dybW9ibF9tQ241NGNfamZrUHpkSjVWWWw1SzNBQnZrbTNOamRUc2JVU3lNZw?oc=5",
-      "source": "국가기후위기대응위원회",
-      "date": "2026-12-20"
     },
     {
       "title": "[장중수급포착] 미래에셋벤처투자, 외국인/기관 동시 순매수… 주가 +3.14%",
@@ -22,22 +52,10 @@
       "date": "2026-12-28"
     },
     {
-      "title": "외국인투자기업 CEO 초청",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGszbmRvRWgwRGZTQnRaM2JRblBpT3dQdXNxWnczV1RrSkZvTDItMXRqSHpWWTNjNUthZnFRbDNHcGpsbzJTSTNmLXlrdzU4cW93Wmw4WndGbE5zRXBfZXUxeXVtTXB2cUhGMTNfMDA5algyWnlmT2tFSGY3QWYyaldtUGk0cFk?oc=5",
-      "source": "산업통상부",
-      "date": "2026-12-01"
-    },
-    {
       "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mNmNjeG9UUHJJUE5yQ0c5T1NPcjlJcFRnUFg3X3VEMDFud3Ywck9QTC1tZmpmcG5FVnBwOVA2VWNyV0ZjVy1YWlU0ZWZLZw?oc=5",
       "source": "전자신문",
       "date": "2026-12-09"
-    },
-    {
-      "title": "트럼프의 금리 압박에 달러·국채 출렁…외국인 자금 돌아올까",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZmo5YnBINFdDY2dHNzdVaUppN2dZMGIxRHBLQ19hRGY0UnMzcDNWMVdMaVoyWlpHLXRCODkweTVURnFKZHZwZFFsM2ZIa2dnbWs0VERCbDdTZWdkX3NXNTlGR2hOMGVDeGxNWF9XNUJDVUU?oc=5",
-      "source": "핀포인트뉴스",
-      "date": "2026-12-28"
     },
     {
       "title": "[경제 포커스] 외국인 韓 투자액 역대 최대라는데…공장 짓는 대신 M&A만 늘었다",
@@ -46,34 +64,16 @@
       "date": "2026-12-26"
     },
     {
+      "title": "외국인투자기업 CEO 초청",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGszbmRvRWgwRGZTQnRaM2JRblBpT3dQdXNxWnczV1RrSkZvTDItMXRqSHpWWTNjNUthZnFRbDNHcGpsbzJTSTNmLXlrdzU4cW93Wmw4WndGbE5zRXBfZXUxeXVtTXB2cUhGMTNfMDA5algyWnlmT2tFSGY3QWYyaldtUGk0cFk?oc=5",
+      "source": "산업통상부",
+      "date": "2026-12-01"
+    },
+    {
       "title": "외국인투자자를 위한 환경정책 동향 (2026년 1분기)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zX01HcXJHQWdlcmhjX3dmeGVpOVJKaDlFeTN6R0dXVzNQYUdXYVgwTXFKZVhMRk5wSkZUdk5YYjVzOUl4WlZfSW5uaWx1UXJGSlQ4azBqRGtlQ2VQMFY4Z3U4V3NMRVN5dWpj?oc=5",
       "source": "KDI 경제교육정보센터",
       "date": "2026-11-15"
-    },
-    {
-      "title": "대미 투자 관련 투자자-국가 분쟁사례 연구: 미국의 외국인투자 정책 변화 검토와 주요 판정례 분석에 따른 한국 기업과 정부의 대응 방향 | 연구자료 | 보고서 | 발간물",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUhJeUpDQXNsYjl4WndmbmV5OGZWRXh2UlFqTFREdTJJYzIyaW5zSVJDVE00YUdkeENLTWhyZXFlNWQ3VEszel9Hc3pNUDZsbURaYWx1c25fUXRZMm9xdGpHc1BBNlZFa1Ntc29xeHFFTEhQbURNd2E3X2RRU1hGNkdhenlEd1lmdEE?oc=5",
-      "source": "대외경제정책연구원",
-      "date": "2026-08-12"
-    },
-    {
-      "title": "결의안 10-NQ/TW호, 외국인직접투자 유치 전략의 패러다임 전환",
-      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOTWtMOEt1TURFYjdNNnowT2VEOC1oVGNWdl9LbW1JTmNFeXBnMzBvV2RQZEc5U29PaExQTjEyT3BacFVxSy1TQVJsVUEzSFZINU1NeFBoQTN4Vm1nVC1lY0Y3LXI4alIwM3o3bFJQd05OR3BaQm9kNmd6ZERFdzJTYWpVWkJTdzJwcmdBYXE5VjU3ZGdveGoySTVtM1lJenVBYXlXTE0yb0V6dWtDaTZ0VEU3SlhCVjVQV202dUphbmZhSGxMaVZkNHFNSzZFVFdIam9ITTBreWh1bTZNLUVRNE80aVcwdlpVcWwwbjlVaURMMDI2N1Bxa25DS2tDVEFUVkoxY0VrTjBNbVVMM0VadmhwWl9ldEc5WlFYNkhvQm1jaFM4ZmYzZUI3Mjl0NnpLS0N3VEZnZDFhTFpvNVBJOWRpRHM2Y09NYWZMTjJTb0dVWGx3QUNZWUxfN2ZvYzNPQ0I0UmlaSFJDYkdYT05kNlVJX045a0dDQk1na0pVNnBQME5PcjBJckFaWnpOVlV4QnlXX3N3cmp3N0RIYWwtV0w3SkZXNjdPRUVyOUEycFplWFFRNWQ1RFRfNXdiQXNUeVJvS1NrZXpMTUhVWkpQdUpvbFQzQXRtWEhfaHBwaEI4NXVLZEpiaGIwcDQxZkhmVzVKYTNuLTMtTVZOMnpzaS04bGhkdGZIcmlkX0Zsbmh5U1RicXJIX282OVNCbWp3bGpiN3NJMnZBOFdBTUFNanNiM0xkRHRwYzVMWU13SnlGNDRsTjZwajZvNEluRDFwZ1RUazQwMnk2UkFMYUNMNFNySXJ4YTV0YWRzWkJfZVotbHJpc3lLSTNITEF1ekR3U0dvMXlMZlhJX09JRVRub1Z0MTJVcy1DdjdzZ0NYeFhpUnd6RkVIZ3VhSmhMV1BUTFNWbjZ4WVVxRGx4bUNIcXVtSlh3YzlvQTRoTGxaVTFDVHlDM0pDTm5JcF9Ba0hudUQ3Vm80MU15dkxWRFlJeHc3a3Y3TUc4YmRRZUNSSVkzV0dvQ3h2NlRRRzY?oc=5",
-      "source": "Thông tấn xã Việt Nam (TTXVN)",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "미 국무부 “한국, 외국인 투자 유치 확대…규제·노동정책은 과제”",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0ZXVndROTJKT0FNc2xtRGJCcmxUY3NhLXMtWHVSYTJEd1N0M0FSSk03MzZmakQ5Q2pjQUQ3TDYtQ3h2X2hkcEdNV2JrR040MF90V09saURpMk01MkZLSmNDSldXZmVBeFI0NGd2bWR4VGM0R3VnTjVBMEFfNHJmcHpxMGJUV2RvZjlqNE80aVVjZFUtWUNlZtIBmwFBVV95cUxPbFJXVmtCWXpSa0xiOVBNOE56VjZneDF0NG1LS0JPZ0JUc2dJQXA4WHV4b2xqWTZzSUpCSFpEM3ltNHY2eEhxemotcjVZMGhuNGR6bVRXRmRUSDZKU0xvV0dLNHVIbUZ6TE5DVGQybUlySmxlNjZwcnVMV3hWVnFsY3FEbFF5U0ozR0xNZk9FbzJTT2hObTItX2JUYw?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "date": "2026-10-01"
-    },
-    {
-      "title": "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUzRLM0ZMbU5Cb3k2QVZlY0VCcHI5b2dhNl9sc2dxNDhneGRheVhFbkpOdC1xZE5IREY2aE42ZGw5RTZRUmVrQTZ6eFh6b2NPcndjd2hHOGREQmNIdTROYU00NUdiSHVLZWt6c09hQ0U?oc=5",
-      "source": "연합인포맥스",
-      "date": "2026-12-13"
     }
   ]
 }
