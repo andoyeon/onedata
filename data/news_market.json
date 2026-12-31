@@ -1,36 +1,24 @@
 {
-  "generated_at": "2026-12-30T01:48:09+00:00",
+  "generated_at": "2026-12-31T01:32:51+00:00",
   "source": "Google News RSS",
   "label": "금융 뉴스",
   "items": [
     {
-      "title": "[2027 금융리포트/환율上] 변동성 확대에 엇갈린 전망···1300원대 vs1500원대",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUG5RV25ob2laU3pWNEdKd0NENE1VQzlYTlRpR3pUWDV5dXlHNjB0aFZxZGpXakRYQWxqUmI2RmdlRmtVMzFjUFB4Q3RKREdRemJiZTlkemRJZklfZ3ZEazE4Tzg1b3lxX3c?oc=5",
+      "title": "12월 FOMC서 추가 금리인상 공감대…인플레 억제 '빅스텝' 언급도",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNN2d5aXFMZ3FITUhKdnNyTXZPYnFyRFJRN1ZvalExWERTZWhOWXowTWdSS2s1b0ZhWEZlTlI4eUVhamptN25OS0pLSzlTREVMSnM4LXJqd2JXc3BGeVp2aGJrdw?oc=5",
+      "source": "조세금융신문",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
       "source": "서울파이낸스",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
-      "title": "불확실성 큰 내년 금융시장···금리·주식 향방 ‘오리무중’",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13WTViWUIxMnM4aXlGYVkzREVyUUFyY25qT1lienlDYkRBcjNHZHZfekFpRzh5NzQ3amR1S1ZER2c3ajN2c3ctRW9pTTlnaW5MdmNrek13bExkczlXRWtKckpoVVpWak4xbmltTHBlaE9GQdIBdkFVX3lxTE9jUFNoR2w5M1ZYSXFYbWVwNy1qYTBYeGZPd09TZ1lMT0ZNOVBWQUJJTmxMNk1aTnhyR3ZOUmduWnZFczNDem5IeVdtTVZQTDNiOFdRVzRwM2VIWVUyU3o1Z21MZU93QzNiN1pXT2dPQ2ZmSkYtNmc?oc=5",
-      "source": "시사저널e",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "[4대금융 내년 전망] \"포용·생산적 금융, 금리 낮춰야 효과…금융보안은 당국이 통합 관리해야\"",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3ExT19lcVA5ZHg5VVhzbHlwRkVXZWI3UWdiUG5tOE9BSFI3VmljeDEwSUg4X0pxR3NZajA3TGtlVXNOQVhDdlFoZnhGajU0U3I1RDRTNkFaYWtZVExzLXdPdTBPT0tYbnNYOG5ndEZsRDhHNFd5dU90LVRoRm52YkRpcjc?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "[숫자로 돌아본 2026 금융] '2.50→3.25'...1.75p 높아진 기준금리, 고달픈 서민의 삶 (2편)",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fYS15a1FQZ2tZVTU4UVBZM1hlbnF2NnBRSzZUTmVLR19kMFFkT3lJeW84ZWttRHV5RkUwRzA2amRRb1FNaFZRSU1ralpFZzAxNERiM0lDSkxLZGtsdGt1U19mRTJiamNkSUt4Nms2ejg?oc=5",
-      "source": "오피니언뉴스",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "금리 두 번 올라도 은행 마진은 ‘뚝’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrUVRpaUNUOUE1N2UzZmlxd3BqVHo1OU05TmE4UmptR1B1X253a2RxdXBnNkk4UnpvSFNsYS1ZQnlJRE9wX3VnNGhqTjJYc0E4eVZTTmozM2JWbUZSYWtVZmVkMFZURHpMT3d5WdIBcEFVX3lxTFBVT3BEX1EyUG0zcTEwUzI0clI2R3NaMjJTYUNkZ29fMVhfd2pubWFlZDZWLVhCXzduZ0t0bG9Tbm45UFBlcFZINGRwdWNVUU5TTHp6aGsxRDJLdkVET0lMc0V3VjJtQnZuUHRhb2Nxd1M?oc=5",
-      "source": "DFT 대한금융신문",
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] 금융위기 이후 최고 찍은 원·달러 환율...하반기 1300원대로",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVE5zWFBHOVpOMU45RG5HVUlkZGNIZ1V4NzdGakdHQ0dTQ1Zjck5QZ3lQSTE0WTN4Y3ZWVTRINDBhai1fRkU5clFNVXAtOVIydDhtZkZYSl96ZWstUjJDLWo3NnVtZ0wwTFAteGNvTW0?oc=5",
+      "source": "신아일보",
       "date": "2026-12-30"
     },
     {
@@ -40,22 +28,34 @@
       "date": "2026-12-27"
     },
     {
-      "title": "연말연시 뭉칫돈 잡아라…금융권, ‘파킹통장’ 금리·한도 경쟁 치열",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYjFfNThsS05HaUlUTkdJNmZ2Tm9XSjh0T0QtTmN4UTZWVmc2LTFFdjlfZ2lrMVlfR3k0eGsxcXhpYTdDUnRjVm05MG5KTjRkWkMxeHpHcklFMGU0OEE4SnNDclkxT3J2Zk5wTg?oc=5",
-      "source": "뉴시안",
+      "title": "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 금융시장 10대 뉴스]",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBncnBEX0JWaHdoampOQlcxU2ZkVWk3NzR0UEZVT3VFRG9wSE9MRmxNajhIQUJiMmpIelpRZGFYc3g2Tkp5M0FGVktoRXNxRFh2RHVZcDJkTzhlMndodjNz?oc=5",
+      "source": "조세일보",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "불확실성 큰 내년 금융시장···금리·주식 향방 ‘오리무중’",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13WTViWUIxMnM4aXlGYVkzREVyUUFyY25qT1lienlDYkRBcjNHZHZfekFpRzh5NzQ3amR1S1ZER2c3ajN2c3ctRW9pTTlnaW5MdmNrek13bExkczlXRWtKckpoVVpWak4xbmltTHBlaE9GQdIBdkFVX3lxTE9jUFNoR2w5M1ZYSXFYbWVwNy1qYTBYeGZPd09TZ1lMT0ZNOVBWQUJJTmxMNk1aTnhyR3ZOUmduWnZFczNDem5IeVdtTVZQTDNiOFdRVzRwM2VIWVUyU3o1Z21MZU93QzNiN1pXT2dPQ2ZmSkYtNmc?oc=5",
+      "source": "시사저널e",
       "date": "2026-12-29"
     },
     {
-      "title": "[개장 시황] 코스피, 하락 출발…미국 반도체 급락 여파",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wTDBIOExaNnlHYTlOV2RSeGdEdndSU24tLUVaUk0yV3FDNGZ5OGt1TnlrbUpBMkoyMkdnWVpOLTRNRC1vRHF1SG0tVHBfaWgyQ1ZJNTQzYmhneEVNSEg4eE5RbU1ZN0wx0gFsQVVfeXFMTU85X01SWDF0VmpjeUxUMjdVdEh2d0VOZEkzaS1tN1NsLU9FWmFPZ3hxVVJuNjZxdkRGSDJUd3kybHpCUUlfT01RanMzNXJMOVRlcWZwMmktQUx6RGNXdXNxcGNNTEZuanhkREZo?oc=5",
-      "source": "필드뉴스",
+      "title": "[기자수첩] 금융위원회 연말 총량 규제…새해 문 열려도 금리 5.11%",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55QXFsczFManlJU2JXemRkZGNfdUdMRnJMVWVDSEhERF8xWnlpY3VKdUcwRmZVN19sZVc0bkJJVlNPNGtPZ2RWam56TTZyNFk?oc=5",
+      "source": "센머니",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "반도체에 발목 잡힌 폐장일...코스피 내리고 코스닥 뛰었다 [마감시황]",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vMXc4SnpPSUd5dTNpRGt3c05PZEpvdWFreDdEVm81V2U1NnhBOHVFcTRkOGZFU19LLW9CQ1VkcnNZQTQ3S2hVa2xybXJtUWstaFJ0Mk5nMGRJdWxJV1lKNVNJZnI?oc=5",
+      "source": "매일일보",
       "date": "2026-12-30"
     },
     {
-      "title": "코스피, 올해 마지막 거래일 1%대 하락 출발",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xcmpzQWFpTV9LSVNpQnpsdGVSbEVTNXZiZC1RdERUN2VTYkJaZlJlZHZOaFBjNHFvT0FVMDFqcmtEY1A5Tk1pXzRZSHRfTjJiVEdtOEVPUnM4bjJVekJsdzhTYjREam1S?oc=5",
-      "source": "www.ebn.co.kr",
-      "date": "2026-12-30"
+      "title": "[2026 금융 결산] 수장 교체·AI 해킹·금리 3연속 인상… ‘3중 파고’ 맞은 2026 금융권",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92aGpOZEdNQ3I1UHNveF9feHFLeXpWd01oOXoweVZ3NXVoQXZzM1NGZE1Xa2NOVDFHWEtmcU5rX1NraDZOX3F1dHFVMW5uVVdoZGF5dkZuV0Q4LS1NZDhrT3UyWE1vUXBEalo0?oc=5",
+      "source": "내외경제TV",
+      "date": "2026-12-31"
     },
     {
       "title": "亞 증시 상승·달러 강세 주춤…美 쿠바 공습 금융시장 영향 제한적",
@@ -64,16 +64,16 @@
       "date": "2026-12-29"
     },
     {
-      "title": "[마켓펄스] ‘개미의 힘’…코스피, 배당락 부담에도 2% 가까이 상승",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HeE1JdzNzWTRKcVYtNjB4cjlPeXhIeWt6bVE0UVN6eW9Rd2dHcEpFRVdOMi1MSVg2U25XZUQ5eElpeHE5SHBrRkxwYmZfZkYyajlNYXlUQWh1bDVMenVZSkluZGc3S3Ezb3kw0gFvQVVfeXFMT0dUa05jQXlWTnoxT19MQVRVeFR4SXI1ZU5tVi1QdVJwRTZMczRpVDY5MTlob3A4MUYtQ3I2UUNad2c0SjhjeVdFSnNNb0poRGJJZGh5TGZNSEdLV19iNTZMQ015R0hUU1BZY1BPeDRN?oc=5",
-      "source": "투데이신문",
-      "date": "2026-12-29"
+      "title": "[2027 금융시장] 반도체發 원화 강세…내년 1200원대 환율 전망 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVDhTbndUQUtuM3FVOEZMWGthSFJsZkVXMzBhTDVCdFdOdTNsd2ZOcHhBWGFoSmJmS3FrRl9OZkVZajRJRXlRSU85VVc5Q29sV0RSUVd4WDdVQQ?oc=5",
+      "source": "아주경제",
+      "date": "2026-12-30"
     },
     {
-      "title": "‘9000피 환희도 잠시’ 현기증 느낀 롤러코스피",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdWY0Z3F4azVuc1Yta09qbmVabzAzMXQtS2V5NGpGMXYxVDB4YThVZVk3U3k5Yk53X0htd2JnNkRUNy1CRWlYMndhZDFpVVZMVXA1Q2Z4d3dyMVhkWUFsZHJzOHE?oc=5",
-      "source": "매일일보",
-      "date": "2026-12-28"
+      "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWW1sRzc5aVIxVi1CdTV1ZGtVTEU5RWxuWm00TF9aWWczS0F3SDdtMGVoLVRvcUFpWGtNTmlrV2Y4a1lMc2ZBZkYzNXppOTNFbXpBVmk4aURJTEJ4bVMwODRZY1BEOVhxN0Foeg?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "2026-12-10"
     }
   ]
 }
